@@ -1,0 +1,11 @@
+# Backend dependencies, added incrementally as each file is built.
+#
+# File 1 (shared-state / blackboard models) → pydantic
+# File 2 (persistence layer)                → aiosqlite
+#
+# Later files will add: openai (LLM gateway), fastapi + uvicorn +
+# sse-starlette (API), httpx (PubMed). Not pinned yet so we don't pull in
+# dependencies before the code that uses them exists.
+
+pydantic>=2,<3
+aiosqlite>=0.19
