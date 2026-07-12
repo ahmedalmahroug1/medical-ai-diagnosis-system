@@ -113,6 +113,14 @@ class PatientRepository:
         row = await _fetch_one(self._db.connection, "patients", "patient_id", patient_id)
         return row is not None
 
+    async def list_all(self) -> list[PatientRecord]:
+        """Every patient record, most recently saved first. Used by the doctor dashboard."""
+        cursor = await self._db.connection.execute(
+            "SELECT data FROM patients ORDER BY saved_at DESC")
+        rows = await cursor.fetchall()
+        await cursor.close()
+        return [PatientRecord.model_validate_json(r["data"]) for r in rows]
+
 
 # ─────────────────────────────────────────────────────────────────────────────
 # TIER 2 — VisitState
@@ -157,6 +165,14 @@ class VisitRepository:
             "SELECT data FROM visits WHERE patient_id = ? ORDER BY started_at DESC",
             (patient_id,),
         )
+        rows = await cursor.fetchall()
+        await cursor.close()
+        return [VisitState.model_validate_json(r["data"]) for r in rows]
+
+    async def list_all(self, *, limit: int = 500) -> list[VisitState]:
+        """Every visit, most recent first (capped). The doctor dashboard's review queue."""
+        cursor = await self._db.connection.execute(
+            "SELECT data FROM visits ORDER BY started_at DESC LIMIT ?", (limit,))
         rows = await cursor.fetchall()
         await cursor.close()
         return [VisitState.model_validate_json(r["data"]) for r in rows]

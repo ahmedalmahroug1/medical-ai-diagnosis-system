@@ -1,0 +1,13 @@
+{
+    "name": "lung cancer",
+    "category": "unknown",
+    "symptoms": {
+        "hemoptysis": 0.667,
+        "fatigue": 0.588,
+        "cough": 0.569,
+        "shortness_of_breath": 0.529,
+        "decreased_appetite": 0.51,
+        "leg_weakness": 0.51,
+        "smoking_problems": 0.51
+    }
+}

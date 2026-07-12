@@ -1,0 +1,13 @@
+{
+    "name": "intestinal malabsorption",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.845,
+        "flatulence": 0.839,
+        "vomiting": 0.578,
+        "diarrhea": 0.565,
+        "nasal_congestion": 0.534,
+        "allergic_reaction": 0.509,
+        "sharp_abdominal_pain": 0.503
+    }
+}

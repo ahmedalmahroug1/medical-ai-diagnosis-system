@@ -1,0 +1,50 @@
+================================================================================
+  Dr. Rami DEMO — top-k diagnostic accuracy (DEMO ONLY, not thesis numbers)
+  doctor=gpt-4o  patient=gpt-4o-mini  max_turns=8  top-10 ranked differential
+  one case per DDXPlus non-emergent pathology
+--------------------------------------------------------------------------------
+  cases=36  errors=0
+  top-1  = 17/36  (47%)
+  top-3  = 21/36  (58%)
+  top-5  = 24/36  (67%)
+  top-10 = 26/36  (72%)
+================================================================================
+
+expected condition               @1 @3 @5 @10   #  first prediction
+--------------------------------------------------------------------------------
+Acute dystonic reactions              ✓ ✓ ✓ ✓  10  Acute dystonic reaction
+Acute laryngitis                      ✓ ✓ ✓ ✓  10  Laryngitis
+Acute otitis media                    ✓ ✓ ✓ ✓  10  Acute Otitis Media
+Acute rhinosinusitis                  ✓ ✓ ✓ ✓  10  Viral Sinusitis
+Allergic sinusitis                    · ✓ ✓ ✓  10  Asthma
+Anemia                                · · · ✓  10  Tension-type headache
+Atrial fibrillation                   ✓ ✓ ✓ ✓  10  Atrial Fibrillation
+Bronchiectasis                        · · ✓ ✓  10  COPD exacerbation
+Bronchiolitis                         · · · ·  10  Pneumonia
+Bronchitis                            · ✓ ✓ ✓  10  Pneumonia
+Bronchospasm / acute asthma exa       ✓ ✓ ✓ ✓  10  Asthma
+Chagas                                · · · ·  10  Lymphoma
+Chronic rhinosinusitis                · ✓ ✓ ✓  10  Post-viral neuralgia
+Cluster headache                      ✓ ✓ ✓ ✓  10  Cluster headache
+Croup                                 · · · ·  10  Asthma
+GERD                                  ✓ ✓ ✓ ✓  10  Gastroesophageal Reflux Diseas
+HIV (initial infection)               · · · ·  10  Herpes Zoster (Shingles)
+Influenza                             · · · ·  10  Infectious mononucleosis
+Inguinal hernia                       ✓ ✓ ✓ ✓  10  Inguinal Hernia
+Localized edema                       · · ✓ ✓  10  Deep Vein Thrombosis (DVT)
+Myasthenia gravis                     ✓ ✓ ✓ ✓  10  Myasthenia Gravis
+PSVT                                  · · · ·  10  Tension-type headache
+Pancreatic neoplasm                   · · · ·  10  Hepatitis
+Panic attack                          · · · ·  10  Pancreatitis
+Pneumonia                             ✓ ✓ ✓ ✓  10  Pneumonia
+Pulmonary embolism                    ✓ ✓ ✓ ✓  10  Pulmonary embolism
+Pulmonary neoplasm                    ✓ ✓ ✓ ✓  10  Lung cancer
+SLE                                   ✓ ✓ ✓ ✓  10  Systemic Lupus Erythematosus
+Sarcoidosis                           · · · ·  10  Infection
+Scombroid food poisoning              ✓ ✓ ✓ ✓  10  Scombroid poisoning
+Spontaneous rib fracture              · · · ·  10  Aortic dissection
+Stable angina                         · · · ✓  10  Muscle strain
+Tuberculosis                          ✓ ✓ ✓ ✓  10  Tuberculosis
+URTI                                  · ✓ ✓ ✓  10  Sinusitis
+Viral pharyngitis                     ✓ ✓ ✓ ✓  10  Tonsillitis
+Whooping cough                        · · ✓ ✓  10  Acute bronchitis

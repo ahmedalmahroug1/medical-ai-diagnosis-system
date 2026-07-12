@@ -1,0 +1,14 @@
+{
+    "name": "chronic pancreatitis",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.744,
+        "back_pain": 0.717,
+        "diarrhea": 0.707,
+        "nausea": 0.589,
+        "vomiting": 0.556,
+        "abusing_alcohol": 0.545,
+        "ache_all_over": 0.532,
+        "sharp_abdominal_pain": 0.532
+    }
+}

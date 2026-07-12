@@ -1,0 +1,11 @@
+{
+    "name": "dyshidrosis",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 0.843,
+        "abnormal_appearing_skin": 0.699,
+        "acne_or_pimples": 0.639,
+        "skin_rash": 0.59,
+        "skin_lesion": 0.554
+    }
+}

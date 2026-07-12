@@ -1,0 +1,17 @@
+{
+    "name": "neurosis",
+    "category": "unknown",
+    "symptoms": {
+        "smoking_problems": 0.662,
+        "hostile_behavior": 0.521,
+        "depression": 0.512,
+        "excessive_anger": 0.512,
+        "obsessions_and_compulsions": 0.511,
+        "drug_abuse": 0.509,
+        "insomnia": 0.507,
+        "headache": 0.507,
+        "depressive_or_psychotic_symptoms": 0.497,
+        "delusions_or_hallucinations": 0.491,
+        "anxiety_and_nervousness": 0.49
+    }
+}

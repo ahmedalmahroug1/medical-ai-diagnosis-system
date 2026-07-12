@@ -1,0 +1,10 @@
+{
+    "name": "hemarthrosis",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 1.0,
+        "knee_pain": 0.778,
+        "elbow_weakness": 0.778,
+        "knee_swelling": 0.333
+    }
+}

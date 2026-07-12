@@ -1,0 +1,16 @@
+{
+    "name": "varicocele of the testicles",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.68,
+        "pain_of_the_anus": 0.674,
+        "infertility": 0.532,
+        "pain_in_testicles": 0.519,
+        "groin_pain": 0.513,
+        "skin_growth": 0.512,
+        "lower_abdominal_pain": 0.509,
+        "swelling_of_scrotum": 0.5,
+        "mass_in_scrotum": 0.49,
+        "symptoms_of_the_scrotum_and_testes": 0.487
+    }
+}

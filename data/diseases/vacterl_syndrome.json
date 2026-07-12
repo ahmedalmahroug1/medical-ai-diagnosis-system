@@ -1,0 +1,8 @@
+{
+    "name": "vacterl syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 1.0,
+        "emotional_symptoms": 1.0
+    }
+}

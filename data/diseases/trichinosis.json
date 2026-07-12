@@ -1,0 +1,8 @@
+{
+    "name": "trichinosis",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

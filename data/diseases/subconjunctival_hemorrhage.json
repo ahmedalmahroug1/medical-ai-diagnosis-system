@@ -1,0 +1,14 @@
+{
+    "name": "subconjunctival hemorrhage",
+    "category": "unknown",
+    "symptoms": {
+        "foreign_body_sensation_in_eye": 0.795,
+        "headache": 0.715,
+        "pain_in_eye": 0.594,
+        "bleeding_from_eye": 0.566,
+        "eye_redness": 0.546,
+        "diminished_vision": 0.542,
+        "symptoms_of_eye": 0.51,
+        "facial_pain": 0.486
+    }
+}

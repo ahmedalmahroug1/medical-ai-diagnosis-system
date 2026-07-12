@@ -1,0 +1,15 @@
+{
+    "name": "atrophic skin condition",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.774,
+        "lip_swelling": 0.667,
+        "skin_lesion": 0.543,
+        "skin_growth": 0.543,
+        "skin_irritation": 0.539,
+        "abnormal_appearing_skin": 0.532,
+        "skin_moles": 0.516,
+        "skin_swelling": 0.491,
+        "wrinkles_on_skin": 0.466
+    }
+}

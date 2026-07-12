@@ -1,0 +1,11 @@
+{
+    "name": "amblyopia",
+    "category": "unknown",
+    "symptoms": {
+        "pus_draining_from_ear": 0.872,
+        "cross-eyed": 0.766,
+        "eye_deviation": 0.66,
+        "diminished_vision": 0.66,
+        "pain_in_eye": 0.532
+    }
+}

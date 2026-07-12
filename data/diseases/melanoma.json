@@ -1,0 +1,14 @@
+{
+    "name": "melanoma",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_lymph_nodes": 0.793,
+        "itchy_eyelid": 0.649,
+        "skin_growth": 0.542,
+        "irregular_appearing_scalp": 0.535,
+        "skin_lesion": 0.531,
+        "abnormal_appearing_skin": 0.524,
+        "skin_moles": 0.509,
+        "skin_swelling": 0.502
+    }
+}

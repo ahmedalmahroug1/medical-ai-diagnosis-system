@@ -1,0 +1,12 @@
+{
+    "name": "cervical cancer",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.907,
+        "jaundice": 0.866,
+        "pelvic_pain": 0.629,
+        "heavy_menstrual_flow": 0.588,
+        "vaginal_discharge": 0.536,
+        "vulvar_irritation": 0.526
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "hpv",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 1.0,
+        "vaginal_itching": 0.923,
+        "warts": 0.538
+    }
+}

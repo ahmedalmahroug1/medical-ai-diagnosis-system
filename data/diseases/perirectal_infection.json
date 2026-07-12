@@ -1,0 +1,12 @@
+{
+    "name": "perirectal infection",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.832,
+        "skin_lesion": 0.781,
+        "pain_in_testicles": 0.73,
+        "pain_of_the_anus": 0.62,
+        "swelling_of_scrotum": 0.562,
+        "abnormal_appearing_skin": 0.533
+    }
+}

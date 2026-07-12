@@ -1,0 +1,15 @@
+{
+    "name": "urge incontinence",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.697,
+        "vaginal_itching": 0.695,
+        "blood_in_urine": 0.681,
+        "frequent_urination": 0.543,
+        "involuntary_urination": 0.521,
+        "symptoms_of_bladder": 0.519,
+        "painful_urination": 0.511,
+        "excessive_urination_at_night": 0.505,
+        "constipation": 0.479
+    }
+}

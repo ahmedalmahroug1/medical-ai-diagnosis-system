@@ -1,0 +1,11 @@
+{
+    "name": "injury to the knee",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_swelling": 0.717,
+        "leg_pain": 0.698,
+        "knee_weakness": 0.679,
+        "knee_pain": 0.566,
+        "problems_with_movement": 0.358
+    }
+}

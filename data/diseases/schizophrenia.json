@@ -1,0 +1,17 @@
+{
+    "name": "schizophrenia",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.673,
+        "depression": 0.531,
+        "hysterical_behavior": 0.524,
+        "fears_and_phobias": 0.522,
+        "excessive_anger": 0.519,
+        "temper_problems": 0.507,
+        "depressive_or_psychotic_symptoms": 0.507,
+        "delusions_or_hallucinations": 0.504,
+        "low_self-esteem": 0.503,
+        "anxiety_and_nervousness": 0.485,
+        "hostile_behavior": 0.485
+    }
+}

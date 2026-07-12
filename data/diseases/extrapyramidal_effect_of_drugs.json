@@ -1,0 +1,12 @@
+{
+    "name": "extrapyramidal effect of drugs",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.892,
+        "restlessness": 0.831,
+        "abnormal_involuntary_movements": 0.627,
+        "seizures": 0.554,
+        "anxiety_and_nervousness": 0.542,
+        "arm_stiffness_or_tightness": 0.53
+    }
+}

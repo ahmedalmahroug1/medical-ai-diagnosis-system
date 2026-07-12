@@ -1,0 +1,16 @@
+{
+    "name": "oral thrush (yeast infection)",
+    "category": "unknown",
+    "symptoms": {
+        "irritable_infant": 0.687,
+        "constipation": 0.668,
+        "tongue_lesions": 0.524,
+        "cough": 0.511,
+        "nasal_congestion": 0.505,
+        "mouth_pain": 0.505,
+        "mouth_ulcer": 0.504,
+        "fever": 0.495,
+        "skin_rash": 0.486,
+        "sore_throat": 0.482
+    }
+}

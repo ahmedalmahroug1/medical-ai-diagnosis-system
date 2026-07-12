@@ -1,0 +1,8 @@
+{
+    "name": "pulmonic valve disease",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 1.0,
+        "emotional_symptoms": 1.0
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "seborrheic dermatitis",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.659,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.53,
+        "irregular_appearing_scalp": 0.52,
+        "skin_lesion": 0.52,
+        "dry_or_flaky_scalp": 0.52,
+        "itching_of_skin": 0.515,
+        "skin_growth": 0.512,
+        "symptoms_of_the_face": 0.51,
+        "skin_rash": 0.507,
+        "too_little_hair": 0.502,
+        "abnormal_appearing_skin": 0.5
+    }
+}

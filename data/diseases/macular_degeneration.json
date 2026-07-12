@@ -1,0 +1,17 @@
+{
+    "name": "macular degeneration",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.674,
+        "foreign_body_sensation_in_eye": 0.539,
+        "blindness": 0.523,
+        "lacrimation": 0.514,
+        "abnormal_movement_of_eyelid": 0.508,
+        "bleeding_from_eye": 0.501,
+        "spots_or_clouds_in_vision": 0.499,
+        "pain_in_eye": 0.497,
+        "diminished_vision": 0.496,
+        "itchiness_of_eye": 0.492,
+        "symptoms_of_eye": 0.491
+    }
+}

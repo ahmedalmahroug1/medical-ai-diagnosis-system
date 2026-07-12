@@ -1,0 +1,10 @@
+{
+    "name": "magnesium deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "shortness_of_breath": 0.886,
+        "dizziness": 0.743,
+        "leg_pain": 0.514
+    }
+}

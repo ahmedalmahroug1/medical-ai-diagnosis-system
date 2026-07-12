@@ -1,0 +1,9 @@
+{
+    "name": "dislocation of the foot",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 1.0,
+        "elbow_weakness": 0.947,
+        "foot_or_toe_pain": 0.474
+    }
+}

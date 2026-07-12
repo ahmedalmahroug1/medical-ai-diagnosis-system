@@ -1,0 +1,12 @@
+{
+    "name": "injury to internal organ",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 0.847,
+        "sharp_chest_pain": 0.794,
+        "retention_of_urine": 0.756,
+        "back_pain": 0.679,
+        "side_pain": 0.618,
+        "sharp_abdominal_pain": 0.565
+    }
+}

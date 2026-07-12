@@ -1,0 +1,9 @@
+{
+    "name": "hirschsprung disease",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.947,
+        "sharp_abdominal_pain": 0.842,
+        "constipation": 0.632
+    }
+}

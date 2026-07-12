@@ -1,0 +1,16 @@
+{
+    "name": "flu",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 0.661,
+        "headache": 0.654,
+        "nausea": 0.526,
+        "chills": 0.514,
+        "diarrhea": 0.511,
+        "ache_all_over": 0.51,
+        "coryza": 0.499,
+        "cough": 0.495,
+        "fever": 0.483,
+        "vomiting": 0.48
+    }
+}

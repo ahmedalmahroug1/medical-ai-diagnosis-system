@@ -43,6 +43,7 @@ Design choices (and why):
 
 from __future__ import annotations
 
+import uuid
 from datetime import datetime, timezone
 from typing import Annotated, Any
 
@@ -197,6 +198,25 @@ class Report(_Base):
     doctor_notes: str | None = None
 
 
+class Prescription(_Base):
+    """
+    A STRUCTURED medication order proposed by the system, carrying its own approval gate.
+    It has NO authority until a clinician APPROVES it (mirrors `Report`): the patient is told
+    only a preliminary suggestion to confirm with a clinician, while the doctor independently
+    approves, edits, or rejects each prescription. `prescription_id` lets the doctor UI act on
+    one specific item.
+    """
+    prescription_id: str = Field(default_factory=lambda: uuid.uuid4().hex)
+    medication: str
+    dose: str | None = None
+    frequency: str | None = None
+    rationale: str = ""
+    status: ReportStatus = ReportStatus.PENDING_APPROVAL
+    reviewed_at: datetime | None = None
+    reviewed_by: str | None = None
+    doctor_notes: str | None = None
+
+
 class PastVisitSummary(_Base):
     """
     A lightweight pointer to a completed visit, stored on the permanent record
@@ -225,6 +245,11 @@ class PatientRecord(_Base):
     # Demographics
     age: int | None = None
     sex: Sex = Sex.UNKNOWN
+
+    # Preferred conversation language ("ar" | "en"; "" = not chosen yet). Asked once, then
+    # LOCKED for every later visit: the concierge greets and replies in this language and only
+    # an EXPLICIT patient request changes it (mid-conversation script changes must not).
+    preferred_language: str = ""
 
     # Longitudinal medical memory (the "remember the patient" requirement)
     chronic_conditions: list[str] = Field(default_factory=list)
@@ -259,12 +284,26 @@ class VisitState(_Base):
     patient_id: str
     route: Route = Route.UNKNOWN              # which path this encounter is on
 
+    # Cross-path workflow (suspend/resume). When a path SUSPENDS itself to let
+    # another path run for a while — e.g. the Diagnosis path pausing for a
+    # Test-Review round trip — it records here the route to resume once the
+    # interim path is done. The interim path READS this to decide where to hand
+    # control back; it never learns who suspended it (same blackboard discipline
+    # as the agents). None when no resume is pending. It lives on the VISIT, not
+    # the session, so a round trip survives even across sessions of one encounter.
+    resume_route: Route | None = None
+
     chief_complaint: str | None = None
 
     # Diagnostic working state (filled as the encounter progresses)
     structured_symptoms: dict[str, Any] = Field(default_factory=dict)
     differential: list[Hypothesis] = Field(default_factory=list)
     recommended_tests: list[RecommendedTest] = Field(default_factory=list)
+    # Objective lab results entered by the patient (canonical lab name -> value),
+    # written by the LAB_REVIEW path to close the diagnosis loop. Additive and
+    # migration-free: visits persist as JSON, so visits saved before this field
+    # existed load with an empty dict.
+    lab_results: dict[str, float] = Field(default_factory=dict)
     evidence: list[EvidenceItem] = Field(default_factory=list)
     working_diagnosis: WorkingDiagnosis | None = None
 
@@ -273,6 +312,10 @@ class VisitState(_Base):
     image_findings: list[dict[str, Any]] = Field(default_factory=list)
 
     report: Report | None = None
+
+    # Structured medication orders proposed by the system, each pending clinician approval.
+    # Additive and migration-free (visits persist as JSON), like `lab_results` above.
+    prescriptions: list[Prescription] = Field(default_factory=list)
 
     started_at: datetime = Field(default_factory=_utcnow)
     ended_at: datetime | None = None

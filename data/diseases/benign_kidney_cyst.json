@@ -1,0 +1,13 @@
+{
+    "name": "benign kidney cyst",
+    "category": "unknown",
+    "symptoms": {
+        "impotence": 0.743,
+        "vomiting": 0.684,
+        "involuntary_urination": 0.675,
+        "blood_in_urine": 0.568,
+        "sharp_abdominal_pain": 0.534,
+        "side_pain": 0.49,
+        "low_back_pain": 0.466
+    }
+}

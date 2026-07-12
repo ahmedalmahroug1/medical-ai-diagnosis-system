@@ -1,0 +1,10 @@
+{
+    "name": "vesicoureteral reflux",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.8,
+        "blood_in_urine": 0.8,
+        "suprapubic_pain": 0.7,
+        "fever": 0.6
+    }
+}

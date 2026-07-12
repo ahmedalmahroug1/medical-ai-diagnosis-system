@@ -1,0 +1,16 @@
+{
+    "name": "vaginal yeast infection",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.724,
+        "itching_of_skin": 0.523,
+        "vaginal_itching": 0.512,
+        "vaginal_pain": 0.51,
+        "lower_abdominal_pain": 0.505,
+        "vulvar_irritation": 0.502,
+        "painful_urination": 0.484,
+        "vaginal_discharge": 0.484,
+        "vaginal_redness": 0.474,
+        "sharp_abdominal_pain": 0.456
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "priapism",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 1.0,
+        "penis_pain": 0.833,
+        "painful_urination": 0.667,
+        "elbow_weakness": 0.5
+    }
+}

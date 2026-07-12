@@ -1,0 +1,14 @@
+{
+    "name": "atrial fibrillation",
+    "category": "unknown",
+    "symptoms": {
+        "palpitations": 0.647,
+        "dizziness": 0.618,
+        "increased_heart_rate": 0.603,
+        "shortness_of_breath": 0.588,
+        "sharp_chest_pain": 0.544,
+        "decreased_heart_rate": 0.529,
+        "fatigue": 0.529,
+        "irregular_heartbeat": 0.485
+    }
+}

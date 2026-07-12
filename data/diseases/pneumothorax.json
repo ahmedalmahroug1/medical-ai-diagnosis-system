@@ -1,0 +1,14 @@
+{
+    "name": "pneumothorax",
+    "category": "unknown",
+    "symptoms": {
+        "shoulder_pain": 0.743,
+        "drug_abuse": 0.736,
+        "side_pain": 0.561,
+        "shortness_of_breath": 0.551,
+        "back_pain": 0.534,
+        "hurts_to_breath": 0.527,
+        "cough": 0.507,
+        "sharp_chest_pain": 0.486
+    }
+}

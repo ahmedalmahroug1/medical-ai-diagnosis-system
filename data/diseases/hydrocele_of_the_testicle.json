@@ -1,0 +1,14 @@
+{
+    "name": "hydrocele of the testicle",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.85,
+        "groin_mass": 0.529,
+        "swelling_of_scrotum": 0.524,
+        "mass_in_scrotum": 0.511,
+        "pain_in_testicles": 0.502,
+        "lower_abdominal_pain": 0.502,
+        "groin_pain": 0.489,
+        "retention_of_urine": 0.48
+    }
+}

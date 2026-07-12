@@ -1,0 +1,8 @@
+{
+    "name": "sporotrichosis",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_pain": 1.0,
+        "knee_pain": 1.0
+    }
+}

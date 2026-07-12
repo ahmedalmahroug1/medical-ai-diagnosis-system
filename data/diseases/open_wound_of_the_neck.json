@@ -1,0 +1,11 @@
+{
+    "name": "open wound of the neck",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.938,
+        "ache_all_over": 0.656,
+        "skin_lesion": 0.625,
+        "peripheral_edema": 0.594,
+        "abnormal_appearing_skin": 0.531
+    }
+}

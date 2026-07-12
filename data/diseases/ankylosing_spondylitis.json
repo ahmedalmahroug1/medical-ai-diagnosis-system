@@ -1,0 +1,16 @@
+{
+    "name": "ankylosing spondylitis",
+    "category": "unknown",
+    "symptoms": {
+        "paresthesia": 0.741,
+        "elbow_pain": 0.521,
+        "ache_all_over": 0.51,
+        "low_back_pain": 0.508,
+        "stiffness_all_over": 0.505,
+        "knee_pain": 0.505,
+        "lower_body_pain": 0.485,
+        "back_pain": 0.48,
+        "leg_pain": 0.474,
+        "hip_pain": 0.474
+    }
+}

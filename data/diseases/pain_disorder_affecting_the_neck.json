@@ -1,0 +1,15 @@
+{
+    "name": "pain disorder affecting the neck",
+    "category": "unknown",
+    "symptoms": {
+        "neck_stiffness_or_tightness": 0.765,
+        "arm_pain": 0.693,
+        "headache": 0.587,
+        "neck_pain": 0.579,
+        "back_pain": 0.517,
+        "low_back_pain": 0.517,
+        "disturbance_of_memory": 0.512,
+        "insomnia": 0.501,
+        "dizziness": 0.499
+    }
+}

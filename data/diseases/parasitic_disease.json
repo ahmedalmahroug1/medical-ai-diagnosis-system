@@ -1,0 +1,12 @@
+{
+    "name": "parasitic disease",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.919,
+        "cough": 0.797,
+        "hand_or_finger_swelling": 0.622,
+        "sharp_abdominal_pain": 0.595,
+        "abnormal_appearing_skin": 0.554,
+        "skin_rash": 0.514
+    }
+}

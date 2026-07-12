@@ -1,0 +1,12 @@
+{
+    "name": "burn",
+    "category": "unknown",
+    "symptoms": {
+        "skin_irritation": 0.772,
+        "wrist_swelling": 0.737,
+        "wrist_pain": 0.719,
+        "hand_or_finger_pain": 0.561,
+        "knee_pain": 0.544,
+        "headache": 0.544
+    }
+}

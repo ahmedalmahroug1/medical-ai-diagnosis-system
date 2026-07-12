@@ -1,0 +1,11 @@
+{
+    "name": "gestational diabetes",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_redness": 0.808,
+        "pelvic_pressure": 0.577,
+        "problems_during_pregnancy": 0.538,
+        "pain_during_pregnancy": 0.538,
+        "uterine_contractions": 0.538
+    }
+}

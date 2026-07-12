@@ -1,0 +1,10 @@
+{
+    "name": "open wound of the back",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.889,
+        "weight_gain": 0.778,
+        "skin_lesion": 0.667,
+        "lower_body_pain": 0.556
+    }
+}

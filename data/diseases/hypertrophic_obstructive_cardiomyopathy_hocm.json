@@ -1,0 +1,9 @@
+{
+    "name": "hypertrophic obstructive cardiomyopathy (hocm)",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "sharp_chest_pain": 0.667,
+        "emotional_symptoms": 0.667
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "strep throat",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.527,
+        "headache": 0.521,
+        "ear_pain": 0.517,
+        "skin_rash": 0.516,
+        "decreased_appetite": 0.507,
+        "chills": 0.506,
+        "nasal_congestion": 0.502,
+        "ache_all_over": 0.502,
+        "cough": 0.501,
+        "fever": 0.5,
+        "sore_throat": 0.488,
+        "difficulty_in_swallowing": 0.485
+    }
+}

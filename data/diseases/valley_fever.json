@@ -1,0 +1,10 @@
+{
+    "name": "valley fever",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 1.0,
+        "shortness_of_breath": 0.778,
+        "fever": 0.667,
+        "shoulder_swelling": 0.444
+    }
+}

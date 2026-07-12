@@ -1,0 +1,16 @@
+{
+    "name": "oppositional disorder",
+    "category": "unknown",
+    "symptoms": {
+        "low_self-esteem": 0.673,
+        "hostile_behavior": 0.559,
+        "excessive_anger": 0.541,
+        "fainting": 0.541,
+        "restlessness": 0.534,
+        "low_urine_output": 0.522,
+        "obsessions_and_compulsions": 0.51,
+        "antisocial_behavior": 0.501,
+        "depressive_or_psychotic_symptoms": 0.494,
+        "temper_problems": 0.471
+    }
+}

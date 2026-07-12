@@ -1,0 +1,16 @@
+{
+    "name": "fracture of the arm",
+    "category": "unknown",
+    "symptoms": {
+        "shoulder_stiffness_or_tightness": 0.689,
+        "wrist_swelling": 0.556,
+        "arm_pain": 0.54,
+        "elbow_pain": 0.531,
+        "elbow_swelling": 0.519,
+        "shoulder_pain": 0.513,
+        "arm_swelling": 0.501,
+        "wrist_pain": 0.497,
+        "arm_stiffness_or_tightness": 0.487,
+        "wrist_stiffness_or_tightness": 0.451
+    }
+}

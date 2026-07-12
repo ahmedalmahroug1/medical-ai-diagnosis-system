@@ -1,0 +1,17 @@
+{
+    "name": "actinic keratosis",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_face": 0.699,
+        "irregular_appearing_scalp": 0.528,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.524,
+        "skin_moles": 0.518,
+        "itching_of_skin": 0.515,
+        "skin_growth": 0.505,
+        "abnormal_appearing_skin": 0.505,
+        "skin_irritation": 0.497,
+        "skin_rash": 0.496,
+        "skin_swelling": 0.495,
+        "skin_lesion": 0.485
+    }
+}

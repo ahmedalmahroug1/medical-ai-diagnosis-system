@@ -1,0 +1,16 @@
+{
+    "name": "crohn disease",
+    "category": "unknown",
+    "symptoms": {
+        "pain_of_the_anus": 0.785,
+        "nausea": 0.537,
+        "sharp_abdominal_pain": 0.532,
+        "vomiting": 0.503,
+        "regurgitation": 0.497,
+        "regurgitation.1": 0.497,
+        "diarrhea": 0.495,
+        "burning_abdominal_pain": 0.495,
+        "blood_in_stool": 0.492,
+        "rectal_bleeding": 0.452
+    }
+}

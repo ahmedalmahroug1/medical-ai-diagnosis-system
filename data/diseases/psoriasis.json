@@ -1,0 +1,17 @@
+{
+    "name": "psoriasis",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.651,
+        "skin_rash": 0.554,
+        "irregular_appearing_scalp": 0.535,
+        "itchy_scalp": 0.513,
+        "skin_growth": 0.511,
+        "skin_moles": 0.51,
+        "itching_of_skin": 0.5,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.498,
+        "abnormal_appearing_skin": 0.497,
+        "joint_pain": 0.492,
+        "skin_lesion": 0.489
+    }
+}

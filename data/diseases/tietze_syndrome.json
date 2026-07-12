@@ -1,0 +1,14 @@
+{
+    "name": "tietze syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_breathing": 0.745,
+        "cough": 0.697,
+        "nausea": 0.679,
+        "sharp_chest_pain": 0.553,
+        "chest_tightness": 0.535,
+        "rib_pain": 0.514,
+        "shortness_of_breath": 0.508,
+        "loss_of_sensation": 0.498
+    }
+}

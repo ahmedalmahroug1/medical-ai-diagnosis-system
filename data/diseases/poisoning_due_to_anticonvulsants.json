@@ -1,0 +1,10 @@
+{
+    "name": "poisoning due to anticonvulsants",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 0.854,
+        "depression": 0.829,
+        "problems_with_movement": 0.683,
+        "dizziness": 0.585
+    }
+}

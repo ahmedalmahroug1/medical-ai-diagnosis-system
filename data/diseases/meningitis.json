@@ -1,0 +1,14 @@
+{
+    "name": "meningitis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.778,
+        "nausea": 0.761,
+        "fever": 0.532,
+        "vomiting": 0.529,
+        "ache_all_over": 0.515,
+        "neck_pain": 0.512,
+        "headache": 0.485,
+        "neck_stiffness_or_tightness": 0.458
+    }
+}

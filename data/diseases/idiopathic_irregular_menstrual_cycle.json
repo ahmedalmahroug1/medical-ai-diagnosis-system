@@ -1,0 +1,17 @@
+{
+    "name": "idiopathic irregular menstrual cycle",
+    "category": "unknown",
+    "symptoms": {
+        "cramps_and_spasms": 0.673,
+        "unpredictable_menstruation": 0.515,
+        "heavy_menstrual_flow": 0.515,
+        "long_menstrual_periods": 0.513,
+        "pelvic_pain": 0.507,
+        "painful_menstruation": 0.507,
+        "frequent_menstruation": 0.507,
+        "lower_abdominal_pain": 0.5,
+        "sharp_abdominal_pain": 0.497,
+        "intermenstrual_bleeding": 0.493,
+        "infertility": 0.49
+    }
+}

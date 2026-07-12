@@ -1,0 +1,16 @@
+{
+    "name": "laryngitis",
+    "category": "unknown",
+    "symptoms": {
+        "throat_feels_tight": 0.692,
+        "difficulty_speaking": 0.661,
+        "sore_throat": 0.516,
+        "fever": 0.515,
+        "nasal_congestion": 0.513,
+        "ear_pain": 0.513,
+        "cough": 0.512,
+        "coryza": 0.503,
+        "difficulty_in_swallowing": 0.496,
+        "hoarse_voice": 0.481
+    }
+}

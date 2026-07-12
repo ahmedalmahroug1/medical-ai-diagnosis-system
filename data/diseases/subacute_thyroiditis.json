@@ -1,0 +1,11 @@
+{
+    "name": "subacute thyroiditis",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_stool": 0.967,
+        "palpitations": 0.833,
+        "problems_during_pregnancy": 0.8,
+        "pain_during_pregnancy": 0.6,
+        "uterine_contractions": 0.6
+    }
+}

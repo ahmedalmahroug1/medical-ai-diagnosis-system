@@ -1,0 +1,13 @@
+{
+    "name": "bone disorder",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 0.765,
+        "leg_cramps_or_spasms": 0.722,
+        "leg_pain": 0.69,
+        "muscle_stiffness_or_tightness": 0.686,
+        "knee_pain": 0.541,
+        "bones_are_painful": 0.518,
+        "back_pain": 0.498
+    }
+}

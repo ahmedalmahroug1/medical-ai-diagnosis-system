@@ -1,0 +1,18 @@
+{
+    "name": "infectious gastroenteritis",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.523,
+        "decreased_appetite": 0.521,
+        "diarrhea": 0.513,
+        "headache": 0.509,
+        "chills": 0.505,
+        "vomiting": 0.504,
+        "burning_abdominal_pain": 0.501,
+        "fever": 0.501,
+        "sharp_abdominal_pain": 0.5,
+        "fluid_retention": 0.498,
+        "flu-like_syndrome": 0.483,
+        "blood_in_stool": 0.479
+    }
+}

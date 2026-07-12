@@ -1,0 +1,9 @@
+{
+    "name": "histoplasmosis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 1.0,
+        "elbow_weakness": 1.0,
+        "lacrimation": 0.6
+    }
+}

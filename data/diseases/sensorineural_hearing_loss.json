@@ -1,0 +1,16 @@
+{
+    "name": "sensorineural hearing loss",
+    "category": "unknown",
+    "symptoms": {
+        "hoarse_voice": 0.665,
+        "throat_feels_tight": 0.651,
+        "ear_pain": 0.533,
+        "nasal_congestion": 0.524,
+        "plugged_feeling_in_ear": 0.504,
+        "diminished_hearing": 0.502,
+        "fluid_in_ear": 0.493,
+        "itchy_ear(s)": 0.49,
+        "ringing_in_ear": 0.488,
+        "dizziness": 0.479
+    }
+}

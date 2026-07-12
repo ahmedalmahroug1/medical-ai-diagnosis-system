@@ -1,0 +1,16 @@
+{
+    "name": "delirium",
+    "category": "unknown",
+    "symptoms": {
+        "slurring_words": 0.761,
+        "problems_with_movement": 0.533,
+        "hostile_behavior": 0.512,
+        "delusions_or_hallucinations": 0.507,
+        "difficulty_speaking": 0.503,
+        "focal_weakness": 0.503,
+        "abnormal_involuntary_movements": 0.498,
+        "depressive_or_psychotic_symptoms": 0.497,
+        "disturbance_of_memory": 0.497,
+        "depression": 0.468
+    }
+}

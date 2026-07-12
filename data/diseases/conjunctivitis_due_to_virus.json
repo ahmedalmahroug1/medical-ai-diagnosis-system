@@ -1,0 +1,16 @@
+{
+    "name": "conjunctivitis due to virus",
+    "category": "unknown",
+    "symptoms": {
+        "lacrimation": 0.684,
+        "diminished_vision": 0.683,
+        "nasal_congestion": 0.511,
+        "pain_in_eye": 0.51,
+        "swollen_eye": 0.507,
+        "white_discharge_from_eye": 0.501,
+        "eye_redness": 0.496,
+        "itchiness_of_eye": 0.496,
+        "fever": 0.492,
+        "cough": 0.482
+    }
+}

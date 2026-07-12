@@ -1,0 +1,12 @@
+{
+    "name": "stricture of the esophagus",
+    "category": "unknown",
+    "symptoms": {
+        "heartburn": 0.826,
+        "sharp_chest_pain": 0.779,
+        "difficulty_in_swallowing": 0.709,
+        "problems_with_movement": 0.709,
+        "vomiting": 0.686,
+        "regurgitation.1": 0.547
+    }
+}

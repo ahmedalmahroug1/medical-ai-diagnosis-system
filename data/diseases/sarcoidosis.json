@@ -1,0 +1,14 @@
+{
+    "name": "sarcoidosis",
+    "category": "unknown",
+    "symptoms": {
+        "facial_pain": 0.745,
+        "sharp_chest_pain": 0.724,
+        "pain_in_eye": 0.688,
+        "peripheral_edema": 0.567,
+        "cough": 0.539,
+        "headache": 0.539,
+        "shortness_of_breath": 0.521,
+        "chest_tightness": 0.506
+    }
+}

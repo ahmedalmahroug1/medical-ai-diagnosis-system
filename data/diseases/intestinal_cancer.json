@@ -1,0 +1,11 @@
+{
+    "name": "intestinal cancer",
+    "category": "unknown",
+    "symptoms": {
+        "throat_feels_tight": 0.939,
+        "foot_or_toe_swelling": 0.755,
+        "neck_mass": 0.735,
+        "sharp_abdominal_pain": 0.714,
+        "diarrhea": 0.51
+    }
+}

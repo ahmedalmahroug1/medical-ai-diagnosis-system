@@ -1,0 +1,12 @@
+{
+    "name": "poisoning due to analgesics",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.879,
+        "depression": 0.606,
+        "abusing_alcohol": 0.561,
+        "depressive_or_psychotic_symptoms": 0.545,
+        "vomiting": 0.545,
+        "problems_during_pregnancy": 0.485
+    }
+}

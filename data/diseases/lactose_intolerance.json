@@ -1,0 +1,12 @@
+{
+    "name": "lactose intolerance",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.854,
+        "flatulence": 0.745,
+        "impotence": 0.737,
+        "burning_abdominal_pain": 0.569,
+        "shortness_of_breath": 0.555,
+        "diarrhea": 0.511
+    }
+}

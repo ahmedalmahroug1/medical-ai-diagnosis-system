@@ -1,0 +1,10 @@
+{
+    "name": "ependymoma",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "emotional_symptoms": 0.895,
+        "diminished_vision": 0.737,
+        "pain_in_eye": 0.632
+    }
+}

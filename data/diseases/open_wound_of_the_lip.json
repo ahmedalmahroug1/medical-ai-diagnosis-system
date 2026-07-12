@@ -1,0 +1,11 @@
+{
+    "name": "open wound of the lip",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_ulcer": 1.0,
+        "lip_swelling": 0.538,
+        "mouth_pain": 0.5,
+        "dry_lips": 0.462,
+        "facial_pain": 0.308
+    }
+}

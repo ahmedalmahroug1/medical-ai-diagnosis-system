@@ -1,0 +1,17 @@
+{
+    "name": "pyelonephritis",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.684,
+        "low_back_pain": 0.52,
+        "frequent_urination": 0.518,
+        "side_pain": 0.517,
+        "nausea": 0.515,
+        "lower_abdominal_pain": 0.508,
+        "painful_urination": 0.506,
+        "vomiting": 0.496,
+        "blood_in_urine": 0.496,
+        "suprapubic_pain": 0.481,
+        "back_pain": 0.468
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "osteomyelitis",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.856,
+        "difficulty_speaking": 0.723,
+        "arm_swelling": 0.649,
+        "skin_lesion": 0.59,
+        "skin_on_leg_or_foot_looks_infected": 0.553,
+        "hand_or_finger_pain": 0.543,
+        "hand_or_finger_swelling": 0.505
+    }
+}

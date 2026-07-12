@@ -1,0 +1,13 @@
+{
+    "name": "myasthenia gravis",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.91,
+        "dizziness": 0.903,
+        "coughing_up_sputum": 0.679,
+        "double_vision": 0.612,
+        "weakness": 0.604,
+        "fatigue": 0.582,
+        "slurring_words": 0.515
+    }
+}

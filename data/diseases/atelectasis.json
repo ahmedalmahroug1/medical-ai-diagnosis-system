@@ -1,0 +1,12 @@
+{
+    "name": "atelectasis",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.859,
+        "dizziness": 0.828,
+        "sore_throat": 0.707,
+        "shortness_of_breath": 0.626,
+        "cough": 0.616,
+        "sharp_chest_pain": 0.596
+    }
+}

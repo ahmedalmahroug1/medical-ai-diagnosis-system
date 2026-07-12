@@ -1,0 +1,15 @@
+{
+    "name": "shingles (herpes zoster)",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 0.807,
+        "headache": 0.726,
+        "skin_rash": 0.588,
+        "skin_lesion": 0.586,
+        "back_pain": 0.538,
+        "abnormal_appearing_skin": 0.536,
+        "itching_of_skin": 0.536,
+        "facial_pain": 0.528,
+        "pain_in_eye": 0.528
+    }
+}

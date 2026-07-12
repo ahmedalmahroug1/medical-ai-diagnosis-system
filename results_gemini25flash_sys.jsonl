@@ -1,0 +1,12 @@
+{"id": "ddxplus-032728", "expected": "Acute dystonic reactions", "candidates": [], "latency_s": 901.2, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-024507", "expected": "URTI", "candidates": [], "latency_s": 898.6, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-014889", "expected": "HIV (initial infection)", "candidates": [], "latency_s": 879.3, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-014889", "expected": "HIV (initial infection)", "candidates": [], "latency_s": 905.5, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-000620", "expected": "Croup", "candidates": [], "latency_s": 899.5, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-000620", "expected": "Croup", "candidates": [], "latency_s": 899.6, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-045651", "expected": "Whooping cough", "candidates": [], "latency_s": 903.4, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-045651", "expected": "Whooping cough", "candidates": [], "latency_s": 899.9, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-018612", "expected": "Acute dystonic reactions", "candidates": [], "latency_s": 900.6, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-018612", "expected": "Acute dystonic reactions", "candidates": [], "latency_s": 900.6, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-037744", "expected": "Viral pharyngitis", "candidates": [], "latency_s": 897.5, "top1": false, "top3": false, "top5": false, "top10": false}
+{"id": "ddxplus-037744", "expected": "Viral pharyngitis", "candidates": [], "latency_s": 899.4, "top1": false, "top3": false, "top5": false, "top10": false}

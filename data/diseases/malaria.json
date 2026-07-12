@@ -1,0 +1,10 @@
+{
+    "name": "malaria",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 1.0,
+        "headache": 0.867,
+        "knee_lump_or_mass": 0.8,
+        "fever": 0.667
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "atrophic vaginitis",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_urine": 0.778,
+        "vaginal_itching": 0.723,
+        "suprapubic_pain": 0.681,
+        "pain_during_intercourse": 0.544,
+        "painful_urination": 0.535,
+        "frequent_urination": 0.523,
+        "involuntary_urination": 0.511,
+        "vaginal_discharge": 0.486
+    }
+}

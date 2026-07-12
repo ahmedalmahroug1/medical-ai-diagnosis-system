@@ -1,0 +1,10 @@
+{
+    "name": "thyroid disease",
+    "category": "unknown",
+    "symptoms": {
+        "lump_in_throat": 0.941,
+        "throat_feels_tight": 0.882,
+        "neck_mass": 0.824,
+        "difficulty_in_swallowing": 0.647
+    }
+}

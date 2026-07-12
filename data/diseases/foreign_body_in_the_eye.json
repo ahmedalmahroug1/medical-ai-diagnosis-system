@@ -1,0 +1,14 @@
+{
+    "name": "foreign body in the eye",
+    "category": "unknown",
+    "symptoms": {
+        "white_discharge_from_eye": 0.819,
+        "symptoms_of_eye": 0.68,
+        "eye_redness": 0.53,
+        "itchiness_of_eye": 0.523,
+        "eye_burns_or_stings": 0.516,
+        "foreign_body_sensation_in_eye": 0.502,
+        "pain_in_eye": 0.498,
+        "lacrimation": 0.463
+    }
+}

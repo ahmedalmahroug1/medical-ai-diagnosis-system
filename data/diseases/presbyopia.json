@@ -1,0 +1,13 @@
+{
+    "name": "presbyopia",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_eye": 0.816,
+        "abnormal_movement_of_eyelid": 0.745,
+        "foreign_body_sensation_in_eye": 0.712,
+        "difficulty_speaking": 0.684,
+        "symptoms_of_eye": 0.608,
+        "spots_or_clouds_in_vision": 0.599,
+        "diminished_vision": 0.594
+    }
+}

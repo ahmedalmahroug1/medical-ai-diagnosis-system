@@ -1,0 +1,14 @@
+{
+    "name": "nerve impingement near the shoulder",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.807,
+        "neck_pain": 0.675,
+        "problems_with_movement": 0.543,
+        "shoulder_pain": 0.539,
+        "elbow_pain": 0.514,
+        "shoulder_stiffness_or_tightness": 0.514,
+        "arm_pain": 0.5,
+        "shoulder_weakness": 0.486
+    }
+}

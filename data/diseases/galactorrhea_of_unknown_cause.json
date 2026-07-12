@@ -1,0 +1,10 @@
+{
+    "name": "galactorrhea of unknown cause",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "pain_or_soreness_of_breast": 0.545,
+        "bleeding_or_discharge_from_nipple": 0.545,
+        "emotional_symptoms": 0.455
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "injury to the hand",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.889,
+        "hand_or_finger_swelling": 0.587,
+        "hand_or_finger_pain": 0.579,
+        "joint_pain": 0.571,
+        "wrist_pain": 0.548,
+        "hand_or_finger_stiffness_or_tightness": 0.516,
+        "skin_growth": 0.476
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "fracture of the rib",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.664,
+        "back_pain": 0.528,
+        "rib_pain": 0.528,
+        "back_mass_or_lump": 0.524,
+        "side_pain": 0.523,
+        "bones_are_painful": 0.519,
+        "sharp_chest_pain": 0.519,
+        "hurts_to_breath": 0.519,
+        "ache_all_over": 0.507,
+        "hip_pain": 0.505,
+        "shoulder_pain": 0.501
+    }
+}

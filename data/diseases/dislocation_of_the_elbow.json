@@ -1,0 +1,13 @@
+{
+    "name": "dislocation of the elbow",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_swelling": 0.643,
+        "irritable_infant": 0.631,
+        "arm_stiffness_or_tightness": 0.619,
+        "wrist_pain": 0.512,
+        "arm_pain": 0.512,
+        "depression": 0.476,
+        "elbow_pain": 0.417
+    }
+}

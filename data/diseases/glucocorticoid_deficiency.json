@@ -1,0 +1,9 @@
+{
+    "name": "glucocorticoid deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.941,
+        "shortness_of_breath": 0.824,
+        "diarrhea": 0.765
+    }
+}

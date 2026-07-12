@@ -1,0 +1,12 @@
+{
+    "name": "aplastic anemia",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.914,
+        "slurring_words": 0.586,
+        "weakness": 0.571,
+        "nausea": 0.514,
+        "fatigue": 0.5,
+        "fever": 0.429
+    }
+}

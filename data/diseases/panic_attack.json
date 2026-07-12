@@ -1,0 +1,13 @@
+{
+    "name": "panic attack",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 0.793,
+        "chest_tightness": 0.793,
+        "sharp_chest_pain": 0.755,
+        "irregular_heartbeat": 0.729,
+        "weakness": 0.569,
+        "shortness_of_breath": 0.559,
+        "loss_of_sensation": 0.548
+    }
+}

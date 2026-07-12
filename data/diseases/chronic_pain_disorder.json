@@ -1,0 +1,16 @@
+{
+    "name": "chronic pain disorder",
+    "category": "unknown",
+    "symptoms": {
+        "pelvic_pain": 0.668,
+        "leg_pain": 0.665,
+        "low_back_pain": 0.536,
+        "ache_all_over": 0.533,
+        "back_pain": 0.517,
+        "knee_pain": 0.508,
+        "headache": 0.502,
+        "hip_pain": 0.495,
+        "sharp_abdominal_pain": 0.49,
+        "shoulder_pain": 0.48
+    }
+}

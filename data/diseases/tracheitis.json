@@ -1,0 +1,13 @@
+{
+    "name": "tracheitis",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.873,
+        "hoarse_voice": 0.714,
+        "shortness_of_breath": 0.693,
+        "cough": 0.571,
+        "fever": 0.534,
+        "sore_throat": 0.534,
+        "sneezing": 0.529
+    }
+}

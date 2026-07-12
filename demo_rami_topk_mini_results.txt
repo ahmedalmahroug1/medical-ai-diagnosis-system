@@ -1,0 +1,50 @@
+==================================================================================
+  Dr. Rami DEMO — history-only top-k diagnostic accuracy (DEMO ONLY, not thesis)
+  doctor=gpt-4o-mini  patient=gpt-4o-mini  temp=0  max_turns=8
+  one case per DDXPlus non-emergent pathology (36-case subset)
+----------------------------------------------------------------------------------
+  cases=36  scored=36  errors=0
+  top-1  = 12/36  (33%)
+  top-3  = 20/36  (56%)
+  top-5  = 21/36  (58%)
+  top-10 = 21/36  (58%)
+==================================================================================
+
+expected condition             rank   first prediction
+----------------------------------------------------------------------------------
+URTI                              ·   COVID-19
+Pancreatic neoplasm               ·   Pancreatitis (Pancreas inflammation)
+Acute dystonic reactions          ·   Anxiety
+Viral pharyngitis                @2   Tonsillitis (التهاب اللوزتين)
+PSVT                              ·   Tension-type headache (صداع توتري)
+Pulmonary neoplasm               @3   Pulmonary embolism (انسداد رئوي)
+Bronchiolitis                     ·   Pneumonia (التهاب الرئة)
+Cluster headache                 @3   Sinusitis (التهاب الجيوب الأنفية)
+Pulmonary embolism               @1   Pulmonary embolism (انسداد رئوي)
+Spontaneous rib fracture          ·   Pulmonary Embolism
+Whooping cough                   @4   Acute bronchitis
+Tuberculosis                     @1   Tuberculosis (سل)
+Inguinal hernia                  @1   Inguinal Hernia
+Myasthenia gravis                @1   Myasthenia Gravis
+Pneumonia                        @1   Pneumonia (التهاب الرئة)
+Chagas                            ·   Kidney stones (حصى الكلى)
+Scombroid food poisoning          ·   Allergic reaction (e.g., anaphylaxis)
+Bronchiectasis                    ·   Pneumonia (التهاب رئوي)
+Influenza                        @1   Viral infection (e.g., influenza)
+Localized edema                   ·   Deep Vein Thrombosis (DVT)
+Bronchitis                       @2   Pneumonia (التهاب الرئة)
+Acute rhinosinusitis             @1   Sinusitis (Sinus Infection)
+Anemia                            ·   Tension-type headache
+Atrial fibrillation              @2   Pulmonary Embolism (PE)
+SLE                              @1   Systemic lupus erythematosus (SLE)
+Acute laryngitis                 @3   Acute Pharyngitis (Sore Throat)
+Stable angina                    @2   Myocardial Infarction (Heart Attack)
+Acute otitis media               @1   Acute Otitis Media (Middle Ear Infection)
+HIV (initial infection)           ·   Meningitis
+GERD                             @1   Gastroesophageal reflux disease (GERD)
+Bronchospasm / acute asthma e    @1   Asthma exacerbation
+Sarcoidosis                       ·   Nerve compression (e.g., sciatica)
+Allergic sinusitis               @2   Asthma
+Panic attack                      ·   Kidney stones (حصى الكلى)
+Croup                             ·   Asthma
+Chronic rhinosinusitis           @1   Sinusitis (التهاب الجيوب الأنفية)

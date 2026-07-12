@@ -1,0 +1,15 @@
+{
+    "name": "benign paroxysmal positional vertical (bppv)",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.772,
+        "fainting": 0.682,
+        "headache": 0.544,
+        "nausea": 0.524,
+        "dizziness": 0.521,
+        "vomiting": 0.517,
+        "problems_with_movement": 0.515,
+        "weakness": 0.501,
+        "frontal_headache": 0.499
+    }
+}

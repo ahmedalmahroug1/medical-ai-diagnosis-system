@@ -1,0 +1,13 @@
+{
+    "name": "fracture of the pelvis",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 0.821,
+        "knee_pain": 0.75,
+        "ache_all_over": 0.538,
+        "back_pain": 0.533,
+        "hip_pain": 0.489,
+        "leg_pain": 0.478,
+        "groin_pain": 0.467
+    }
+}

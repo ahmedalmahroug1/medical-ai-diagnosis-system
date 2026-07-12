@@ -1,0 +1,16 @@
+{
+    "name": "conduct disorder",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 0.676,
+        "lack_of_growth": 0.664,
+        "hostile_behavior": 0.529,
+        "temper_problems": 0.521,
+        "depressive_or_psychotic_symptoms": 0.51,
+        "seizures": 0.505,
+        "excessive_anger": 0.505,
+        "depression": 0.486,
+        "hysterical_behavior": 0.483,
+        "fainting": 0.467
+    }
+}

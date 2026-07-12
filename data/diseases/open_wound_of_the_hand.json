@@ -1,0 +1,10 @@
+{
+    "name": "open wound of the hand",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 0.75,
+        "hand_or_finger_stiffness_or_tightness": 0.5,
+        "skin_on_arm_or_hand_looks_infected": 0.5,
+        "hand_or_finger_swelling": 0.5
+    }
+}

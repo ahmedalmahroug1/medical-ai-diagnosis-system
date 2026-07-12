@@ -1,0 +1,16 @@
+{
+    "name": "chronic otitis media",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.661,
+        "painful_sinuses": 0.647,
+        "fever": 0.535,
+        "nasal_congestion": 0.511,
+        "pulling_at_ears": 0.51,
+        "allergic_reaction": 0.504,
+        "redness_in_ear": 0.504,
+        "ear_pain": 0.501,
+        "plugged_feeling_in_ear": 0.501,
+        "fluid_in_ear": 0.489
+    }
+}

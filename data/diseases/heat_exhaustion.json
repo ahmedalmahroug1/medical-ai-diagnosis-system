@@ -1,0 +1,14 @@
+{
+    "name": "heat exhaustion",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.837,
+        "vomiting": 0.712,
+        "weakness": 0.534,
+        "fainting": 0.511,
+        "fluid_retention": 0.504,
+        "dizziness": 0.5,
+        "sharp_chest_pain": 0.496,
+        "headache": 0.477
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "poisoning due to opioids",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "difficulty_speaking": 1.0,
+        "drug_abuse": 0.778,
+        "depressive_or_psychotic_symptoms": 0.778
+    }
+}

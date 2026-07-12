@@ -1,0 +1,9 @@
+{
+    "name": "primary thrombocythemia",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "flatulence": 1.0,
+        "fatigue": 1.0
+    }
+}

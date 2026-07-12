@@ -1,0 +1,10 @@
+{
+    "name": "metabolic disorder",
+    "category": "unknown",
+    "symptoms": {
+        "jaundice": 0.971,
+        "arm_stiffness_or_tightness": 0.824,
+        "smoking_problems": 0.471,
+        "weight_gain": 0.353
+    }
+}

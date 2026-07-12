@@ -1,0 +1,16 @@
+{
+    "name": "cataract",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.72,
+        "symptoms_of_eye": 0.524,
+        "blindness": 0.516,
+        "lacrimation": 0.506,
+        "cloudy_eye": 0.506,
+        "pain_in_eye": 0.504,
+        "spots_or_clouds_in_vision": 0.493,
+        "abnormal_movement_of_eyelid": 0.488,
+        "itchiness_of_eye": 0.471,
+        "diminished_vision": 0.458
+    }
+}

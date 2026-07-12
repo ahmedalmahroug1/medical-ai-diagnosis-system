@@ -1,0 +1,10 @@
+{
+    "name": "hemophilia",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.905,
+        "frontal_headache": 0.905,
+        "bleeding_gums": 0.619,
+        "leg_pain": 0.524
+    }
+}

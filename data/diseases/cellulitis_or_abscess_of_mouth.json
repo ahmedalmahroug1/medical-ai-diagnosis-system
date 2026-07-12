@@ -1,0 +1,13 @@
+{
+    "name": "cellulitis or abscess of mouth",
+    "category": "unknown",
+    "symptoms": {
+        "throat_swelling": 0.899,
+        "abnormal_appearing_skin": 0.783,
+        "sore_throat": 0.638,
+        "lip_swelling": 0.616,
+        "skin_growth": 0.572,
+        "toothache": 0.522,
+        "difficulty_in_swallowing": 0.471
+    }
+}

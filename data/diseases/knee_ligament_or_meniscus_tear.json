@@ -1,0 +1,13 @@
+{
+    "name": "knee ligament or meniscus tear",
+    "category": "unknown",
+    "symptoms": {
+        "knee_lump_or_mass": 0.868,
+        "leg_weakness": 0.566,
+        "knee_stiffness_or_tightness": 0.566,
+        "knee_weakness": 0.557,
+        "knee_swelling": 0.528,
+        "knee_pain": 0.509,
+        "leg_stiffness_or_tightness": 0.462
+    }
+}

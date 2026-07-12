@@ -1,0 +1,13 @@
+{
+    "name": "fracture of the shoulder",
+    "category": "unknown",
+    "symptoms": {
+        "neck_swelling": 0.833,
+        "shoulder_swelling": 0.648,
+        "shoulder_pain": 0.537,
+        "bones_are_painful": 0.531,
+        "arm_pain": 0.512,
+        "arm_stiffness_or_tightness": 0.512,
+        "shoulder_stiffness_or_tightness": 0.463
+    }
+}

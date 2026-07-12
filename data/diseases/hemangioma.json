@@ -1,0 +1,16 @@
+{
+    "name": "hemangioma",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.675,
+        "irregular_appearing_scalp": 0.673,
+        "skin_moles": 0.512,
+        "skin_lesion": 0.506,
+        "skin_growth": 0.506,
+        "lymphedema": 0.497,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.497,
+        "abnormal_appearing_skin": 0.496,
+        "skin_swelling": 0.482,
+        "irregular_appearing_nails": 0.478
+    }
+}

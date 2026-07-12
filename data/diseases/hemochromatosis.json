@@ -1,0 +1,9 @@
+{
+    "name": "hemochromatosis",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 1.0,
+        "ache_all_over": 0.667,
+        "abnormal_appearing_skin": 0.667
+    }
+}

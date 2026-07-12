@@ -1,0 +1,11 @@
+{
+    "name": "esophageal cancer",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.896,
+        "stomach_bloating": 0.766,
+        "shortness_of_breath": 0.727,
+        "decreased_appetite": 0.597,
+        "hoarse_voice": 0.532
+    }
+}

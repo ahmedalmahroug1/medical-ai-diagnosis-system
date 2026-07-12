@@ -1,0 +1,18 @@
+{
+    "name": "dental caries",
+    "category": "unknown",
+    "symptoms": {
+        "facial_pain": 0.522,
+        "peripheral_edema": 0.519,
+        "restlessness": 0.518,
+        "gum_pain": 0.516,
+        "mouth_pain": 0.512,
+        "ear_pain": 0.51,
+        "toothache": 0.508,
+        "pain_in_gums": 0.506,
+        "jaw_swelling": 0.5,
+        "neck_swelling": 0.499,
+        "skin_irritation": 0.488,
+        "skin_swelling": 0.481
+    }
+}

@@ -36,6 +36,7 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+from app.config import settings
 from app.core.enums import TriageLevel
 from app.core.state import ConsultationState, SafetyResult
 from app.llm.base import LLMError, LLMGateway, ModelTier
@@ -111,6 +112,10 @@ class SafetyGuard:
         self._model = model
 
     async def check(self, *, message: str, state: ConsultationState) -> SafetyResult:
+        if not settings.ENABLE_SAFETY_GUARD:
+            logger.info("SafetyGuard bypassed via configuration (ENABLE_SAFETY_GUARD=False)")
+            return SafetyResult(triage_level=TriageLevel.ROUTINE, red_flags=[], advice=None)
+
         rule_finding = evaluate_rules(message)
         llm_level, llm_reasons, llm_advice = await self._llm_assess(
             message, state, rule_finding

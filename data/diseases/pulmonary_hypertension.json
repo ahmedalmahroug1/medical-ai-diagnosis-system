@@ -1,0 +1,15 @@
+{
+    "name": "pulmonary hypertension",
+    "category": "unknown",
+    "symptoms": {
+        "feeling_ill": 0.758,
+        "apnea": 0.657,
+        "sharp_chest_pain": 0.522,
+        "palpitations": 0.52,
+        "difficulty_breathing": 0.52,
+        "shortness_of_breath": 0.516,
+        "fatigue": 0.509,
+        "hemoptysis": 0.498,
+        "cough": 0.493
+    }
+}

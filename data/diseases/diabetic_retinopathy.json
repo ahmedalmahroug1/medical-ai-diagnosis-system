@@ -1,0 +1,15 @@
+{
+    "name": "diabetic retinopathy",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_movement_of_eyelid": 0.748,
+        "foreign_body_sensation_in_eye": 0.706,
+        "double_vision": 0.511,
+        "symptoms_of_eye": 0.504,
+        "itchiness_of_eye": 0.504,
+        "diminished_vision": 0.502,
+        "spots_or_clouds_in_vision": 0.496,
+        "lacrimation": 0.493,
+        "pain_in_eye": 0.478
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "rectal disorder",
+    "category": "unknown",
+    "symptoms": {
+        "heartburn": 0.673,
+        "pain_of_the_anus": 0.53,
+        "constipation": 0.524,
+        "sharp_abdominal_pain": 0.52,
+        "burning_abdominal_pain": 0.517,
+        "rectal_bleeding": 0.511,
+        "cramps_and_spasms": 0.498,
+        "diarrhea": 0.492,
+        "blood_in_stool": 0.491,
+        "melena": 0.481,
+        "itching_of_the_anus": 0.472
+    }
+}

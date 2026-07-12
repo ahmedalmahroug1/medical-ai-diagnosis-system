@@ -1,0 +1,13 @@
+{
+    "name": "overflow incontinence",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.797,
+        "impotence": 0.774,
+        "suprapubic_pain": 0.712,
+        "retention_of_urine": 0.538,
+        "involuntary_urination": 0.533,
+        "symptoms_of_bladder": 0.495,
+        "blood_in_urine": 0.481
+    }
+}

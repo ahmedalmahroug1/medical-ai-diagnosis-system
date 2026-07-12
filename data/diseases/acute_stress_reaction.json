@@ -1,0 +1,17 @@
+{
+    "name": "acute stress reaction",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.67,
+        "sharp_chest_pain": 0.532,
+        "headache": 0.516,
+        "dizziness": 0.513,
+        "depressive_or_psychotic_symptoms": 0.512,
+        "fatigue": 0.509,
+        "burning_abdominal_pain": 0.505,
+        "insomnia": 0.499,
+        "depression": 0.498,
+        "shortness_of_breath": 0.491,
+        "anxiety_and_nervousness": 0.49
+    }
+}

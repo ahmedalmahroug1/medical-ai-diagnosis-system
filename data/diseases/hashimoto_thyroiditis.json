@@ -1,0 +1,8 @@
+{
+    "name": "hashimoto thyroiditis",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 1.0,
+        "weight_gain": 1.0
+    }
+}

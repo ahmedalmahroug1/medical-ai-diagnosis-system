@@ -1,0 +1,11 @@
+{
+    "name": "premature ovarian failure",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.938,
+        "absence_of_menstruation": 0.708,
+        "weight_gain": 0.646,
+        "infertility": 0.562,
+        "pelvic_pain": 0.458
+    }
+}

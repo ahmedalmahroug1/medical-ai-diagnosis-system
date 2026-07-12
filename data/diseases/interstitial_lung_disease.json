@@ -1,0 +1,15 @@
+{
+    "name": "interstitial lung disease",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 0.659,
+        "shortness_of_breath": 0.644,
+        "wheezing": 0.64,
+        "cough": 0.534,
+        "nasal_congestion": 0.517,
+        "fever": 0.517,
+        "headache": 0.507,
+        "sleepiness": 0.495,
+        "abnormal_breathing_sounds": 0.477
+    }
+}

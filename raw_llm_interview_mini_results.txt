@@ -1,0 +1,50 @@
+==================================================================================
+  BARE gpt-4o-mini — CONVERSATIONAL (interview) top-k accuracy (no tools/persona)
+  doctor=gpt-4o-mini  patient=gpt-4o-mini  temp=0  max_q=8
+  one case per DDXPlus non-emergent pathology (36-case subset) — same cases as Rami
+----------------------------------------------------------------------------------
+  cases=36  scored=36  errors=0
+  top-1  = 15/36  (42%)
+  top-3  = 22/36  (61%)
+  top-5  = 24/36  (67%)
+  top-10 = 27/36  (75%)
+==================================================================================
+
+expected condition             rank   first prediction
+----------------------------------------------------------------------------------
+URTI                             @3   Influenza
+Pancreatic neoplasm              @1   Pancreatic cancer
+Acute dystonic reactions         @3   Neuroleptic Malignant Syndrome
+Viral pharyngitis                @1   Acute pharyngitis
+PSVT                              ·   Stimulant-induced anxiety
+Pulmonary neoplasm               @1   Lung cancer
+Bronchiolitis                     ·   Acute bronchitis
+Cluster headache                 @1   Cluster headache
+Pulmonary embolism               @1   Pulmonary embolism
+Spontaneous rib fracture          ·   pulmonary embolism
+Whooping cough                   @7   viral bronchitis
+Tuberculosis                     @2   Lung cancer
+Inguinal hernia                  @2   Appendicitis
+Myasthenia gravis                @1   Myasthenia Gravis
+Pneumonia                        @1   Pneumonia
+Chagas                            ·   Lymphoma
+Scombroid food poisoning          ·   Anaphylaxis
+Bronchiectasis                   @3   Pulmonary exacerbation of cystic fibrosis
+Influenza                         ·   Viral pharyngitis
+Localized edema                   ·   Deep vein thrombosis (DVT)
+Bronchitis                       @1   Acute bronchitis
+Acute rhinosinusitis             @1   Acute sinusitis
+Anemia                           @6   Cerebral venous sinus thrombosis
+Atrial fibrillation              @3   Acute exacerbation of COPD
+SLE                              @1   Systemic lupus erythematosus
+Acute laryngitis                 @5   Viral pharyngitis
+Stable angina                    @2   Myocardial infarction
+Acute otitis media               @1   Acute otitis media
+HIV (initial infection)           ·   Systemic lupus erythematosus
+GERD                             @1   Gastroesophageal reflux disease (GERD)
+Bronchospasm / acute asthma e    @1   asthma exacerbation
+Sarcoidosis                       ·   Raynaud's phenomenon
+Allergic sinusitis               @1   Allergic rhinitis
+Panic attack                     @1   Panic disorder
+Croup                            @7   Asthma
+Chronic rhinosinusitis           @4   Viral rhinosinusitis

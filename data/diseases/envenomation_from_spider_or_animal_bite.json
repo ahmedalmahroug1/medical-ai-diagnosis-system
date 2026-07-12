@@ -1,0 +1,15 @@
+{
+    "name": "envenomation from spider or animal bite",
+    "category": "unknown",
+    "symptoms": {
+        "arm_swelling": 0.745,
+        "itching_of_skin": 0.684,
+        "paresthesia": 0.519,
+        "hand_or_finger_swelling": 0.516,
+        "fluid_retention": 0.512,
+        "allergic_reaction": 0.51,
+        "skin_swelling": 0.495,
+        "abnormal_appearing_skin": 0.492,
+        "foot_or_toe_swelling": 0.484
+    }
+}

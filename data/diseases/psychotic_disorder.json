@@ -1,0 +1,17 @@
+{
+    "name": "psychotic disorder",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.691,
+        "hostile_behavior": 0.543,
+        "fears_and_phobias": 0.516,
+        "delusions_or_hallucinations": 0.516,
+        "depression": 0.513,
+        "temper_problems": 0.513,
+        "abusing_alcohol": 0.504,
+        "depressive_or_psychotic_symptoms": 0.498,
+        "hysterical_behavior": 0.498,
+        "excessive_anger": 0.497,
+        "anxiety_and_nervousness": 0.481
+    }
+}

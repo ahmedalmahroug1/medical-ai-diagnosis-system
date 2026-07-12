@@ -1,0 +1,13 @@
+{
+    "name": "stress incontinence",
+    "category": "unknown",
+    "symptoms": {
+        "hot_flashes": 0.808,
+        "intermenstrual_bleeding": 0.702,
+        "retention_of_urine": 0.694,
+        "painful_urination": 0.686,
+        "frequent_urination": 0.565,
+        "involuntary_urination": 0.525,
+        "blood_in_urine": 0.502
+    }
+}

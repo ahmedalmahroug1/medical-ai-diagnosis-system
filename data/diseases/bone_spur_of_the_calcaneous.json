@@ -1,0 +1,11 @@
+{
+    "name": "bone spur of the calcaneous",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_pain": 0.968,
+        "foot_or_toe_pain": 0.806,
+        "ankle_pain": 0.613,
+        "foot_or_toe_swelling": 0.516,
+        "leg_pain": 0.484
+    }
+}

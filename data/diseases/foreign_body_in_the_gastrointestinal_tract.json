@@ -1,0 +1,12 @@
+{
+    "name": "foreign body in the gastrointestinal tract",
+    "category": "unknown",
+    "symptoms": {
+        "recent_weight_loss": 0.819,
+        "lump_in_throat": 0.78,
+        "vomiting_blood": 0.638,
+        "difficulty_in_swallowing": 0.559,
+        "vomiting": 0.52,
+        "sharp_abdominal_pain": 0.457
+    }
+}

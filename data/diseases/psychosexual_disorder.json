@@ -1,0 +1,13 @@
+{
+    "name": "psychosexual disorder",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.833,
+        "depression": 0.625,
+        "premature_ejaculation": 0.518,
+        "fatigue": 0.506,
+        "loss_of_sex_drive": 0.5,
+        "pain_during_intercourse": 0.494,
+        "impotence": 0.488
+    }
+}

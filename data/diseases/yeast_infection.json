@@ -1,0 +1,15 @@
+{
+    "name": "yeast infection",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.723,
+        "frequent_urination": 0.666,
+        "sharp_abdominal_pain": 0.655,
+        "vaginal_discharge": 0.54,
+        "vaginal_itching": 0.536,
+        "skin_rash": 0.53,
+        "vaginal_pain": 0.521,
+        "diaper_rash": 0.521,
+        "pelvic_pain": 0.506
+    }
+}

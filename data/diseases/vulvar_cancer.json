@@ -1,0 +1,9 @@
+{
+    "name": "vulvar cancer",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 1.0,
+        "back_pain": 0.833,
+        "emotional_symptoms": 0.667
+    }
+}

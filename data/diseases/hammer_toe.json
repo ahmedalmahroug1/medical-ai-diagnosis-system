@@ -1,0 +1,10 @@
+{
+    "name": "hammer toe",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.889,
+        "skin_lesion": 0.667,
+        "foot_or_toe_pain": 0.556,
+        "loss_of_sensation": 0.444
+    }
+}

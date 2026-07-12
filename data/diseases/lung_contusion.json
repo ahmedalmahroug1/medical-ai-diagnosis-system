@@ -1,0 +1,10 @@
+{
+    "name": "lung contusion",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 1.0,
+        "sharp_chest_pain": 0.8,
+        "ache_all_over": 0.733,
+        "back_pain": 0.6
+    }
+}

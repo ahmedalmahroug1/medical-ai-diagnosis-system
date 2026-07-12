@@ -1,0 +1,10 @@
+{
+    "name": "hemolytic anemia",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.926,
+        "nausea": 0.778,
+        "fatigue": 0.667,
+        "cough": 0.593
+    }
+}

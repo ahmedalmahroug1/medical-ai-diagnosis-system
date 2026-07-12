@@ -1,0 +1,12 @@
+{
+    "name": "retinopathy due to high blood pressure",
+    "category": "unknown",
+    "symptoms": {
+        "pus_draining_from_ear": 0.848,
+        "foreign_body_sensation_in_eye": 0.71,
+        "pain_in_eye": 0.63,
+        "diminished_vision": 0.558,
+        "symptoms_of_eye": 0.551,
+        "spots_or_clouds_in_vision": 0.5
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "heart failure",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.681,
+        "difficulty_breathing": 0.518,
+        "palpitations": 0.518,
+        "sharp_chest_pain": 0.512,
+        "hurts_to_breath": 0.512,
+        "weight_gain": 0.507,
+        "leg_swelling": 0.505,
+        "fluid_retention": 0.503,
+        "chest_tightness": 0.491,
+        "weakness": 0.487,
+        "shortness_of_breath": 0.485
+    }
+}

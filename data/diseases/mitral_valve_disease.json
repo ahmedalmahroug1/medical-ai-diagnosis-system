@@ -1,0 +1,15 @@
+{
+    "name": "mitral valve disease",
+    "category": "unknown",
+    "symptoms": {
+        "sweating": 0.687,
+        "shortness_of_breath": 0.679,
+        "irregular_heartbeat": 0.663,
+        "chest_tightness": 0.546,
+        "nightmares": 0.526,
+        "dizziness": 0.516,
+        "fatigue": 0.502,
+        "sharp_chest_pain": 0.496,
+        "increased_heart_rate": 0.474
+    }
+}

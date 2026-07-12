@@ -1,0 +1,14 @@
+{
+    "name": "injury of the ankle",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.797,
+        "ankle_pain": 0.555,
+        "joint_pain": 0.544,
+        "foot_or_toe_weakness": 0.544,
+        "foot_or_toe_swelling": 0.538,
+        "ankle_swelling": 0.522,
+        "leg_pain": 0.505,
+        "foot_or_toe_pain": 0.462
+    }
+}

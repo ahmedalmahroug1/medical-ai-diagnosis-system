@@ -1,0 +1,8 @@
+{
+    "name": "diabetes",
+    "category": "unknown",
+    "symptoms": {
+        "weight_gain": 1.0,
+        "thirst": 1.0
+    }
+}

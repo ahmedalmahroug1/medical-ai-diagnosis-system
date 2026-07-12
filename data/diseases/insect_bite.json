@@ -1,0 +1,16 @@
+{
+    "name": "insect bite",
+    "category": "unknown",
+    "symptoms": {
+        "leg_swelling": 0.688,
+        "hand_or_finger_swelling": 0.677,
+        "skin_rash": 0.537,
+        "peripheral_edema": 0.525,
+        "abnormal_appearing_skin": 0.516,
+        "itching_of_skin": 0.513,
+        "skin_lesion": 0.507,
+        "skin_swelling": 0.489,
+        "fluid_retention": 0.489,
+        "lip_swelling": 0.481
+    }
+}

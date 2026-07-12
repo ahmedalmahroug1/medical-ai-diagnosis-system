@@ -1,0 +1,14 @@
+{
+    "name": "vasculitis",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_swelling": 0.769,
+        "leg_stiffness_or_tightness": 0.746,
+        "dizziness": 0.525,
+        "headache": 0.518,
+        "skin_lesion": 0.515,
+        "lymphedema": 0.508,
+        "leg_pain": 0.495,
+        "skin_rash": 0.485
+    }
+}

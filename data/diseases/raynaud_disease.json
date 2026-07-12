@@ -1,0 +1,9 @@
+{
+    "name": "raynaud disease",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 1.0,
+        "hand_or_finger_swelling": 0.917,
+        "loss_of_sensation": 0.583
+    }
+}

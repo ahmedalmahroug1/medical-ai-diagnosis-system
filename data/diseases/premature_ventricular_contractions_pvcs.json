@@ -1,0 +1,14 @@
+{
+    "name": "premature ventricular contractions (pvcs)",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.778,
+        "impotence": 0.683,
+        "sleepiness": 0.671,
+        "palpitations": 0.551,
+        "chest_tightness": 0.548,
+        "sharp_chest_pain": 0.545,
+        "irregular_heartbeat": 0.538,
+        "fainting": 0.523
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "scleritis",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.935,
+        "headache": 0.717,
+        "eye_redness": 0.652,
+        "spots_or_clouds_in_vision": 0.565,
+        "pain_in_eye": 0.522
+    }
+}

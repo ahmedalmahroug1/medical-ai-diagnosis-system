@@ -1,0 +1,15 @@
+{
+    "name": "balanitis",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.756,
+        "painful_urination": 0.661,
+        "skin_rash": 0.502,
+        "cough": 0.502,
+        "diaper_rash": 0.5,
+        "penis_redness": 0.493,
+        "abnormal_appearing_skin": 0.489,
+        "itching_of_skin": 0.48,
+        "penis_pain": 0.454
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "mononucleosis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.795,
+        "swollen_lymph_nodes": 0.716,
+        "feeling_ill": 0.692,
+        "sore_throat": 0.547,
+        "fever": 0.535,
+        "headache": 0.52,
+        "skin_rash": 0.514,
+        "nasal_congestion": 0.489
+    }
+}

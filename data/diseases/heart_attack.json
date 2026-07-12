@@ -1,0 +1,17 @@
+{
+    "name": "heart attack",
+    "category": "unknown",
+    "symptoms": {
+        "heartburn": 0.65,
+        "fainting": 0.538,
+        "nausea": 0.534,
+        "increased_heart_rate": 0.524,
+        "arm_pain": 0.509,
+        "burning_chest_pain": 0.506,
+        "irregular_heartbeat": 0.497,
+        "shortness_of_breath": 0.496,
+        "chest_tightness": 0.491,
+        "sweating": 0.491,
+        "sharp_chest_pain": 0.49
+    }
+}

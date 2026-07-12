@@ -1,0 +1,47 @@
+Provider=groq  reasoning=llama-3.1-8b-instant  fast=llama-3.1-8b-instant  patient=llama-3.1-8b-instant  tag=llama8b6
+Cases=6 (per_pathology=1)  configs=['raw', 'sys', 'max']  max_interview=6
+
+=== config 'raw' — 0/6 done, 6 to run ===
+  [001/6] X   URTI                           -> Meningitis
+  [002/6] t5  Pancreatic neoplasm            -> Cholangiocarcinoma
+  [003/6] X   Acute dystonic reactions       -> Thyroid storm
+  [004/6] t10 Viral pharyngitis              -> Acute Tonsillitis
+  [005/6] X   PSVT                           -> Caffeine and stimulant-induced migraine
+  [006/6] t5  Pulmonary neoplasm             -> Pulmonary Embolism
+
+=== config 'sys' — 0/6 done, 6 to run ===
+  [001/6] X   URTI                           -> Infection or fever
+  [002/6] X   Pancreatic neoplasm            -> Infectious Gastroenteritis
+  [003/6] X   Acute dystonic reactions       -> Medication side effect (stimulant)
+  [004/6] t5  Viral pharyngitis              -> Tonsillitis
+  [005/6] X   PSVT                           -> Anxiety or panic attack
+  [006/6] t5  Pulmonary neoplasm             -> Pulmonary Embolism
+
+=== config 'max' — 0/6 done, 6 to run ===
+  [001/6] X   URTI                           -> Sinusitis
+WARNING:app.execution.executor: Task 'working_diagnosis' timed out after 60.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: working_diagnosis)
+  [002/6] X   Pancreatic neoplasm            -> ?
+WARNING:app.llm.openai_gateway: LLM attempt 9/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 10/11 failed (model=llama-3.1-8b-instant): Connection error.
+  [003/6] X   Acute dystonic reactions       -> Myasthenia Gravis
+WARNING:app.execution.executor: Task 'working_diagnosis' timed out after 60.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: working_diagnosis)
+  [004/6] X   Viral pharyngitis              -> ?
+  [005/6] X   PSVT                           -> LLM call failed after 11 attempt(s): Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kwv8vnkqfw09b9bbz78970xv` service tier `on_dema
+WARNING:app.llm.openai_gateway: LLM attempt 3/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 4/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 5/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 6/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 7/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 8/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 9/11 failed (model=llama-3.1-8b-instant): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 10/11 failed (model=llama-3.1-8b-instant): Connection error.
+  [006/6] X   Pulmonary neoplasm             -> LLM call failed after 11 attempt(s): Connection error.
+
+============================================================
+HONEST EVAL SUMMARY — groq / llama-3.1-8b-instant — 6 cases
+============================================================
+results_llama8b6_raw N=  6  t1=0% t3=33% t5=33% t10=50%
+results_llama8b6_sys N=  6  t1=0% t3=33% t5=33% t10=33%
+results_llama8b6_max N=  6  t1=0% t3=0% t5=0% t10=0%

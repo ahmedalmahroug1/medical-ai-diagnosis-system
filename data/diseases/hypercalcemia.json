@@ -1,0 +1,10 @@
+{
+    "name": "hypercalcemia",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 1.0,
+        "weakness": 0.8,
+        "dizziness": 0.5,
+        "loss_of_sensation": 0.5
+    }
+}

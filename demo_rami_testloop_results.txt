@@ -1,0 +1,23 @@
+==================================================================================
+  Dr. Rami DEMO — test-loop diagnostic accuracy (DEMO ONLY, not thesis numbers)
+  history -> Rami orders tests -> oracle reports results -> final diagnosis
+  doctor=gpt-4o  patient=gpt-4o-mini  oracle=gpt-4o-mini
+  10 pathologies that FAILED history-only (top-k run)
+----------------------------------------------------------------------------------
+  before (history only)  top-1 = 0/10  (0%)
+  after  (with tests)    top-1 = 3/10  (30%)   rescued = 3
+  errors=0
+==================================================================================
+
+expected                    b>a  before(history)        after(tests)             tests
+----------------------------------------------------------------------------------
+Bronchiolitis               ✗>✗  Pneumonia              Asthma                   COVID-19 test, Chest X-ray
+Chagas                      ✗>✗  Lymphoma               Infectious mononucleosi  Complete blood count (CBC), HIV te
+Croup                       ✗>✗  Asthma                 Asthma with concurrent   Allergy Test, Spirometry
+HIV (initial infection)     ✗>✗  Herpes Simplex Virus   Temporal Arteritis       Blood test for inflammatory marker
+Influenza                   ✗>✓  Mononucleosis          Viral Pharyngitis (Infl  Monospot test, Throat swab culture
+PSVT                        ✗>✗  Tension-type headache  Caffeine withdrawal hea  Basic metabolic panel, Caffeine le
+Pancreatic neoplasm         ✗>✓  Gallstones             Pancreatic mass (possib  Abdominal ultrasound, Liver functi
+Panic attack                ✗>✗  Kidney stones (Nephro  Pending CT scan results  
+Sarcoidosis                 ✗>✗  Peripheral neuropathy  Mild nerve compression,  MRI of the lumbar spine, Nerve con
+Spontaneous rib fracture    ✗>✓  Pulmonary embolism     Pleuritic chest pain du  CT pulmonary angiogram, Chest X-ra

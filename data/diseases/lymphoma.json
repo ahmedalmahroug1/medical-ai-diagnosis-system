@@ -1,0 +1,13 @@
+{
+    "name": "lymphoma",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 0.835,
+        "hoarse_voice": 0.752,
+        "itchy_ear(s)": 0.744,
+        "neck_mass": 0.579,
+        "regurgitation": 0.579,
+        "regurgitation.1": 0.579,
+        "fatigue": 0.466
+    }
+}

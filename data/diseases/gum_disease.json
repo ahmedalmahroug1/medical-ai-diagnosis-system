@@ -1,0 +1,17 @@
+{
+    "name": "gum disease",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_ulcer": 0.696,
+        "toothache": 0.532,
+        "ear_pain": 0.532,
+        "gum_pain": 0.521,
+        "facial_pain": 0.512,
+        "jaw_swelling": 0.511,
+        "peripheral_edema": 0.507,
+        "bleeding_gums": 0.503,
+        "fever": 0.497,
+        "pain_in_gums": 0.484,
+        "lip_swelling": 0.479
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "hemorrhoids",
+    "category": "unknown",
+    "symptoms": {
+        "heartburn": 0.686,
+        "lower_body_pain": 0.522,
+        "constipation": 0.518,
+        "rectal_bleeding": 0.517,
+        "changes_in_stool_appearance": 0.51,
+        "mass_or_swelling_around_the_anus": 0.499,
+        "itching_of_the_anus": 0.499,
+        "melena": 0.498,
+        "blood_in_stool": 0.496,
+        "pain_of_the_anus": 0.492,
+        "sharp_abdominal_pain": 0.489
+    }
+}

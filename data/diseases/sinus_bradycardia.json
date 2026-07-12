@@ -1,0 +1,17 @@
+{
+    "name": "sinus bradycardia",
+    "category": "unknown",
+    "symptoms": {
+        "chest_tightness": 0.682,
+        "irregular_heartbeat": 0.538,
+        "fainting": 0.52,
+        "decreased_heart_rate": 0.518,
+        "increased_heart_rate": 0.515,
+        "sharp_chest_pain": 0.504,
+        "feeling_ill": 0.502,
+        "palpitations": 0.496,
+        "weakness": 0.496,
+        "shortness_of_breath": 0.495,
+        "dizziness": 0.494
+    }
+}

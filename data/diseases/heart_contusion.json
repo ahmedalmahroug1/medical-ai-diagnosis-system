@@ -1,0 +1,8 @@
+{
+    "name": "heart contusion",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 1.0,
+        "elbow_weakness": 0.818
+    }
+}

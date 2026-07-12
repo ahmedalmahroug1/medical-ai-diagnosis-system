@@ -1,0 +1,15 @@
+{
+    "name": "cirrhosis",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting_blood": 0.767,
+        "blood_in_stool": 0.707,
+        "upper_abdominal_pain": 0.695,
+        "abdominal_distention": 0.553,
+        "shortness_of_breath": 0.547,
+        "peripheral_edema": 0.547,
+        "regurgitation": 0.517,
+        "regurgitation.1": 0.517,
+        "sharp_abdominal_pain": 0.498
+    }
+}

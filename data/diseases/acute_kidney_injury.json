@@ -1,0 +1,17 @@
+{
+    "name": "acute kidney injury",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.683,
+        "weakness": 0.541,
+        "vomiting": 0.533,
+        "nausea": 0.515,
+        "kidney_mass": 0.504,
+        "peripheral_edema": 0.502,
+        "sharp_chest_pain": 0.501,
+        "sharp_abdominal_pain": 0.5,
+        "shortness_of_breath": 0.497,
+        "dizziness": 0.488,
+        "symptoms_of_the_kidneys": 0.476
+    }
+}

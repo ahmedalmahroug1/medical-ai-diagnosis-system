@@ -1,0 +1,16 @@
+{
+    "name": "mononeuritis",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 0.663,
+        "leg_pain": 0.663,
+        "wrist_pain": 0.53,
+        "hand_or_finger_weakness": 0.525,
+        "ankle_pain": 0.518,
+        "arm_pain": 0.509,
+        "loss_of_sensation": 0.506,
+        "elbow_pain": 0.499,
+        "foot_or_toe_pain": 0.494,
+        "shoulder_pain": 0.491
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "chronic constipation",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.653,
+        "lower_abdominal_pain": 0.529,
+        "vomiting": 0.518,
+        "constipation": 0.517,
+        "pain_of_the_anus": 0.512,
+        "rectal_bleeding": 0.506,
+        "blood_in_stool": 0.503,
+        "changes_in_stool_appearance": 0.501,
+        "nausea": 0.496,
+        "burning_abdominal_pain": 0.495,
+        "sharp_abdominal_pain": 0.494
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "fracture of the facial bones",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.762,
+        "pain_in_eye": 0.695,
+        "double_vision": 0.521,
+        "facial_pain": 0.517,
+        "peripheral_edema": 0.514,
+        "headache": 0.514,
+        "redness_in_or_around_nose": 0.506,
+        "swollen_eye": 0.501,
+        "abusing_alcohol": 0.49
+    }
+}

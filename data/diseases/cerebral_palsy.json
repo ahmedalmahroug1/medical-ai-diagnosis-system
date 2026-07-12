@@ -1,0 +1,12 @@
+{
+    "name": "cerebral palsy",
+    "category": "unknown",
+    "symptoms": {
+        "infant_feeding_problem": 0.806,
+        "blindness": 0.748,
+        "lack_of_growth": 0.734,
+        "cramps_and_spasms": 0.532,
+        "problems_with_movement": 0.511,
+        "seizures": 0.511
+    }
+}

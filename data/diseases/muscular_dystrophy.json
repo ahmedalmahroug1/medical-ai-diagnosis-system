@@ -1,0 +1,11 @@
+{
+    "name": "muscular dystrophy",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.933,
+        "hip_pain": 0.933,
+        "fatigue": 0.711,
+        "nasal_congestion": 0.689,
+        "feeling_cold": 0.378
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "menopause",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.868,
+        "involuntary_urination": 0.829,
+        "hot_flashes": 0.75,
+        "sweating": 0.579,
+        "absence_of_menstruation": 0.447,
+        "unpredictable_menstruation": 0.395
+    }
+}

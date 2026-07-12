@@ -1,0 +1,15 @@
+{
+    "name": "tonsillitis",
+    "category": "unknown",
+    "symptoms": {
+        "lump_in_throat": 0.769,
+        "diminished_hearing": 0.666,
+        "abnormal_breathing_sounds": 0.554,
+        "throat_redness": 0.525,
+        "nasal_congestion": 0.52,
+        "throat_feels_tight": 0.509,
+        "swollen_or_red_tonsils": 0.507,
+        "sore_throat": 0.5,
+        "redness_in_ear": 0.498
+    }
+}

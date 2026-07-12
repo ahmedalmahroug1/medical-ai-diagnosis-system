@@ -1,0 +1,11 @@
+{
+    "name": "ectropion",
+    "category": "unknown",
+    "symptoms": {
+        "white_discharge_from_eye": 0.974,
+        "symptoms_of_eye": 0.789,
+        "eye_redness": 0.605,
+        "pain_in_eye": 0.553,
+        "lacrimation": 0.5
+    }
+}

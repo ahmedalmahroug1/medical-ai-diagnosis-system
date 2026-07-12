@@ -1,0 +1,9 @@
+{
+    "name": "obesity",
+    "category": "unknown",
+    "symptoms": {
+        "weight_gain": 1.0,
+        "sleepiness": 1.0,
+        "excessive_appetite": 0.667
+    }
+}

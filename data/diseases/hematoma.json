@@ -1,0 +1,11 @@
+{
+    "name": "hematoma",
+    "category": "unknown",
+    "symptoms": {
+        "arm_swelling": 0.967,
+        "ache_all_over": 0.783,
+        "skin_swelling": 0.733,
+        "swelling_of_scrotum": 0.717,
+        "sharp_abdominal_pain": 0.683
+    }
+}

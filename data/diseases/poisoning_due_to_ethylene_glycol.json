@@ -1,0 +1,10 @@
+{
+    "name": "poisoning due to ethylene glycol",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 1.0,
+        "depressive_or_psychotic_symptoms": 0.875,
+        "fainting": 0.542,
+        "abusing_alcohol": 0.417
+    }
+}

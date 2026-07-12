@@ -1,0 +1,12 @@
+{
+    "name": "spina bifida",
+    "category": "unknown",
+    "symptoms": {
+        "eye_moves_abnormally": 0.89,
+        "disturbance_of_memory": 0.695,
+        "skin_lesion": 0.573,
+        "back_pain": 0.561,
+        "headache": 0.549,
+        "involuntary_urination": 0.512
+    }
+}

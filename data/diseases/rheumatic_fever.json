@@ -1,0 +1,8 @@
+{
+    "name": "rheumatic fever",
+    "category": "unknown",
+    "symptoms": {
+        "knee_lump_or_mass": 1.0,
+        "itchiness_of_eye": 1.0
+    }
+}

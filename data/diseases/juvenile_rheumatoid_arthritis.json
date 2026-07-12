@@ -1,0 +1,11 @@
+{
+    "name": "juvenile rheumatoid arthritis",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.939,
+        "hand_or_finger_pain": 0.909,
+        "joint_pain": 0.667,
+        "knee_pain": 0.606,
+        "back_pain": 0.606
+    }
+}

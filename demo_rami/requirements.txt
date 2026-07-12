@@ -1,0 +1,10 @@
+# demo_rami — متطلبات نسخة العرض (معظمها مثبّت أصلاً لأجل robot/)
+openai>=1.40
+numpy
+sounddevice
+pygame
+opencv-python
+deepface
+tf-keras
+# اختياري: فقط لو استخدمت --serial بدل WiFi
+pyserial

@@ -1,0 +1,11 @@
+{
+    "name": "hypernatremia",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.905,
+        "fainting": 0.865,
+        "fever": 0.838,
+        "weakness": 0.581,
+        "difficulty_breathing": 0.473
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "trigger finger (finger disorder)",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.851,
+        "hand_or_finger_swelling": 0.632,
+        "hand_or_finger_stiffness_or_tightness": 0.552,
+        "hand_or_finger_pain": 0.54,
+        "hand_or_finger_cramps_or_spasms": 0.54,
+        "wrist_pain": 0.529
+    }
+}

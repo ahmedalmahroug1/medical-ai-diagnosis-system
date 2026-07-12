@@ -1,0 +1,14 @@
+{
+    "name": "head and neck cancer",
+    "category": "unknown",
+    "symptoms": {
+        "hemoptysis": 0.727,
+        "hoarse_voice": 0.706,
+        "plugged_feeling_in_ear": 0.675,
+        "neck_mass": 0.54,
+        "difficulty_in_swallowing": 0.537,
+        "sore_throat": 0.537,
+        "throat_feels_tight": 0.528,
+        "mouth_pain": 0.494
+    }
+}

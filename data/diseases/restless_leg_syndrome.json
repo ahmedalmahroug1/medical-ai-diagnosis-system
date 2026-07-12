@@ -1,0 +1,14 @@
+{
+    "name": "restless leg syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.806,
+        "fatigue": 0.671,
+        "headache": 0.534,
+        "abnormal_involuntary_movements": 0.512,
+        "sleepiness": 0.502,
+        "depression": 0.498,
+        "leg_pain": 0.498,
+        "apnea": 0.481
+    }
+}

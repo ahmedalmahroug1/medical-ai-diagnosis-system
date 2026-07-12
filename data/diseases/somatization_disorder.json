@@ -1,0 +1,11 @@
+{
+    "name": "somatization disorder",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 0.886,
+        "dizziness": 0.81,
+        "depression": 0.608,
+        "anxiety_and_nervousness": 0.57,
+        "ache_all_over": 0.519
+    }
+}

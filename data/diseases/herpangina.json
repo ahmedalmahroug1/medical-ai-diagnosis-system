@@ -1,0 +1,15 @@
+{
+    "name": "herpangina",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_lymph_nodes": 0.731,
+        "insomnia": 0.682,
+        "decreased_appetite": 0.527,
+        "vomiting": 0.518,
+        "cough": 0.516,
+        "fever": 0.509,
+        "skin_rash": 0.509,
+        "mouth_ulcer": 0.507,
+        "sore_throat": 0.487
+    }
+}

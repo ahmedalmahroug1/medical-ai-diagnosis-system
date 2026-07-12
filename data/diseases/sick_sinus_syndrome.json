@@ -1,0 +1,14 @@
+{
+    "name": "sick sinus syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.741,
+        "increased_heart_rate": 0.665,
+        "irregular_heartbeat": 0.582,
+        "dizziness": 0.538,
+        "fainting": 0.532,
+        "palpitations": 0.513,
+        "decreased_heart_rate": 0.468,
+        "weakness": 0.449
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "stye",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.654,
+        "eyelid_lesion_or_rash": 0.54,
+        "swollen_eye": 0.534,
+        "eyelid_swelling": 0.517,
+        "mass_on_eyelid": 0.509,
+        "eye_burns_or_stings": 0.507,
+        "pain_in_eye": 0.506,
+        "itchiness_of_eye": 0.506,
+        "abnormal_appearing_skin": 0.504,
+        "symptoms_of_eye": 0.504,
+        "eye_redness": 0.49
+    }
+}

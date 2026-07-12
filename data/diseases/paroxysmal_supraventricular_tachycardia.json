@@ -1,0 +1,15 @@
+{
+    "name": "paroxysmal supraventricular tachycardia",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.803,
+        "sharp_chest_pain": 0.539,
+        "increased_heart_rate": 0.533,
+        "chest_tightness": 0.512,
+        "irregular_heartbeat": 0.509,
+        "weakness": 0.507,
+        "palpitations": 0.504,
+        "dizziness": 0.501,
+        "shortness_of_breath": 0.496
+    }
+}

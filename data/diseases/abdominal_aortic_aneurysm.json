@@ -1,0 +1,12 @@
+{
+    "name": "abdominal aortic aneurysm",
+    "category": "unknown",
+    "symptoms": {
+        "palpitations": 0.797,
+        "burning_abdominal_pain": 0.79,
+        "shortness_of_breath": 0.761,
+        "arm_swelling": 0.761,
+        "sharp_abdominal_pain": 0.565,
+        "back_pain": 0.471
+    }
+}

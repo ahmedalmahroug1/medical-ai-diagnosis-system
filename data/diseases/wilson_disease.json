@@ -1,0 +1,9 @@
+{
+    "name": "wilson disease",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 1.0,
+        "cough": 0.929,
+        "sleepiness": 0.643
+    }
+}

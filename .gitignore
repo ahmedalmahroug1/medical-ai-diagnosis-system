@@ -1,0 +1,31 @@
+# Python caches / build
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / credentials / biometric PII — never commit
+data/patient_accounts.json
+data/face_registry.json
+data/concierge_identities.json
+.env
+*.env
+
+# Large external dataset (DDXPlus test CSV ~85 MB — download separately, keep the
+# small release_conditions.json / release_evidences.json config files)
+ddxplus/release_test_patients.csv
+
+# External reference papers (~38 MB of downloadable PDFs — not project source)
+papers/*.pdf
+
+# Editor / OS
+.DS_Store
+Thumbs.db

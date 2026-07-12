@@ -1,0 +1,9 @@
+{
+    "name": "dumping syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 1.0,
+        "nausea": 0.75,
+        "knee_lump_or_mass": 0.75
+    }
+}

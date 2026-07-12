@@ -1,0 +1,18 @@
+{
+    "name": "bursitis",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_swelling": 0.531,
+        "knee_pain": 0.518,
+        "hip_pain": 0.512,
+        "arm_swelling": 0.512,
+        "arm_pain": 0.508,
+        "elbow_pain": 0.507,
+        "arm_stiffness_or_tightness": 0.506,
+        "knee_swelling": 0.501,
+        "shoulder_stiffness_or_tightness": 0.49,
+        "leg_pain": 0.488,
+        "leg_swelling": 0.488,
+        "shoulder_pain": 0.485
+    }
+}

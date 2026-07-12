@@ -1,0 +1,10 @@
+{
+    "name": "pinguecula",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "itching_of_scrotum": 0.667,
+        "symptoms_of_eye": 0.667,
+        "lacrimation": 0.5
+    }
+}

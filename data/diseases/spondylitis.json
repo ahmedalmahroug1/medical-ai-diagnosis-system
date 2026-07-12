@@ -1,0 +1,15 @@
+{
+    "name": "spondylitis",
+    "category": "unknown",
+    "symptoms": {
+        "stiffness_all_over": 0.738,
+        "side_pain": 0.659,
+        "low_back_pain": 0.528,
+        "back_pain": 0.51,
+        "back_mass_or_lump": 0.508,
+        "lower_body_pain": 0.503,
+        "leg_pain": 0.501,
+        "hip_pain": 0.499,
+        "neck_pain": 0.481
+    }
+}

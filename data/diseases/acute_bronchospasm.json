@@ -1,0 +1,17 @@
+{
+    "name": "acute bronchospasm",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.688,
+        "cough": 0.534,
+        "sore_throat": 0.524,
+        "difficulty_breathing": 0.521,
+        "wheezing": 0.519,
+        "nasal_congestion": 0.514,
+        "sharp_chest_pain": 0.507,
+        "fever": 0.502,
+        "chest_tightness": 0.493,
+        "coryza": 0.487,
+        "shortness_of_breath": 0.486
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "viral warts",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.746,
+        "skin_swelling": 0.682,
+        "warts": 0.517,
+        "skin_lesion": 0.512,
+        "skin_growth": 0.506,
+        "abnormal_appearing_skin": 0.488,
+        "skin_moles": 0.486,
+        "acne_or_pimples": 0.475,
+        "bumps_on_penis": 0.468
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "lateral epicondylitis (tennis elbow)",
+    "category": "unknown",
+    "symptoms": {
+        "joint_pain": 0.742,
+        "hand_or_finger_stiffness_or_tightness": 0.685,
+        "hand_or_finger_pain": 0.671,
+        "arm_pain": 0.543,
+        "elbow_pain": 0.525,
+        "wrist_pain": 0.519,
+        "loss_of_sensation": 0.516,
+        "shoulder_pain": 0.466
+    }
+}

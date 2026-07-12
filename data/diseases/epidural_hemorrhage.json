@@ -1,0 +1,9 @@
+{
+    "name": "epidural hemorrhage",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "dizziness": 1.0,
+        "emotional_symptoms": 0.7
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "polycystic ovarian syndrome (pcos)",
+    "category": "unknown",
+    "symptoms": {
+        "hot_flashes": 0.828,
+        "absence_of_menstruation": 0.698,
+        "unpredictable_menstruation": 0.537,
+        "long_menstrual_periods": 0.537,
+        "weight_gain": 0.534,
+        "infertility": 0.534,
+        "pelvic_pain": 0.504,
+        "intermenstrual_bleeding": 0.489
+    }
+}

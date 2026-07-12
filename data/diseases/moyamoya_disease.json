@@ -1,0 +1,8 @@
+{
+    "name": "moyamoya disease",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "elbow_weakness": 0.917
+    }
+}

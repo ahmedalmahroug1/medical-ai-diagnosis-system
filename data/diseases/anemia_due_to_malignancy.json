@@ -1,0 +1,10 @@
+{
+    "name": "anemia due to malignancy",
+    "category": "unknown",
+    "symptoms": {
+        "flatulence": 0.917,
+        "fatigue": 0.75,
+        "shortness_of_breath": 0.667,
+        "difficulty_in_swallowing": 0.583
+    }
+}

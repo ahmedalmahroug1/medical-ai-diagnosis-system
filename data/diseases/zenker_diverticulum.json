@@ -1,0 +1,9 @@
+{
+    "name": "zenker diverticulum",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 1.0,
+        "elbow_weakness": 0.909,
+        "sharp_chest_pain": 0.818
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "name": "cushing syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 1.0,
+        "weight_gain": 0.889
+    }
+}

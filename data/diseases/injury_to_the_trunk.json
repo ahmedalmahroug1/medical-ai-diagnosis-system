@@ -1,0 +1,17 @@
+{
+    "name": "injury to the trunk",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.684,
+        "neck_pain": 0.538,
+        "back_pain": 0.516,
+        "shoulder_pain": 0.516,
+        "rib_pain": 0.509,
+        "lower_body_pain": 0.508,
+        "low_back_pain": 0.507,
+        "wrist_pain": 0.494,
+        "headache": 0.491,
+        "sharp_chest_pain": 0.486,
+        "bones_are_painful": 0.484
+    }
+}

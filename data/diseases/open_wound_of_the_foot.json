@@ -1,0 +1,12 @@
+{
+    "name": "open wound of the foot",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_pain": 0.593,
+        "foot_or_toe_lump_or_mass": 0.593,
+        "skin_on_leg_or_foot_looks_infected": 0.556,
+        "irregular_appearing_nails": 0.519,
+        "foot_or_toe_swelling": 0.481,
+        "skin_lesion": 0.481
+    }
+}

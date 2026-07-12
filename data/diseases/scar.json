@@ -1,0 +1,13 @@
+{
+    "name": "scar",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.754,
+        "skin_moles": 0.719,
+        "lip_swelling": 0.676,
+        "skin_lesion": 0.648,
+        "abnormal_appearing_skin": 0.527,
+        "itching_of_skin": 0.496,
+        "skin_growth": 0.465
+    }
+}

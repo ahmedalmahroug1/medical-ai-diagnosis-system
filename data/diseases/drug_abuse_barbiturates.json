@@ -1,0 +1,12 @@
+{
+    "name": "drug abuse (barbiturates)",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 0.871,
+        "anxiety_and_nervousness": 0.774,
+        "hostile_behavior": 0.645,
+        "drug_abuse": 0.581,
+        "abnormal_involuntary_movements": 0.581,
+        "delusions_or_hallucinations": 0.468
+    }
+}

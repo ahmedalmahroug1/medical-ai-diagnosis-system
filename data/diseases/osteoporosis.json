@@ -1,0 +1,15 @@
+{
+    "name": "osteoporosis",
+    "category": "unknown",
+    "symptoms": {
+        "leg_cramps_or_spasms": 0.78,
+        "disturbance_of_memory": 0.548,
+        "early_or_late_onset_of_menopause": 0.542,
+        "back_pain": 0.532,
+        "bones_are_painful": 0.505,
+        "hip_pain": 0.492,
+        "joint_pain": 0.489,
+        "stomach_bloating": 0.481,
+        "muscle_cramps,_contractures,_or_spasms": 0.474
+    }
+}

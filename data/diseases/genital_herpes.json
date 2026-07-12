@@ -1,0 +1,13 @@
+{
+    "name": "genital herpes",
+    "category": "unknown",
+    "symptoms": {
+        "skin_lesion": 0.744,
+        "vaginal_itching": 0.723,
+        "vaginal_discharge": 0.707,
+        "suprapubic_pain": 0.707,
+        "recent_pregnancy": 0.694,
+        "skin_rash": 0.562,
+        "painful_urination": 0.545
+    }
+}

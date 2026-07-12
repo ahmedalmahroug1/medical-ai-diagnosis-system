@@ -1,0 +1,11 @@
+{
+    "name": "erythema multiforme",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_in_swallowing": 0.884,
+        "vomiting": 0.837,
+        "skin_rash": 0.767,
+        "fever": 0.535,
+        "mouth_ulcer": 0.488
+    }
+}

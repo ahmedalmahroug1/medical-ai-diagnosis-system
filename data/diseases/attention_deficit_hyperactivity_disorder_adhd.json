@@ -1,0 +1,15 @@
+{
+    "name": "attention deficit hyperactivity disorder (adhd)",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.69,
+        "lack_of_growth": 0.659,
+        "drug_abuse": 0.637,
+        "depression": 0.521,
+        "antisocial_behavior": 0.521,
+        "temper_problems": 0.519,
+        "depressive_or_psychotic_symptoms": 0.491,
+        "anxiety_and_nervousness": 0.487,
+        "restlessness": 0.485
+    }
+}

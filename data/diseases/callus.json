@@ -1,0 +1,15 @@
+{
+    "name": "callus",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.68,
+        "skin_swelling": 0.647,
+        "foot_or_toe_swelling": 0.647,
+        "skin_growth": 0.546,
+        "foot_or_toe_pain": 0.511,
+        "skin_lesion": 0.501,
+        "irregular_appearing_nails": 0.499,
+        "abnormal_appearing_skin": 0.485,
+        "skin_rash": 0.485
+    }
+}

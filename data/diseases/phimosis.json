@@ -1,0 +1,12 @@
+{
+    "name": "phimosis",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.85,
+        "blood_in_urine": 0.583,
+        "painful_urination": 0.583,
+        "retention_of_urine": 0.533,
+        "penis_pain": 0.483,
+        "penis_redness": 0.467
+    }
+}

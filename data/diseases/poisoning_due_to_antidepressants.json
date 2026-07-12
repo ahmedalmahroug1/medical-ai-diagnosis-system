@@ -1,0 +1,10 @@
+{
+    "name": "poisoning due to antidepressants",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 0.931,
+        "drug_abuse": 0.897,
+        "emotional_symptoms": 0.621,
+        "depression": 0.621
+    }
+}

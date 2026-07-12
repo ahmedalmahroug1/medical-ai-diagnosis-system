@@ -1,0 +1,12 @@
+{
+    "name": "pericarditis",
+    "category": "unknown",
+    "symptoms": {
+        "palpitations": 0.796,
+        "lower_body_pain": 0.762,
+        "chest_tightness": 0.748,
+        "sharp_abdominal_pain": 0.701,
+        "shortness_of_breath": 0.626,
+        "sharp_chest_pain": 0.544
+    }
+}

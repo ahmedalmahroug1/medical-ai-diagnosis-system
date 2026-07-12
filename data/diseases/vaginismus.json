@@ -1,0 +1,12 @@
+{
+    "name": "vaginismus",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.935,
+        "sharp_abdominal_pain": 0.714,
+        "pelvic_pain": 0.688,
+        "vaginal_pain": 0.558,
+        "pain_during_intercourse": 0.545,
+        "lower_abdominal_pain": 0.545
+    }
+}

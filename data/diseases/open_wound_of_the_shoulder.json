@@ -1,0 +1,9 @@
+{
+    "name": "open wound of the shoulder",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 1.0,
+        "shoulder_pain": 1.0,
+        "arm_pain": 0.25
+    }
+}

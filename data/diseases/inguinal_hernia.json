@@ -1,0 +1,16 @@
+{
+    "name": "inguinal hernia",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.649,
+        "lower_abdominal_pain": 0.58,
+        "groin_pain": 0.562,
+        "groin_mass": 0.552,
+        "ache_all_over": 0.547,
+        "swollen_abdomen": 0.542,
+        "sharp_abdominal_pain": 0.535,
+        "pain_in_testicles": 0.522,
+        "swelling_of_scrotum": 0.517,
+        "mass_in_scrotum": 0.515
+    }
+}

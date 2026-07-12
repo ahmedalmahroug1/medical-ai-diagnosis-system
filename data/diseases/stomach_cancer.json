@@ -1,0 +1,13 @@
+{
+    "name": "stomach cancer",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_in_swallowing": 0.852,
+        "diarrhea": 0.852,
+        "sharp_abdominal_pain": 0.632,
+        "nausea": 0.561,
+        "burning_abdominal_pain": 0.561,
+        "vomiting": 0.51,
+        "heartburn": 0.51
+    }
+}

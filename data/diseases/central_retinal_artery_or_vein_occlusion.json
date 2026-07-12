@@ -1,0 +1,12 @@
+{
+    "name": "central retinal artery or vein occlusion",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.797,
+        "symptoms_of_eye": 0.71,
+        "pain_in_eye": 0.58,
+        "diminished_vision": 0.507,
+        "blindness": 0.507,
+        "foreign_body_sensation_in_eye": 0.478
+    }
+}

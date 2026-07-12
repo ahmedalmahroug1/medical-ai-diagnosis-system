@@ -1,0 +1,10 @@
+{
+    "name": "pneumoconiosis",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "shortness_of_breath": 0.857,
+        "cough": 0.571,
+        "fever": 0.571
+    }
+}

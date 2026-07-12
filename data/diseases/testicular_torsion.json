@@ -1,0 +1,12 @@
+{
+    "name": "testicular torsion",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.833,
+        "back_pain": 0.733,
+        "sharp_abdominal_pain": 0.622,
+        "swelling_of_scrotum": 0.567,
+        "symptoms_of_the_scrotum_and_testes": 0.533,
+        "pain_in_testicles": 0.522
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "name": "adrenal cancer",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "diminished_hearing": 1.0
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "tic (movement) disorder",
+    "category": "unknown",
+    "symptoms": {
+        "problems_with_movement": 0.885,
+        "depressive_or_psychotic_symptoms": 0.632,
+        "headache": 0.609,
+        "abnormal_movement_of_eyelid": 0.586,
+        "abnormal_involuntary_movements": 0.575,
+        "symptoms_of_eye": 0.494
+    }
+}

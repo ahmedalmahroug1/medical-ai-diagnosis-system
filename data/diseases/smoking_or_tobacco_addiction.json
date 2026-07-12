@@ -1,0 +1,17 @@
+{
+    "name": "smoking or tobacco addiction",
+    "category": "unknown",
+    "symptoms": {
+        "excessive_anger": 0.657,
+        "smoking_problems": 0.539,
+        "hurts_to_breath": 0.529,
+        "drug_abuse": 0.527,
+        "sharp_chest_pain": 0.525,
+        "coughing_up_sputum": 0.515,
+        "abusing_alcohol": 0.513,
+        "cough": 0.508,
+        "hemoptysis": 0.499,
+        "headache": 0.499,
+        "shortness_of_breath": 0.496
+    }
+}

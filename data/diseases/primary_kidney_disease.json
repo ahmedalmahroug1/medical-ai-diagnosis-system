@@ -1,0 +1,11 @@
+{
+    "name": "primary kidney disease",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.971,
+        "peripheral_edema": 0.647,
+        "impotence": 0.529,
+        "symptoms_of_the_kidneys": 0.5,
+        "blood_in_urine": 0.5
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "pregnancy",
+    "category": "unknown",
+    "symptoms": {
+        "cramps_and_spasms": 0.692,
+        "problems_during_pregnancy": 0.692,
+        "pain_during_pregnancy": 0.615,
+        "spotting_or_bleeding_during_pregnancy": 0.615,
+        "uterine_contractions": 0.615,
+        "pelvic_pressure": 0.385
+    }
+}

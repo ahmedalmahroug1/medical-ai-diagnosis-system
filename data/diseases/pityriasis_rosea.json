@@ -1,0 +1,12 @@
+{
+    "name": "pityriasis rosea",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.845,
+        "skin_swelling": 0.563,
+        "abnormal_appearing_skin": 0.549,
+        "itching_of_skin": 0.549,
+        "warts": 0.521,
+        "skin_rash": 0.507
+    }
+}

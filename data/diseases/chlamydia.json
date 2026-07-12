@@ -1,0 +1,12 @@
+{
+    "name": "chlamydia",
+    "category": "unknown",
+    "symptoms": {
+        "pelvic_pain": 0.806,
+        "vaginal_itching": 0.782,
+        "sharp_abdominal_pain": 0.685,
+        "vaginal_discharge": 0.648,
+        "lower_abdominal_pain": 0.558,
+        "vaginal_pain": 0.527
+    }
+}

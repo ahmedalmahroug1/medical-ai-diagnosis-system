@@ -1,0 +1,15 @@
+{
+    "name": "iridocyclitis",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.694,
+        "foreign_body_sensation_in_eye": 0.677,
+        "lacrimation": 0.667,
+        "pain_in_eye": 0.554,
+        "eye_redness": 0.532,
+        "eye_burns_or_stings": 0.502,
+        "diminished_vision": 0.492,
+        "symptoms_of_eye": 0.49,
+        "cloudy_eye": 0.48
+    }
+}

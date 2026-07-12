@@ -1,0 +1,16 @@
+{
+    "name": "muscle spasm",
+    "category": "unknown",
+    "symptoms": {
+        "low_back_pain": 0.684,
+        "leg_pain": 0.67,
+        "headache": 0.529,
+        "loss_of_sensation": 0.524,
+        "neck_pain": 0.521,
+        "arm_pain": 0.518,
+        "back_pain": 0.504,
+        "muscle_cramps,_contractures,_or_spasms": 0.5,
+        "abnormal_involuntary_movements": 0.493,
+        "sharp_chest_pain": 0.478
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "brain cancer",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 0.863,
+        "focal_weakness": 0.568,
+        "decreased_appetite": 0.551,
+        "slurring_words": 0.546,
+        "seizures": 0.511,
+        "weakness": 0.485,
+        "disturbance_of_memory": 0.485,
+        "headache": 0.476
+    }
+}

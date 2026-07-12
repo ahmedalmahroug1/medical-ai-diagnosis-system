@@ -1,0 +1,16 @@
+{
+    "name": "sciatica",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.668,
+        "problems_with_movement": 0.668,
+        "low_back_pain": 0.527,
+        "lower_body_pain": 0.527,
+        "leg_weakness": 0.524,
+        "loss_of_sensation": 0.518,
+        "hip_pain": 0.499,
+        "back_cramps_or_spasms": 0.488,
+        "unusual_color_or_odor_to_urine": 0.481,
+        "leg_cramps_or_spasms": 0.473
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "polycythemia vera",
+    "category": "unknown",
+    "symptoms": {
+        "weight_gain": 0.878,
+        "dizziness": 0.837,
+        "symptoms_of_eye": 0.796,
+        "fatigue": 0.612,
+        "headache": 0.592
+    }
+}

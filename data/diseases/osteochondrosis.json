@@ -1,0 +1,12 @@
+{
+    "name": "osteochondrosis",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_pain": 0.872,
+        "hand_or_finger_pain": 0.771,
+        "bowlegged_or_knock-kneed": 0.56,
+        "ankle_pain": 0.532,
+        "knee_pain": 0.514,
+        "foot_or_toe_pain": 0.486
+    }
+}

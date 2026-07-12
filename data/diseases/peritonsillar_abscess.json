@@ -1,0 +1,13 @@
+{
+    "name": "peritonsillar abscess",
+    "category": "unknown",
+    "symptoms": {
+        "ear_pain": 0.756,
+        "swollen_lymph_nodes": 0.732,
+        "headache": 0.707,
+        "throat_swelling": 0.659,
+        "sore_throat": 0.528,
+        "difficulty_in_swallowing": 0.524,
+        "throat_feels_tight": 0.472
+    }
+}

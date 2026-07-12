@@ -1,0 +1,10 @@
+{
+    "name": "dislocation of the ankle",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.952,
+        "ankle_swelling": 0.619,
+        "foot_or_toe_pain": 0.524,
+        "ankle_pain": 0.429
+    }
+}

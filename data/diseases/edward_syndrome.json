@@ -1,0 +1,8 @@
+{
+    "name": "edward syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 1.0,
+        "cross-eyed": 0.833
+    }
+}

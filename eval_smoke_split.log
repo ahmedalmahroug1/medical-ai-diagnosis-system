@@ -1,0 +1,12 @@
+SPLIT: reasoning=gemini/gemini-2.5-flash  fast+patient=ollama/llama3.2:3b  tag=smoke_split
+Cases=1 (per_pathology=3)  configs=['sys']  max_interview=4
+
+=== config 'sys' — 0/1 done, 1 to run ===
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/5 failed (model=llama3.2:3b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [001/1] X   Acute dystonic reactions       -> LLM call failed after 5 attempt(s): Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this err
+
+============================================================
+HONEST EVAL SUMMARY — gemini / gemini-2.5-flash — 1 cases
+============================================================
+results_smoke_split_sys N=  1  t1=0% t3=0% t5=0% t10=0%

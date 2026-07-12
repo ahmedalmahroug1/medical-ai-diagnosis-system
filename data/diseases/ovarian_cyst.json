@@ -1,0 +1,15 @@
+{
+    "name": "ovarian cyst",
+    "category": "unknown",
+    "symptoms": {
+        "intermenstrual_bleeding": 0.685,
+        "vaginal_discharge": 0.683,
+        "vomiting": 0.673,
+        "lower_abdominal_pain": 0.565,
+        "nausea": 0.521,
+        "sharp_abdominal_pain": 0.517,
+        "painful_menstruation": 0.509,
+        "burning_abdominal_pain": 0.485,
+        "pelvic_pain": 0.471
+    }
+}

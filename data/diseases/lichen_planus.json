@@ -1,0 +1,9 @@
+{
+    "name": "lichen planus",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 1.0,
+        "abnormal_appearing_skin": 1.0,
+        "skin_growth": 1.0
+    }
+}

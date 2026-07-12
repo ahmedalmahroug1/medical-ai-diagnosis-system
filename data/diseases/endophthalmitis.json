@@ -1,0 +1,12 @@
+{
+    "name": "endophthalmitis",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.885,
+        "diminished_vision": 0.623,
+        "pain_in_eye": 0.574,
+        "eye_redness": 0.557,
+        "swollen_eye": 0.525,
+        "itchiness_of_eye": 0.426
+    }
+}

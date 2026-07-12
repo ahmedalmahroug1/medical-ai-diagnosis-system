@@ -1,0 +1,14 @@
+{
+    "name": "retinal detachment",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.807,
+        "lacrimation": 0.675,
+        "itchiness_of_eye": 0.561,
+        "pain_in_eye": 0.529,
+        "spots_or_clouds_in_vision": 0.521,
+        "symptoms_of_eye": 0.5,
+        "diminished_vision": 0.5,
+        "blindness": 0.496
+    }
+}

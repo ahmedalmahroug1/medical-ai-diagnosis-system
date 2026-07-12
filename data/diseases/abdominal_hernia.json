@@ -1,0 +1,16 @@
+{
+    "name": "abdominal hernia",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.752,
+        "lower_abdominal_pain": 0.715,
+        "sharp_abdominal_pain": 0.592,
+        "irregular_belly_button": 0.568,
+        "upper_abdominal_pain": 0.56,
+        "ache_all_over": 0.538,
+        "swollen_abdomen": 0.536,
+        "groin_mass": 0.528,
+        "regurgitation": 0.518,
+        "regurgitation.1": 0.518
+    }
+}

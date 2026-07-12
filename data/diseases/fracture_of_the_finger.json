@@ -1,0 +1,11 @@
+{
+    "name": "fracture of the finger",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_pain": 0.75,
+        "hand_or_finger_swelling": 0.625,
+        "hand_or_finger_stiffness_or_tightness": 0.5,
+        "hand_or_finger_pain": 0.5,
+        "foot_or_toe_swelling": 0.375
+    }
+}

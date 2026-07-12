@@ -1,0 +1,12 @@
+{
+    "name": "pinworm infection",
+    "category": "unknown",
+    "symptoms": {
+        "constipation": 0.851,
+        "retention_of_urine": 0.839,
+        "itching_of_the_anus": 0.621,
+        "pain_of_the_anus": 0.575,
+        "painful_urination": 0.552,
+        "sharp_abdominal_pain": 0.54
+    }
+}

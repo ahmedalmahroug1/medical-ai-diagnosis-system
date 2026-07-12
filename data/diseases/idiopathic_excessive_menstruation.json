@@ -1,0 +1,17 @@
+{
+    "name": "idiopathic excessive menstruation",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.658,
+        "cramps_and_spasms": 0.538,
+        "frequent_menstruation": 0.535,
+        "unpredictable_menstruation": 0.528,
+        "painful_menstruation": 0.528,
+        "blood_clots_during_menstrual_periods": 0.512,
+        "long_menstrual_periods": 0.508,
+        "involuntary_urination": 0.504,
+        "intermenstrual_bleeding": 0.503,
+        "heavy_menstrual_flow": 0.496,
+        "vaginal_discharge": 0.487
+    }
+}

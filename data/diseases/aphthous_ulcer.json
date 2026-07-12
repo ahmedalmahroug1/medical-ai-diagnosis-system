@@ -1,0 +1,14 @@
+{
+    "name": "aphthous ulcer",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.865,
+        "cough": 0.668,
+        "mouth_pain": 0.566,
+        "mouth_ulcer": 0.557,
+        "fever": 0.549,
+        "sore_throat": 0.537,
+        "tongue_lesions": 0.529,
+        "toothache": 0.504
+    }
+}

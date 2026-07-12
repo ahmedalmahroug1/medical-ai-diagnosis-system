@@ -1,0 +1,11 @@
+{
+    "name": "viral hepatitis",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.8,
+        "abusing_alcohol": 0.714,
+        "melena": 0.571,
+        "sharp_abdominal_pain": 0.543,
+        "stomach_bloating": 0.514
+    }
+}

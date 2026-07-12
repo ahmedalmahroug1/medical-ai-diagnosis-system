@@ -1,0 +1,16 @@
+{
+    "name": "fracture of the leg",
+    "category": "unknown",
+    "symptoms": {
+        "knee_weakness": 0.662,
+        "leg_stiffness_or_tightness": 0.642,
+        "ankle_swelling": 0.521,
+        "knee_swelling": 0.515,
+        "hip_pain": 0.512,
+        "problems_with_movement": 0.509,
+        "leg_swelling": 0.504,
+        "knee_pain": 0.493,
+        "leg_pain": 0.485,
+        "ankle_pain": 0.479
+    }
+}

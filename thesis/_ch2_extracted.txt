@@ -1,0 +1,677 @@
+Chapter Two: Theoretical Framework and Related Work 
+1 
+Chapter Two 
+Theoretical Framework and Related Work 
+ 
+2.1 Introduction 
+The rapid advancement of artificial intelligence has significantly influenced various fields, 
+particularly the healthcare sector. Recent developments have enabled the creation of intelligent 
+systems capable of supporting medical professionals, assisting pa tients, and improving access to 
+healthcare information. Among these developments, Large Language Models (LLMs) have 
+emerged as powerful tools capable of understanding natural language and generating human -like 
+responses. 
+Despite their remarkable capabilities, the use of Large Language Models in medical applications 
+remains challenging. Medical environments require a high degree of accuracy and reliability, while 
+language models may generate incorrect or unsupported information, a phenomenon commonly 
+known a s hallucination. In addition, many existing systems rely on direct question -answer 
+interactions without following a structured diagnostic process similar to the reasoning used by 
+healthcare professionals. 
+To overcome these limitations, researchers have proposed several approaches, including Retrieval-
+Augmented Generation (RAG), evidence verification techniques, advanced medical reasoning 
+methods, conversational diagnostic systems, multi -agent architectures, and multimodal artificial 
+intelligence. These appr oaches aim to improve the reliability of generated responses, enhance 
+diagnostic reasoning, and support evidence-based decision-making. 
+Given these challenges and developments, understanding the underlying concepts and 
+technologies has become essential for  designing reliable intelligent medical systems. Therefore, 
+this chapter presents the theoretical foundations related to the proposed system. It reviews Large 
+Language Models, Retrieval -Augmented Generation, evidence evaluation and verification 
+techniques, medical reasoning approaches, conversational diagnostic systems, multi -agent 
+architectures, and multimodal artificial intelligence. The chapter also examines relevant previous 
+Chapter Two: Theoretical Framework and Related Work 
+2 
+studies, analyzes their strengths and limitations, and identifies the research gaps that motivate the 
+development of the proposed system. 
+2.2 Large Language Models in the Medical Domain 
+2.2.1 Concept of Large Language Models 
+Large Language Models (LLMs) are advanced artificial intelligence systems trained on massive 
+text datasets to understand and generate human language. They can perform various Natural 
+Language Processing tasks such as text generation, question answering, summarization, 
+translation, and conversational interaction. 
+The development of LLMs evolved through several stag es. Early NLP systems relied on rule -
+based approaches, followed by statistical methods and machine learning techniques. However, 
+these approaches faced limitations in understanding complex contextual relationships. The 
+introduction of the Transformer archi tecture in 2017 significantly improved language 
+understanding through the attention mechanism, enabling models to process text more efficiently 
+and capture long-range dependencies. 
+Modern models such as GPT, PaLM, and LLaMA are built upon the Transformer architecture and 
+have demonstrated strong performance across many domains, including healthcare. In medical 
+applications, LLMs can support clinical documentation, medical question answering, and 
+intelligent healthcare assistants, making them an important fo undation for AI -driven medical 
+systems. 
+2.2.2 Architecture and Working Mechanism of Large Language Models 
+Large Language Models are primarily based on the Transformer architecture, which has become 
+the foundation of modern NLP systems. Introduced by Vaswan i et al. in 2017, the Transformer 
+enables efficient processing of text sequences and captures contextual relationships between words 
+more effectively than traditional recurrent neural networks. 
+A key component of the Transformer is the self-attention mechanism. This mechanism allows the 
+model to evaluate the importance of each token relative to other tokens in the sequence. By 
+assigning attention weights to different words, the model can focus on the most relevant contextual 
+information and capture long-range dependencies within text. 
+Chapter Two: Theoretical Framework and Related Work 
+3 
+Before processing text, the input undergoes tokenization, where the text is divided into smaller 
+units called tokens. These tokens are converted into numerical representations through embedding 
+layers, enabling the neural network to process linguistic information mathematically. 
+During training, the model is exposed to large collections of textual data and learns language 
+patterns, grammatical structures, and semantic relationships by predicting missing or subsequent 
+tokens. Through repeated optimization of billions of parameters, the model gradually develops the 
+ability to generate coherent and contextually appropriate responses. 
+During inference, the model receives an input prompt, converts it into tokens, and processes it 
+through multiple Transformer layers. Based on the learned probability distribution, it predicts the 
+most likely next token. The generated token is then appended to the sequence, and the process is 
+repeated until a complete response is produced. 
+The integration of tokenization, embeddings, self-attention mechanisms, large-scale training, and 
+autoregressive generation enables Large Language Models to perform a wide variety of language 
+understanding and generation tasks. These capabilities make LLMs the foundation  of many 
+modern AI applications, including intelligent assistants and healthcare-oriented language systems. 
+2.2.3 Applications of Large Language Models in Healthcare 
+The remarkable capabilities of Large Language Models have led to their adoption in a wide range 
+of healthcare applications. By leveraging their ability to understand and generate natural language, 
+these models can assist healthcare professionals, support patients, and improve access to medical 
+information. As a result, Large Language Models hav e become an important research area in 
+medical artificial intelligence. 
+One of the primary applications of Large Language Models is medical question answering. These 
+systems can provide responses to medical inquiries by utilizing knowledge acquired during 
+training. Such capabilities have the potential to support both healthcare professionals and patients 
+by offering rapid access to medical information. In addition, LLMs have been explored for clinical 
+decision support, where they assist in analyzing clinica l information and generating 
+recommendations that may aid healthcare practitioners during the decision-making process. 
+Chapter Two: Theoretical Framework and Related Work 
+4 
+Large Language Models have also demonstrated promising performance in medical 
+documentation tasks. They can assist in generating clinical  notes, summarizing patient records, 
+and organizing medical information, thereby reducing administrative workload and improving 
+efficiency within healthcare environments. Furthermore, conversational capabilities have enabled 
+the development of intelligent medical assistants that interact with patients using natural language, 
+allowing them to collect information, answer questions, and provide preliminary guidance. 
+Several studies have investigated the use of Large Language Models in medical applications. 
+Researchers from the Stanford Center for Research on Foundation Models (CRFM), in 
+collaboration with MosaicML, developed BioMedLM as a domain -specific biomedical language 
+model trained on large collections of biomedical literature. The study demonstrated that  training 
+language models on specialized medical corpora can significantly improve performance in 
+biomedical question -answering and other healthcare -related tasks. The results highlighted the 
+importance of incorporating domain-specific medical knowledge directly into the training process 
+to enhance the model's understanding of biomedical concepts and terminology. 
+Building upon this concept, Wu et al. developed PMC -LLaMA by adapting the LLaMA 
+architecture to the biomedical domain through further training on millions of medical articles and 
+scientific publications. The study demonstrated that open -source language models could be 
+effectively specialized for healthcare applications while maintaining competitive performance 
+across various biomedical tasks. 
+A sign ificant milestone was achieved with Med -PaLM, developed by researchers at Google 
+Research. The system was specifically designed to evaluate the ability of Large Language Models 
+to perform medical reasoning and answer medical questions. Experimental results showed that the 
+model achieved strong performance on medical benchmark examinations and produced responses 
+that were considered useful by healthcare professionals. However, the study also highlighted 
+important challenges related to reliability, factual ac curacy, and the potential generation of 
+incorrect medical information. 
+Despite the promising results demonstrated by these systems, their performance remains 
+constrained by the knowledge encoded within their model parameters. Consequently, challenges 
+such as outdated information, hallucinations, and limited access to newly pu blished medical 
+Chapter Two: Theoretical Framework and Related Work 
+5 
+evidence continue to affect their reliability. These limitations motivated the development of 
+alternative approaches aimed at providing models with access to external knowledge sources, 
+which will be discussed in the following section. 
+Table 2.1: Comparison of Representative Medical Large Language Models 
+Study LLM RAG Medical 
+Reasoning 
+Conversational 
+Diagnosis 
+Multi-
+Agent 
+Evidence 
+Verification 
+Med-PaLM ✓ ✗ ✓ ✗ ✗ ✗ 
+BioMedLM ✓ ✗ ✗ ✗ ✗ ✗ 
+PMC-LLaMA ✓ ✗ ✗ ✗ ✗ ✗ 
+RAG (Lewis et al.) ✓ ✓ ✗ ✗ ✗ ✗ 
+RAG-Fusion ✓ ✓ ✗ ✗ ✗ ✗ 
+MetaRAG ✓ ✓ ✓ ✗ ✗ Partial 
+Self-RAG ✓ ✓ ✓ ✗ ✗ ✓ 
+i-MedRAG ✓ ✓ ✓ ✗ ✗ ✓ 
+Med-PaLM 2 ✓ ✗ ✓ ✗ ✗ ✗ 
+MedPrompt ✓ ✗ ✓ ✗ ✗ ✗ 
+AMIE ✓ ✗ ✓ ✓ ✗ ✗ 
+MedAgents ✓ ✗ ✓ ✗ ✓ ✗ 
+AI Hospital ✓ ✗ ✓ ✓ ✓ ✗ 
+MAC Framework ✓ ✗ ✓ Partial ✓ ✗ 
+ 
+2.2.4 Large Language Model Customization Techniques 
+Although Large Language Models possess extensive language understanding capabilities, their 
+performance can vary significantly depending on the target domain and application. Consequently, 
+several customization techniques have been developed to adapt these models to specific tasks and 
+improve their effectiveness in specialized environments such as healthcare. The most common 
+approaches include Prompt Engineering, Fine -Tuning, and Retrieval -Augmented Generation 
+(RAG). 
+Prompt Engineering 
+Chapter Two: Theoretical Framework and Related Work 
+6 
+Prompt Engineering is  one of the simplest approaches for adapting Large Language Models to 
+specific tasks. Instead of modifying the model itself, carefully designed instructions and examples 
+are provided within the input prompt to guide the model toward the desired behavior. By changing 
+the wording, structure, or context of the prompt, users can influence the quality and relevance of 
+the generated responses. 
+The popularity of Prompt Engineering stems from its simplicity and low computational cost, as it 
+does not require additional training. However, its effectiveness is often limited by the knowledge 
+already stored within the model. As a result, prompt-based approaches may still produce inaccurate 
+information, particularly in domains that require high levels of factual accuracy,  such as 
+healthcare. 
+Fine-Tuning 
+Fine-Tuning extends the capabilities of a pre -trained language model by training it on domain -
+specific data. Through this process, the model learns specialized terminology, concepts, and 
+patterns associated with a particula r field. In healthcare applications, Fine -Tuning enables 
+language models to better understand medical terminology and perform biomedical tasks more 
+effectively. 
+Researchers have demonstrated the effectiveness of this approach through models such as PMC -
+LLaMA, developed by Chaoyi Wu and colleagues. By further training the LLaMA architecture on 
+millions of biomedical articles and medical publications, the researchers significantly improved 
+the model's performance in healthcare -related tasks. Despite these imp rovements, Fine-Tuning 
+remains dependent on the knowledge available during training and cannot automatically 
+incorporate newly published medical information. 
+Retrieval-Augmented Generation (RAG) 
+To address the limitations of relying solely on internal mode l knowledge, researchers introduced 
+Retrieval-Augmented Generation (RAG). Unlike Prompt Engineering and Fine -Tuning, which 
+primarily depend on knowledge encoded within model parameters, RAG enables language models 
+to access external information sources during inference. 
+In a RAG-based system, relevant documents are first retrieved from external knowledge sources 
+and then provided to the language model as additional context before generating a response. This 
+Chapter Two: Theoretical Framework and Related Work 
+7 
+approach allows the model to utilize up -to-date information, reduce hallucinations, and generate 
+responses supported by external evidence. Consequently, RAG has become one of the most 
+promising approaches for developing reliable medical AI systems. 
+The progression from Prompt Engineering to Fine -Tuning and subsequently to Retrieval -
+Augmented Generation reflects the continuous effort to improve the accuracy, reliability, and 
+adaptability of Large Language Models. Among these approaches, RAG has gained  particular 
+attention in healthcare due to its ability to combine the language understanding capabilities of 
+LLMs with access to external medical knowledge sources. Therefore, the next section examines 
+Retrieval-Augmented Generation in greater detail. 
+Figure 2.1: Evolution of Large Language Model Customization Techniques 
+Prompt Engineering 
+↓ 
+Fine-Tuning 
+↓ 
+Retrieval-Augmented Generation (RAG) 
+ 
+2.2.5 Advantages of Medical Large Language Models 
+Medical Large Language Models offer several advantages that make them valuable tools in 
+healthcare applications. Their ability to understand and generate natural language enables effective 
+communication with both patients and healthcare professionals. In a ddition, these models can 
+process and summarize large volumes of medical information within a short period of time, 
+facilitating access to relevant knowledge and supporting clinical decision-making. 
+Another important advantage is their ability to assist in  medical question answering, clinical 
+documentation, and patient interaction. Furthermore, LLMs can be adapted to specialized medical 
+domains through techniques such as Fine -Tuning and Retrieval -Augmented Generation, which 
+enhance their performance in heal thcare-related tasks. These capabilities have contributed to the 
+growing adoption of LLMs in intelligent medical systems. 
+2.2.6 Current Challenges 
+Despite their promising capabilities, Large Language Models still face several challenges that limit 
+their reliability in healthcare environments. 
+Chapter Two: Theoretical Framework and Related Work 
+8 
+Hallucination 
+Hallucination refers to the generation of information that appears plausible but is factually 
+incorrect or unsupported by reliable sources. In medical applications, hallucinations can lead to 
+inaccurate r ecommendations or misleading medical information, which may negatively affect 
+patient safety. Consequently, reducing hallucinations has become a major research focus in 
+medical artificial intelligence. 
+Knowledge Limitations 
+Although Large Language Models a re trained on massive datasets, their knowledge is limited to 
+the information available during training. As a result, they may lack access to newly published 
+medical evidence, updated clinical guidelines, or recent research findings. This limitation can 
+reduce their effectiveness in rapidly evolving medical domains. 
+Reliability Issues 
+Reliability remains another significant challenge. Medical applications require highly accurate and 
+trustworthy information, whereas language models may occasionally generate uncertain or 
+inconsistent responses. Therefore, relying solely on model-generated outputs without verification 
+may not be appropriate in critical healthcare scenarios. This challenge has motivated researchers 
+to develop approaches that incorporate external knowledge sources and verification mechanisms. 
+2.2.7 Section Summary 
+This section introduced Large Language Models and discussed their architecture, applications, 
+customization techniques, advantages, and current limitations. While LLMs have demonstrated 
+significant potential in healthcare applications, challenges such as hallucinations, knowledge 
+limitations, and reliability concerns continue to restrict their use in high -stakes medical 
+environments. These limitations have motivated the development of Ret rieval-Augmented 
+Generation (RAG) systems, which provide access to external knowledge sources and are discussed 
+in the following section. 
+2.3 Retrieval-Augmented Generation for Medical AI 
+2.3.1 Concept of Retrieval-Augmented Generation 
+Chapter Two: Theoretical Framework and Related Work 
+9 
+Although Large Langu age Models have demonstrated remarkable capabilities in understanding 
+and generating natural language, they remain limited by the knowledge encoded within their 
+parameters. Since this knowledge is acquired during training, models may generate outdated 
+information or fail to incorporate newly published medical evidence. To address these limitations, 
+Lewis et al. (2020) introduced Retrieval -Augmented Generation (RAG), a framework that 
+combines information retrieval techniques with language generation models. 
+The fundamental idea behind RAG is to retrieve relevant documents from external knowledge 
+sources before generating a response. By providing the language model with additional contextual 
+information, RAG enables access to up-to-date knowledge and reduces dependence on the model's 
+internal memory. Consequently, RAG has become one of the most widely adopted approaches for 
+improving the reliability and factual accuracy of Large Language Models. 
+2.3.2 Components of RAG Systems 
+A typical RAG system consists of three main components: a retriever, a knowledge source, and a 
+generator. The retriever is responsible for searching external databases and identifying documents 
+relevant to the user's query. These documents may originate fr om medical literature, clinical 
+guidelines, scientific publications, or specialized healthcare databases. 
+The retrieved information is then provided to the generator, which is usually a Large Language 
+Model. The model combines the retrieved evidence with its existing knowledge to generate a final 
+response. This architecture enables the system to incorporate external information during 
+inference, thereby improving the quality and relevance of generated answers. 
+Figure 2.2: General Architecture of Retrieval-Augmented Generation 
+User Query 
+↓ 
+Retriever 
+↓ 
+Knowledge Base 
+↓ 
+Retrieved Documents 
+↓ 
+Large Language Model 
+↓ 
+Chapter Two: Theoretical Framework and Related Work 
+10 
+Generated Response 
+ 
+2.3.3 Medical Applications of RAG 
+The integration of Retrieval -Augmented Generation (RAG) into healthcare systems has 
+significantly improved the ability of Large Language Models to provide evidence-based responses. 
+By retrieving relevant information from trusted medical sources before generating an answer, RAG 
+systems can support clinical decision-making, improve access to medical knowledge, and reduce 
+dependence on information stored solely within model parameters. 
+One notable example is i -MedRAG, a medical Retrieval -Augmented Generation f ramework 
+designed to improve evidence -based medical question answering through iterative retrieval and 
+reasoning. Unlike traditional RAG systems that perform a single retrieval step, i -MedRAG 
+repeatedly retrieves relevant information and refines the genera ted response throughout the 
+reasoning process. This approach enables the system to access more comprehensive medical 
+evidence and improves the quality of responses, particularly when dealing with complex clinical 
+questions. 
+Researchers have also focused on improving retrieval quality. One example is RAG-Fusion, which 
+generates multiple search queries from a single user request and combines the retrieved results 
+before passing them to the language model. This approach increases retrieval coverage, improves 
+document diversity, and reduces the likelihood of missing important information. By aggregating 
+evidence from multiple retrieval paths, the system can provide more complete and informative 
+responses. 
+The application of RAG in healthcare has demonstrated sig nificant improvements in information 
+accessibility and response quality. However, retrieving documents alone does not guarantee that 
+the generated response is accurate or supported by the strongest available evidence. Consequently, 
+researchers have increas ingly focused on methods for evaluating and verifying retrieved 
+information before it is incorporated into the response generation process. 
+2.3.4 Evidence Ranking and Verification 
+The reliability of a RAG system depends not only on its ability to retrieve information but also on 
+its ability to determine which evidence should be trusted. Medical knowledge sources often contain 
+Chapter Two: Theoretical Framework and Related Work 
+11 
+documents with varying levels of quality, relevance, and reliability, making evidence evaluation 
+an essential component of modern medical AI systems. 
+To address this challenge, researchers proposed MetaRAG, which introduces an additional 
+reasoning stage between retrieval and generation. Instead of directly passing retrieved documents 
+to the language model, the system evaluates the retri eved evidence, analyzes its relevance, and 
+performs additional reasoning before generating a response. This approach improves response 
+consistency and reduces the influence of irrelevant or low-quality information. 
+Another important development is Self -RAG, which extends traditional Retrieval -Augmented 
+Generation by incorporating self -reflection and self -critique mechanisms. After retrieving 
+information and generating an initial response, the model evaluates its own output and determines 
+whether additional retrieval or refinement is required. This process improves response reliability 
+and helps reduce hallucinations by encouraging the model to verify the adequacy of the retrieved 
+evidence before producing the final answer. 
+Evidence ranking and verification a re particularly important in healthcare applications, where 
+incorrect or unsupported information may have serious consequences. Therefore, modern medical 
+RAG systems increasingly combine retrieval, reasoning, self -evaluation, and verification 
+mechanisms to ensure that generated responses are supported by reliable medical knowledge. 
+Figure 2.3: Evolution of Medical RAG Systems 
+Traditional RAG 
+↓ 
+RAG-Fusion (Improved Retrieval) 
+↓ 
+MetaRAG (Retrieval + Meta Reasoning) 
+↓ 
+Self-RAG (Retrieval + Self-Reflection) 
+↓ 
+i-MedRAG (Iterative Retrieval + Medical Reasoning) 
+ 
+2.3.5 Advantages of RAG 
+Retrieval-Augmented Generation offers several advantages compared with conventional Large 
+Language Models. First, it enables access to exte rnal and up-to-date knowledge sources without 
+Chapter Two: Theoretical Framework and Related Work 
+12 
+requiring model retraining. Second, it reduces hallucinations by grounding responses in retrieved 
+evidence. Third, it improves transparency by allowing generated responses to be linked to 
+supporting documents. These advantages make RAG particularly suitable for healthcare 
+applications, where accuracy and reliability are critical. 
+2.3.6 Challenges of RAG 
+Despite its benefits, RAG still faces several challenges. The quality of generated responses 
+depends heavily on retrieval performance, and irrelevant documents may negatively affect the final 
+output. In addition, conflicting evidence from multiple sources can complicate decision -making. 
+Another challenge is the increased computational cost and response latency ass ociated with 
+document retrieval and processing. These limitations continue to motivate research into more 
+efficient and reliable RAG architectures. 
+2.3.7 Section Summary 
+This section introduced Retrieval -Augmented Generation as an approach for overcoming t he 
+knowledge limitations of Large Language Models. The architecture, components, and medical 
+applications of RAG were discussed, along with recent developments in evidence ranking and 
+verification. Although RAG significantly improves access to external kno wledge and reduces 
+hallucinations, challenges related to retrieval quality, evidence evaluation, and computational 
+efficiency remain active research areas. These developments provide the foundation for more 
+advanced medical reasoning systems, which are discussed in the next section. 
+2.4 Medical Reasoning and Conversational Diagnosis 
+2.4.1 Clinical Reasoning 
+Clinical reasoning is the cognitive process through which healthcare professionals collect, analyze, 
+and interpret clinical information to reach diagnos tic and therapeutic decisions. This process 
+involves integrating patient symptoms, medical history, physical examination findings, and 
+diagnostic evidence to identify potential health conditions. Effective clinical reasoning is essential 
+for accurate diagnosis and appropriate treatment planning. 
+With the emergence of Large Language Models, researchers have explored the ability of AI 
+systems to perform clinical reasoning tasks. Med-PaLM 2 demonstrated promising capabilities in 
+Chapter Two: Theoretical Framework and Related Work 
+13 
+understanding medical informati on, answering clinical questions, and supporting medical 
+decision-making. The study showed that advanced language models can perform reasoning tasks 
+that resemble aspects of human clinical thinking, although challenges related to reliability and 
+factual accuracy remain. 
+2.4.2 Differential Diagnosis 
+Differential diagnosis is a systematic process used to distinguish between multiple diseases that 
+may produce similar symptoms. Rather than immediately selecting a single diagnosis, clinicians 
+generate a list of possible conditions and gradually eliminate less likely alternatives as additional 
+information becomes available. 
+The differential diagnosis process plays a critical role in reducing diagnostic errors and improving 
+patient safety. In intelligent medical systems, differential diagnosis mechanisms allow the system 
+to consider multiple hypotheses simultaneously before recommending a final conclusion or 
+requesting additional evidence. 
+2.4.3 Hypothesis-Based Reasoning 
+Hypothesis-based reasoning is a diagnostic strategy in which potential explanations for a patient's 
+symptoms are generated at an early stage of the consultation process. These hypotheses guide 
+subsequent information gathering activities and help determine which questions should be asked 
+and which tests should be recommended. 
+As new information becomes available, hypotheses are continuously evaluated, refined, or 
+discarded. This iterative process enables more efficient diagnosis by focusing on the most relevant 
+information and reducing unnecessary investigations. Hypothesis -based reasoning is widely 
+regarded as one of the fundamental principles of clinical decision-making. 
+2.4.4 Question Planning 
+Question planning refers to the process of selecting the most informative question to ask during a 
+medical interview. The objective is to obtain information that maximally reduces diagnostic 
+uncertainty and helps differentiate between competing hypotheses. 
+Chapter Two: Theoretical Framework and Related Work 
+14 
+Recent advances in medical AI have enabled conversational syst ems to dynamically select 
+questions based on previous patient responses. By prioritizing high-value questions, these systems 
+can gather clinically relevant information more efficiently and improve diagnostic accuracy. 
+2.4.5 Conversational Diagnosis 
+Conversational diagnosis involves conducting an interactive dialogue with a patient in order to 
+collect symptoms, clarify medical information, and support diagnostic reasoning. Unlike 
+traditional question -answering systems, conversational diagnostic systems conti nuously adapt 
+their questions according to the patient's responses. 
+A significant advancement in this area was achieved through AMIE (Articulate Medical 
+Intelligence Explorer), developed by researchers at Google DeepMind. AMIE was designed to 
+conduct diagn ostic conversations with patients using natural language while progressively 
+gathering information and refining diagnostic hypotheses. The study demonstrated the potential of 
+conversational AI systems to support medical interviews and clinical information collection. 
+Figure 2.4: Conversational Diagnostic Process 
+Patient Symptoms 
+↓ 
+Hypothesis Generation 
+↓ 
+Question Selection 
+↓ 
+Patient Response 
+↓ 
+Hypothesis Update 
+↓ 
+Next Question 
+ 
+2.4.6 Diagnostic Test Recommendation 
+In many medical scenarios, symptoms alone a re insufficient to establish a definitive diagnosis. 
+Consequently, clinicians often rely on laboratory tests, imaging procedures, or additional 
+examinations to confirm or reject diagnostic hypotheses. 
+Chapter Two: Theoretical Framework and Related Work 
+15 
+Intelligent medical systems can assist in this process by identifying information gaps and 
+recommending appropriate diagnostic tests. The selection of tests is typically guided by the current 
+set of diagnostic hypotheses and the expected clinical value of each investigation. 
+2.4.7 Challenges 
+Despite recent adv ances, medical reasoning systems continue to face several challenges. First, 
+accurately modeling human clinical reasoning remains difficult due to the complexity of medical 
+decision-making. Second, diagnostic uncertainty is common, particularly when symptoms overlap 
+across multiple diseases. Third, language models may generate incorrect assumptions or overlook 
+important clinical evidence, potentially leading to inaccurate conclusions. 
+MedPrompt demonstrated that reasoning performance can be improved through advanced 
+prompting strategies, while Med -PaLM 2 highlighted the potential of large language models in 
+medical reasoning tasks. Nevertheless, ensuring reliability, transparency, and s afety remains a 
+major challenge for healthcare-oriented AI systems. 
+2.4.8 Section Summary 
+This section discussed the principles of medical reasoning and conversational diagnosis, including 
+clinical reasoning, differential diagnosis, hypothesis -based reason ing, question planning, and 
+diagnostic test recommendation. The section also reviewed recent developments such as Med -
+PaLM 2, MedPrompt, and AMIE, which demonstrate the growing capabilities of AI systems in 
+medical reasoning tasks. Despite these advances, challenges related to diagnostic uncertainty, 
+reasoning reliability, and patient safety continue to motivate ongoing research in intelligent 
+healthcare systems. 
+2.5 Multi-Agent Systems in Medical AI 
+2.5.1 Intelligent Agents 
+An intelligent agent is a software entity capable of perceiving its environment, processing 
+information, making decisions, and performing actions to achieve specific objectives. Recent 
+advances in Large Language Models have enabled the development of langu age-based agents 
+capable of reasoning, planning, information retrieval, and task execution through natural language 
+interactions. 
+Chapter Two: Theoretical Framework and Related Work 
+16 
+In healthcare applications, intelligent agents can support a wide range of activities, including 
+medical information retrieval , clinical decision support, diagnostic assistance, and patient 
+communication. By assigning specialized responsibilities to different agents, complex healthcare 
+tasks can be decomposed into smaller and more manageable components. 
+2.5.2 Multi-Agent Systems 
+A Multi -Agent System (MAS) consists of multiple intelligent agents that collaborate to solve 
+problems that may be difficult for a single agent to handle effectively. Each agent is typically 
+assigned a specific role and communicates with other agents to exc hange information and 
+coordinate actions. 
+The use of multiple agents offers several advantages over single -model systems. Rather than 
+relying on a single reasoning process, different agents can contribute complementary perspectives, 
+enabling more comprehen sive analysis and decision -making. This collaborative approach is 
+particularly valuable in domains such as healthcare, where decisions often require the integration 
+of multiple sources of information and expertise. 
+2.5.3 Medical Applications of Multi-Agent Systems 
+The application of Multi-Agent Systems in healthcare has attracted increasing research attention. 
+One notable example is MedAgents, which employs multiple language -model agents that 
+collaborate through discussion and information exchange to solve medical reasoning tasks. Instead 
+of generating a single response directly, the agents evaluate different perspectives and collectively 
+determine the most appropriate answer. This collaborative reasoning process was shown to 
+improve performance on several medical benchmark tasks. 
+Another significant contribution is AI Hospital, which simulates a medical environment through 
+the interaction of multiple specialized agents. The framework includes agents representing doctors, 
+patients, examiners, and supervising physicians. Through coordinated interactions, the system 
+models clinical workflows more realistically than traditional question -answering systems and 
+demonstrates the potential of multi-agent architectures in healthcare scenarios. 
+Recent studies have also explored conversational collaboration among agents for diagnostic 
+support. The Multi-Agent Conversation (MAC) Framework introduces structured communication 
+Chapter Two: Theoretical Framework and Related Work 
+17 
+between multiple agents during clinical reasoning and diagnosis. By allowing agents to exchange 
+observations and evaluate alternative conclusions, the framework improves diagnostic 
+performance and supports more robust decision-making. 
+Figure 2.5: Examples of Medical Multi-Agent Architectures 
+Single-Agent System 
+↓ 
+Single Reasoning Process 
+↓ 
+Final Response 
+ 
+Multi-Agent System 
+↓ 
+Specialized Agents 
+↓ 
+Collaboration and Information Exchange 
+↓ 
+Integrated Decision 
+ 
+2.5.4 Architectural Complexity 
+Despite their advantages, Multi -Agent Systems introduce additional architectural complexity. 
+Unlike traditional single-model systems, multi-agent architectures require mechanisms for agent 
+coordination, communication, task allocation, and information sharing. 
+As the number of agents increases, managing interactions between agents becomes increasingly 
+challenging. Developers must determine how agents exchange information, how conflicts are 
+resolved, and how final decisions are produced. These challenges can complicate system design 
+and increase implementation effort. 
+Furthermore, multi-agent architectures often require additional computational resources because 
+multiple agents may perform reasoning processes simultaneously. Consequently, system latency 
+and operational costs may increase compared with simpler architectures. 
+2.5.5 Advantages and Challenges 
+Chapter Two: Theoretical Framework and Related Work 
+18 
+Multi-Agent Systems offer several important advantages in medical AI applications. First, they 
+enable task specialization, allowing different agents to focus on specific responsibilities such as 
+reasoning, retrieval, verification, or communication. Second, collaboration among agents can 
+improve decision quality by incorporating multiple perspectives during problem solving. Third, 
+the modular nature of multi -agent architectures can facilitate future system expansion and 
+maintenance. 
+However, several challenges remain. Coordinating multiple agents can be difficult, particularly 
+when agents generate conflicting conclusions. Architectural complexity increases as add itional 
+agents are introduced, making debugging and maintenance more challenging. Moreover, the 
+computational cost of running multiple agents may affect system efficiency and response time. 
+These challenges are especially relevant in healthcare applications, where reliability, transparency, 
+and timely responses are essential requirements. 
+2.5.6 Section Summary 
+This section introduced the concepts of intelligent agents and Multi-Agent Systems and discussed 
+their growing role in healthcare applications. Recent studies such as MedAgents, AI Hospital, and 
+the Multi -Agent Conversation Framework demonstrate the potential of collaborative agent 
+architectures to improve medical reasoning and diagnostic support. Despite these benefits, 
+challenges related to coordination, computational cost, and architectural complexity remain active 
+areas of research. As a result, designing efficient and maintainable multi -agent medical systems 
+continues to be an important research direction. 
+2.6 Comparative Analysis and Research Gap 
+2.6.1 Comparative Analysis of Related Studies 
+Recent advances in medical artificial intelligence have led to the development of numerous 
+systems based on Large Language Models (LLMs), Retrieval -Augmented Generation (RAG), 
+medical reasoning techniques, and Multi -Agent architectures. Although these stud ies have 
+achieved significant progress, they differ considerably in their objectives, capabilities, and 
+architectural designs. 
+Chapter Two: Theoretical Framework and Related Work 
+19 
+Medical language models such as Med-PaLM, BioMedLM, and PMC-LLaMA have demonstrated 
+strong capabilities in understanding and gene rating medical content. However, these systems 
+primarily depend on knowledge acquired during training and may suffer from knowledge 
+limitations and hallucinations. 
+To address these limitations, Retrieval -Augmented Generation approaches such as RAG, RAG -
+Fusion, MetaRAG, Self -RAG, and i -MedRAG introduced mechanisms for retrieving external 
+medical knowledge during response generation. These approaches improve factual accuracy and 
+access to updated information but remain dependent on retrieval quality and evidence selection. 
+In parallel, medical reasoning systems such as Med -PaLM 2, MedPrompt, and AMIE 
+demonstrated substantial improvements in clinical reasoning, medical question answering, and 
+conversational diagnosis. More recently, Multi -Agent architectures su ch as MedAgents, AI 
+Hospital, and the Multi-Agent Conversation Framework explored collaborative reasoning among 
+multiple specialized agents to improve decision-making and diagnostic performance. 
+Table 2.1: Comparison of Related Studies 
+Study LLM RAG Medical 
+Reasoning 
+Conversational 
+Diagnosis 
+Multi-
+Agent 
+Evidence 
+Verification 
+Med-PaLM ✓ ✗ ✓ ✗ ✗ ✗ 
+BioMedLM ✓ ✗ ✗ ✗ ✗ ✗ 
+PMC-LLaMA ✓ ✗ ✗ ✗ ✗ ✗ 
+RAG (Lewis et al.) ✓ ✓ ✗ ✗ ✗ ✗ 
+RAG-Fusion ✓ ✓ ✗ ✗ ✗ ✗ 
+MetaRAG ✓ ✓ ✓ ✗ ✗ Partial 
+Self-RAG ✓ ✓ ✓ ✗ ✗ ✓ 
+i-MedRAG ✓ ✓ ✓ ✗ ✗ ✓ 
+Med-PaLM 2 ✓ ✗ ✓ ✗ ✗ ✗ 
+MedPrompt ✓ ✗ ✓ ✗ ✗ ✗ 
+AMIE ✓ ✗ ✓ ✓ ✗ ✗ 
+MedAgents ✓ ✗ ✓ ✗ ✓ ✗ 
+AI Hospital ✓ ✗ ✓ ✓ ✓ ✗ 
+Chapter Two: Theoretical Framework and Related Work 
+20 
+Study LLM RAG Medical 
+Reasoning 
+Conversational 
+Diagnosis 
+Multi-
+Agent 
+Evidence 
+Verification 
+MAC Framework ✓ ✗ ✓ Partial ✓ ✗ 
+ 
+2.6.2 Strengths and Limitations of Existing Studies 
+The reviewed studies demonstrate several important strengths. Large Language Models provide 
+advanced natural language understanding and medical knowledge representation. RAG -based 
+systems improve access t o external evidence and reduce reliance on static model knowledge. 
+Medical reasoning systems enhance diagnostic support through structured reasoning processes, 
+while Multi-Agent architectures enable task specialization and collaborative decision-making. 
+Despite these strengths, several limitations remain. Most existing systems focus on a limited subset 
+of capabilities rather than providing an integrated solution. Some systems emphasize knowledge 
+retrieval without advanced reasoning, while others provide rea soning capabilities without robust 
+evidence verification. Furthermore, Multi -Agent architectures often increase architectural 
+complexity and computational cost. Multilingual support also remains limited in many healthcare 
+AI systems. 
+2.6.3 Research Gap 
+The literature review reveals several important gaps in current medical AI research. Although 
+significant progress has been achieved in individual areas such as medical language modeling, 
+retrieval-augmented generation, medical reasoning, and Multi -Agent syst ems, few solutions 
+integrate these capabilities within a unified architecture. 
+Many existing systems either focus on knowledge retrieval or reasoning but rarely combine both 
+with evidence verification and collaborative decision -making. Furthermore, archite ctural 
+complexity remains a major challenge in advanced AI systems, particularly when multiple 
+specialized components must coordinate efficiently. 
+Another notable gap is the limited support for multilingual healthcare environments, where 
+patients and healthcare professionals may communicate using different languages. 
+Table 2.2: Identified Research Gaps 
+Chapter Two: Theoretical Framework and Related Work 
+21 
+Research Area Current Limitation 
+Medical LLMs Dependence on parametric knowledge 
+RAG Systems Retrieval quality and evidence selection 
+Medical Reasoning Diagnostic uncertainty 
+Conversational Diagnosis Limited integration with external evidence 
+Multi-Agent Systems Architectural complexity 
+Medical AI Platforms Lack of unified architectures 
+Multilingual Support Limited support beyond English 
+ 
+2.6.4 Position of the Proposed System 
+The proposed system aims to address the identified limitations by integrating multiple 
+complementary technologies into a unified architecture. The system combines Large Language 
+Models, Retrieval -Augmented Generation, evidence ranking and verification mech anisms, 
+medical reasoning, conversational diagnosis, and Multi-Agent collaboration. 
+The proposed architecture follows a structured diagnostic workflow consisting of clinical 
+understanding, hypothesis generation, question planning, iterative patient intervi ewing, 
+differential diagnosis, test recommendation, evidence retrieval, evidence verification, and report 
+generation. A translation layer is also incorporated to support multilingual interactions while 
+preserving the quality of medical reasoning. 
+Table 2.3: Comparison Between Existing Studies and the Proposed System 
+Capability Existing Studies Proposed System 
+Large Language Models ✓ ✓ 
+Medical Reasoning Partial ✓ 
+Hypothesis Generation Limited ✓ 
+Question Planning Limited ✓ 
+Differential Diagnosis Limited ✓ 
+Test Recommendation Limited ✓ 
+Retrieval-Augmented Generation Available in Some Studies ✓ 
+Evidence Verification Available in Some Studies ✓ 
+Chapter Two: Theoretical Framework and Related Work 
+22 
+Capability Existing Studies Proposed System 
+Multi-Agent Collaboration Available in Some Studies ✓ 
+Multilingual Support Limited ✓ 
+ 
+By combining these capabilities within a single framework, the proposed system seeks to improve 
+diagnostic support, enhance evidence reliability, and overcome several limitations identified in 
+existing medical AI systems. 
+2.6.5 Section Summary 
+This section presented a comparative analysis of the studies reviewed throughout the chapter and 
+identified the major research gaps in current medical AI systems. Although previous studies have 
+achieved significant progress in medical language models, Retrieval -Augmented Generation, 
+medical reasoning, and Multi-Agent architectures, important challenges remain regarding system 
+integration, evidence verification, architectural complexity, and multilingual support. These 
+limitations motivate the development of the proposed system and provide the foundation for the 
+methodology presented in the following chapter. 

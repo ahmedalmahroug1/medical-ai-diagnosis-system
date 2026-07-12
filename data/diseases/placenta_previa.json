@@ -1,0 +1,10 @@
+{
+    "name": "placenta previa",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.889,
+        "spotting_or_bleeding_during_pregnancy": 0.889,
+        "pain_during_pregnancy": 0.778,
+        "cramps_and_spasms": 0.444
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "conversion disorder",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "cough": 0.85,
+        "depression": 0.6,
+        "seizures": 0.6
+    }
+}

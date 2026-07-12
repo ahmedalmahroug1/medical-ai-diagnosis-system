@@ -1,0 +1,9 @@
+{
+    "name": "dislocation of the hip",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 1.0,
+        "leg_pain": 0.833,
+        "hip_pain": 0.667
+    }
+}

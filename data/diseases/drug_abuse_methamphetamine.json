@@ -1,0 +1,14 @@
+{
+    "name": "drug abuse (methamphetamine)",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.764,
+        "anxiety_and_nervousness": 0.721,
+        "feeling_ill": 0.685,
+        "shortness_of_breath": 0.548,
+        "palpitations": 0.542,
+        "drug_abuse": 0.53,
+        "depressive_or_psychotic_symptoms": 0.527,
+        "abusing_alcohol": 0.524
+    }
+}

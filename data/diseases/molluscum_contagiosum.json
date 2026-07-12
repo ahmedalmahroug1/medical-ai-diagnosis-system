@@ -1,0 +1,15 @@
+{
+    "name": "molluscum contagiosum",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.703,
+        "abnormal_appearing_skin": 0.683,
+        "knee_lump_or_mass": 0.661,
+        "itching_of_skin": 0.524,
+        "warts": 0.507,
+        "skin_lesion": 0.495,
+        "skin_rash": 0.491,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.472,
+        "skin_swelling": 0.47
+    }
+}

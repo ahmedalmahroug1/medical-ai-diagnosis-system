@@ -1,0 +1,15 @@
+{
+    "name": "ulcerative colitis",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_lymph_nodes": 0.804,
+        "nausea": 0.525,
+        "sharp_abdominal_pain": 0.52,
+        "vomiting": 0.52,
+        "lower_abdominal_pain": 0.504,
+        "blood_in_stool": 0.499,
+        "rectal_bleeding": 0.477,
+        "diarrhea": 0.475,
+        "burning_abdominal_pain": 0.459
+    }
+}

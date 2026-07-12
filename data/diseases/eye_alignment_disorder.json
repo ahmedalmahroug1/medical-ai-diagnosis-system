@@ -1,0 +1,15 @@
+{
+    "name": "eye alignment disorder",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.755,
+        "irregular_appearing_scalp": 0.693,
+        "double_vision": 0.543,
+        "symptoms_of_eye": 0.532,
+        "eye_moves_abnormally": 0.532,
+        "cross-eyed": 0.51,
+        "eye_deviation": 0.508,
+        "pain_in_eye": 0.477,
+        "diminished_vision": 0.472
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "lice",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.938,
+        "leg_lump_or_mass": 0.846,
+        "itchy_scalp": 0.815,
+        "cough": 0.585,
+        "itching_of_skin": 0.585
+    }
+}

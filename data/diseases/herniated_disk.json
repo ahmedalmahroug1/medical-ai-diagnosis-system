@@ -1,0 +1,17 @@
+{
+    "name": "herniated disk",
+    "category": "unknown",
+    "symptoms": {
+        "arm_pain": 0.656,
+        "low_back_pain": 0.525,
+        "paresthesia": 0.522,
+        "back_pain": 0.52,
+        "neck_pain": 0.511,
+        "loss_of_sensation": 0.51,
+        "hip_pain": 0.5,
+        "leg_pain": 0.497,
+        "leg_weakness": 0.494,
+        "shoulder_pain": 0.488,
+        "arm_weakness": 0.476
+    }
+}

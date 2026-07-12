@@ -1,0 +1,17 @@
+{
+    "name": "appendicitis",
+    "category": "unknown",
+    "symptoms": {
+        "decreased_appetite": 0.659,
+        "burning_abdominal_pain": 0.529,
+        "lower_abdominal_pain": 0.518,
+        "stomach_bloating": 0.514,
+        "vomiting": 0.514,
+        "nausea": 0.514,
+        "side_pain": 0.513,
+        "diarrhea": 0.505,
+        "upper_abdominal_pain": 0.505,
+        "fever": 0.503,
+        "sharp_abdominal_pain": 0.48
+    }
+}

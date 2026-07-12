@@ -1,0 +1,36 @@
+{"n": 1, "id": "ddxplus-024507", "expected": "URTI", "predicted": "viral infection (e.g., influenza, COVID-19)", "confidence": 0.9, "correct": false, "converged": true, "latency_s": 86.805814}
+{"n": 2, "id": "ddxplus-026010", "expected": "Pancreatic neoplasm", "predicted": "Irritable bowel syndrome (IBS)", "confidence": 0.75, "correct": false, "converged": true, "latency_s": 80.743091}
+{"n": 3, "id": "ddxplus-018612", "expected": "Acute dystonic reactions", "predicted": "Neurological disorder (e.g., stroke, multiple sclerosis)", "confidence": 0.6, "correct": false, "converged": true, "latency_s": 94.090441}
+{"n": 4, "id": "ddxplus-026976", "expected": "Viral pharyngitis", "predicted": "bacterial infection (e.g., strep throat or tonsillitis)", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 72.469021}
+{"n": 5, "id": "ddxplus-027975", "expected": "PSVT", "predicted": "asthma", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 76.695311}
+{"n": 6, "id": "ddxplus-041673", "expected": "Pulmonary neoplasm", "predicted": "Lung cancer", "confidence": 0.75, "correct": true, "converged": true, "latency_s": 78.472409}
+{"n": 7, "id": "ddxplus-010950", "expected": "Bronchiolitis", "predicted": "viral infection", "confidence": 0.7, "correct": false, "converged": true, "latency_s": 70.048128}
+{"n": 8, "id": "ddxplus-011188", "expected": "Cluster headache", "predicted": "sinusitis", "confidence": 0.95, "correct": false, "converged": true, "latency_s": 79.18674}
+{"n": 9, "id": "ddxplus-023630", "expected": "Pulmonary embolism", "predicted": "Pulmonary embolism", "confidence": 0.95, "correct": true, "converged": true, "latency_s": 89.69561}
+{"n": 10, "id": "ddxplus-011172", "expected": "Spontaneous rib fracture", "predicted": "Pleuritis or pleurisy", "confidence": 0.7, "correct": false, "converged": true, "latency_s": 76.397175}
+{"n": 11, "id": "ddxplus-045651", "expected": "Whooping cough", "predicted": "Post-tussive vomiting", "confidence": 0.8, "correct": false, "converged": true, "latency_s": 76.639747}
+{"n": 12, "id": "ddxplus-029394", "expected": "Tuberculosis", "predicted": "pneumonia", "confidence": 0.65, "correct": false, "converged": true, "latency_s": 74.63788}
+{"n": 13, "id": "ddxplus-022169", "expected": "Inguinal hernia", "predicted": "contact dermatitis", "confidence": 0.75, "correct": false, "converged": true, "latency_s": 85.044821}
+{"n": 14, "id": "ddxplus-039476", "expected": "Myasthenia gravis", "predicted": "Myasthenia Gravis", "confidence": 0.8, "correct": true, "converged": true, "latency_s": 82.685672}
+{"n": 15, "id": "ddxplus-043004", "expected": "Pneumonia", "predicted": "Pneumonia", "confidence": 0.85, "correct": true, "converged": true, "latency_s": 74.821292}
+{"n": 16, "id": "ddxplus-002025", "expected": "Chagas", "predicted": "gastrointestinal infection (possibly viral or bacterial)", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 80.958005}
+{"n": 17, "id": "ddxplus-048271", "expected": "Scombroid food poisoning", "predicted": "allergic reaction", "confidence": 0.7, "correct": false, "converged": true, "latency_s": 67.757191}
+{"n": 18, "id": "ddxplus-038903", "expected": "Bronchiectasis", "predicted": "bacterial infection (e.g., bronchitis)", "confidence": 0.9, "correct": false, "converged": true, "latency_s": 80.513872}
+{"n": 19, "id": "ddxplus-040369", "expected": "Influenza", "predicted": "thyroid disorder (e.g., hyperthyroidism)", "confidence": 0.65, "correct": false, "converged": true, "latency_s": 72.18282}
+{"n": 20, "id": "ddxplus-000590", "expected": "Localized edema", "predicted": "venous insufficiency or vascular issues", "confidence": 0.75, "correct": false, "converged": true, "latency_s": 81.636802}
+{"n": 21, "id": "ddxplus-018492", "expected": "Bronchitis", "predicted": "Chronic Obstructive Pulmonary Disease (COPD)", "confidence": 0.55, "correct": false, "converged": true, "latency_s": 82.456289}
+{"n": 22, "id": "ddxplus-007740", "expected": "Acute rhinosinusitis", "predicted": "Viral upper respiratory infection", "confidence": 0.7, "correct": false, "converged": true, "latency_s": 54.747837}
+{"n": 23, "id": "ddxplus-040980", "expected": "Anemia", "predicted": "pulmonary embolism", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 84.106972}
+{"n": 24, "id": "ddxplus-016433", "expected": "Atrial fibrillation", "predicted": "Arrhythmia", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 76.842289}
+{"n": 25, "id": "ddxplus-018640", "expected": "SLE", "predicted": "autoimmune condition (e.g., lupus, rheumatoid arthritis)", "confidence": 0.85, "correct": true, "converged": true, "latency_s": 74.836738}
+{"n": 26, "id": "ddxplus-048536", "expected": "Acute laryngitis", "predicted": "tonsillitis", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 75.961962}
+{"n": 27, "id": "ddxplus-038488", "expected": "Stable angina", "predicted": "Angina", "confidence": 0.95, "correct": true, "converged": true, "latency_s": 82.8478}
+{"n": 28, "id": "ddxplus-019589", "expected": "Acute otitis media", "predicted": "Allergic rhinitis", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 66.797913}
+{"n": 29, "id": "ddxplus-014889", "expected": "HIV (initial infection)", "predicted": "thyroid disorder (e.g., hyperthyroidism)", "confidence": 0.9, "correct": false, "converged": true, "latency_s": 75.610838}
+{"n": 30, "id": "ddxplus-003346", "expected": "GERD", "predicted": "viral upper respiratory infection", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 71.093272}
+{"n": 31, "id": "ddxplus-043428", "expected": "Bronchospasm / acute asthma exacerbation", "predicted": "asthma exacerbation", "confidence": 0.95, "correct": true, "converged": true, "latency_s": 66.451678}
+{"n": 32, "id": "ddxplus-019928", "expected": "Sarcoidosis", "predicted": "Syncope (fainting)", "confidence": 0.8, "correct": false, "converged": true, "latency_s": 70.669993}
+{"n": 33, "id": "ddxplus-011981", "expected": "Allergic sinusitis", "predicted": "Asthma", "confidence": 0.8, "correct": false, "converged": true, "latency_s": 61.457614}
+{"n": 34, "id": "ddxplus-002501", "expected": "Panic attack", "predicted": "orthostatic hypotension", "confidence": 0.8, "correct": false, "converged": true, "latency_s": 65.756816}
+{"n": 35, "id": "ddxplus-037789", "expected": "Croup", "predicted": "sialorrhea", "confidence": 0.85, "correct": false, "converged": true, "latency_s": 63.215282}
+{"n": 36, "id": "ddxplus-031959", "expected": "Chronic rhinosinusitis", "predicted": "odontogenic sinusitis", "confidence": 0.7, "correct": false, "converged": true, "latency_s": 67.401585}

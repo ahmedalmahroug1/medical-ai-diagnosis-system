@@ -1,0 +1,15 @@
+{
+    "name": "choledocholithiasis",
+    "category": "unknown",
+    "symptoms": {
+        "jaundice": 0.78,
+        "decreased_appetite": 0.68,
+        "sharp_abdominal_pain": 0.54,
+        "side_pain": 0.533,
+        "vomiting": 0.522,
+        "chills": 0.519,
+        "sharp_chest_pain": 0.499,
+        "nausea": 0.497,
+        "upper_abdominal_pain": 0.474
+    }
+}

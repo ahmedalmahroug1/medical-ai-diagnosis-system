@@ -1,0 +1,11 @@
+{
+    "name": "tourette syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "drug_abuse": 0.968,
+        "abnormal_involuntary_movements": 0.774,
+        "allergic_reaction": 0.613,
+        "headache": 0.548,
+        "depressive_or_psychotic_symptoms": 0.516
+    }
+}

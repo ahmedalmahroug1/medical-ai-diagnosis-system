@@ -1,0 +1,12 @@
+{
+    "name": "vitreous hemorrhage",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_eye": 0.704,
+        "spots_or_clouds_in_vision": 0.63,
+        "symptoms_of_eye": 0.556,
+        "lacrimation": 0.481,
+        "diminished_vision": 0.444,
+        "blindness": 0.407
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "graves disease",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.774,
+        "dizziness": 0.681,
+        "involuntary_urination": 0.669,
+        "hemoptysis": 0.645,
+        "palpitations": 0.536,
+        "sweating": 0.512,
+        "abnormal_involuntary_movements": 0.488
+    }
+}

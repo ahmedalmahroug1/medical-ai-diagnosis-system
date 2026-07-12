@@ -1,0 +1,16 @@
+{
+    "name": "fibromyalgia",
+    "category": "unknown",
+    "symptoms": {
+        "low_back_pain": 0.715,
+        "hip_pain": 0.671,
+        "leg_pain": 0.514,
+        "arm_pain": 0.512,
+        "muscle_pain": 0.509,
+        "neck_pain": 0.508,
+        "headache": 0.505,
+        "ache_all_over": 0.502,
+        "sharp_chest_pain": 0.497,
+        "back_pain": 0.485
+    }
+}

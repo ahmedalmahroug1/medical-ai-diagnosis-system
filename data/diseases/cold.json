@@ -1,0 +1,39 @@
+{
+  "name": "Common Cold",
+  "category": "respiratory",
+  "symptoms": [
+    "cough",
+    "runny_nose",
+    "sore_throat",
+    "sneezing",
+    "mild_fatigue"
+  ],
+  "questions": [
+    {
+      "symptom": "cough",
+      "text": "Do you have a cough?"
+    },
+    {
+      "symptom": "runny_nose",
+      "text": "Do you have a runny or stuffy nose?"
+    },
+    {
+      "symptom": "sore_throat",
+      "text": "Are you experiencing a sore throat?"
+    },
+    {
+      "symptom": "sneezing",
+      "text": "Have you been sneezing frequently?"
+    },
+    {
+      "symptom": "mild_fatigue",
+      "text": "Do you feel slightly tired or run down?"
+    }
+  ],
+  "red_flags": [
+    "high_fever",
+    "shortness_breath",
+    "chest_pain"
+  ],
+  "advice": "Get plenty of rest, stay hydrated, and use throat lozenges or saline nasal drops for symptom relief. It usually resolves on its own within a week to 10 days."
+}

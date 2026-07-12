@@ -1,0 +1,15 @@
+{
+    "name": "corneal abrasion",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_vision": 0.686,
+        "itchiness_of_eye": 0.67,
+        "white_discharge_from_eye": 0.656,
+        "symptoms_of_eye": 0.532,
+        "pain_in_eye": 0.518,
+        "foreign_body_sensation_in_eye": 0.518,
+        "lacrimation": 0.518,
+        "eye_redness": 0.486,
+        "eyelid_swelling": 0.466
+    }
+}

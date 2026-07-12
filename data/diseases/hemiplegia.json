@@ -1,0 +1,15 @@
+{
+    "name": "hemiplegia",
+    "category": "unknown",
+    "symptoms": {
+        "weakness": 0.698,
+        "slurring_words": 0.671,
+        "difficulty_speaking": 0.663,
+        "arm_stiffness_or_tightness": 0.548,
+        "seizures": 0.516,
+        "headache": 0.506,
+        "problems_with_movement": 0.506,
+        "loss_of_sensation": 0.504,
+        "abnormal_involuntary_movements": 0.496
+    }
+}

@@ -1,0 +1,82 @@
+Common Diseases eval — 2026-06-18T05:01:38.973098
+Diseases: Acute rhinosinusitis, Allergic sinusitis, Bronchitis, GERD, Influenza, Panic attack, Pneumonia, Stable angina, URTI, Viral pharyngitis
+
+configuration                N  conv    acc    ECE  Brier  lat(s)
+-----------------------------------------------------------------
+gpt-4o-mini / no-RAG        10    10  0.300  0.460  0.409  60.220
+gpt-4o-mini / PubMed-RAG    10     9  0.556  0.289  0.294  84.013
+gpt-4o     / no-RAG         10    10  0.600  0.280  0.236  39.968
+gpt-4o     / PubMed-RAG     10     8  0.125  0.550  0.416  41.493
+
+=== gpt-4o-mini / no-RAG ===
+Evaluation report
+  vignettes:       10
+  converged:       10
+  escalated:       0
+  top-1 accuracy:  0.300   (over converged)
+  Brier score:     0.409   (lower is better, 0 = perfect)
+  ECE:             0.460   (lower is better, 0 = perfect)
+  mean latency:    60.220 s
+  median latency:  62.066 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=0   (empty)
+  [0.2-0.4)    n=0   (empty)
+  [0.4-0.6)    n=2   conf=0.45  acc=0.50
+  [0.6-0.8)    n=3   conf=0.68  acc=0.00
+  [0.8-1.0]    n=5   conf=0.89  acc=0.40
+
+=== gpt-4o-mini / PubMed-RAG ===
+Evaluation report
+  vignettes:       10
+  converged:       9
+  escalated:       0
+  top-1 accuracy:  0.556   (over converged)
+  Brier score:     0.294   (lower is better, 0 = perfect)
+  ECE:             0.289   (lower is better, 0 = perfect)
+  mean latency:    84.013 s
+  median latency:  78.028 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=0   (empty)
+  [0.2-0.4)    n=0   (empty)
+  [0.4-0.6)    n=0   (empty)
+  [0.6-0.8)    n=2   conf=0.75  acc=0.00
+  [0.8-1.0]    n=7   conf=0.87  acc=0.71
+
+=== gpt-4o     / no-RAG ===
+Evaluation report
+  vignettes:       10
+  converged:       10
+  escalated:       0
+  top-1 accuracy:  0.600   (over converged)
+  Brier score:     0.236   (lower is better, 0 = perfect)
+  ECE:             0.280   (lower is better, 0 = perfect)
+  mean latency:    39.968 s
+  median latency:  39.491 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=0   (empty)
+  [0.2-0.4)    n=0   (empty)
+  [0.4-0.6)    n=2   conf=0.53  acc=0.00
+  [0.6-0.8)    n=2   conf=0.70  acc=1.00
+  [0.8-1.0]    n=6   conf=0.86  acc=0.67
+
+=== gpt-4o     / PubMed-RAG ===
+Evaluation report
+  vignettes:       10
+  converged:       8
+  escalated:       0
+  top-1 accuracy:  0.125   (over converged)
+  Brier score:     0.416   (lower is better, 0 = perfect)
+  ECE:             0.550   (lower is better, 0 = perfect)
+  mean latency:    41.493 s
+  median latency:  43.951 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=1   conf=0.15  acc=0.00
+  [0.2-0.4)    n=0   (empty)
+  [0.4-0.6)    n=0   (empty)
+  [0.6-0.8)    n=4   conf=0.68  acc=0.00
+  [0.8-1.0]    n=3   conf=0.85  acc=0.33
+

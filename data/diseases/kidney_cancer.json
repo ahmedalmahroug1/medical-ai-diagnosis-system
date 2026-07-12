@@ -1,0 +1,11 @@
+{
+    "name": "kidney cancer",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.787,
+        "groin_mass": 0.787,
+        "blood_in_urine": 0.613,
+        "kidney_mass": 0.537,
+        "retention_of_urine": 0.512
+    }
+}

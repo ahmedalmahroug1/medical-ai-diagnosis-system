@@ -1,0 +1,12 @@
+{
+    "name": "fracture of the patella",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.873,
+        "hip_pain": 0.734,
+        "knee_pain": 0.608,
+        "leg_weakness": 0.595,
+        "knee_swelling": 0.57,
+        "leg_pain": 0.557
+    }
+}

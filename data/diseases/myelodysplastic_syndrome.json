@@ -1,0 +1,9 @@
+{
+    "name": "myelodysplastic syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 1.0,
+        "chills": 0.667,
+        "fatigue": 0.333
+    }
+}

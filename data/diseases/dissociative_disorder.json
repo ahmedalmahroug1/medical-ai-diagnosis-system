@@ -1,0 +1,11 @@
+{
+    "name": "dissociative disorder",
+    "category": "unknown",
+    "symptoms": {
+        "back_weakness": 0.846,
+        "disturbance_of_memory": 0.769,
+        "excessive_anger": 0.725,
+        "anxiety_and_nervousness": 0.67,
+        "depressive_or_psychotic_symptoms": 0.549
+    }
+}

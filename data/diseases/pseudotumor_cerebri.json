@@ -1,0 +1,11 @@
+{
+    "name": "pseudotumor cerebri",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.958,
+        "pain_in_eye": 0.771,
+        "diminished_vision": 0.604,
+        "dizziness": 0.521,
+        "headache": 0.521
+    }
+}

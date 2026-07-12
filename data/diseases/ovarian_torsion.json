@@ -1,0 +1,12 @@
+{
+    "name": "ovarian torsion",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.94,
+        "sharp_abdominal_pain": 0.567,
+        "lower_abdominal_pain": 0.567,
+        "groin_mass": 0.552,
+        "pelvic_pain": 0.522,
+        "ache_all_over": 0.493
+    }
+}

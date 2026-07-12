@@ -1,0 +1,17 @@
+{
+    "name": "contact dermatitis",
+    "category": "unknown",
+    "symptoms": {
+        "skin_moles": 0.675,
+        "allergic_reaction": 0.543,
+        "itching_of_skin": 0.515,
+        "skin_irritation": 0.514,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.507,
+        "skin_rash": 0.499,
+        "abnormal_appearing_skin": 0.497,
+        "swollen_eye": 0.496,
+        "skin_swelling": 0.495,
+        "acne_or_pimples": 0.494,
+        "skin_lesion": 0.487
+    }
+}

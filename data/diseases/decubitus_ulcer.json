@@ -1,0 +1,10 @@
+{
+    "name": "decubitus ulcer",
+    "category": "unknown",
+    "symptoms": {
+        "incontinence_of_stool": 0.9,
+        "skin_lesion": 0.6,
+        "skin_on_leg_or_foot_looks_infected": 0.6,
+        "difficulty_speaking": 0.4
+    }
+}

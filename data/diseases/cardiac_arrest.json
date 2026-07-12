@@ -1,0 +1,14 @@
+{
+    "name": "cardiac arrest",
+    "category": "unknown",
+    "symptoms": {
+        "palpitations": 0.717,
+        "irregular_heartbeat": 0.711,
+        "arm_swelling": 0.705,
+        "decreased_heart_rate": 0.673,
+        "shortness_of_breath": 0.564,
+        "weakness": 0.558,
+        "sharp_chest_pain": 0.543,
+        "difficulty_breathing": 0.509
+    }
+}

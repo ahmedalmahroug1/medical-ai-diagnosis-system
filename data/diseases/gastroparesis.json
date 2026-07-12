@@ -1,0 +1,14 @@
+{
+    "name": "gastroparesis",
+    "category": "unknown",
+    "symptoms": {
+        "burning_abdominal_pain": 0.765,
+        "upper_abdominal_pain": 0.687,
+        "sharp_chest_pain": 0.687,
+        "sharp_abdominal_pain": 0.615,
+        "vomiting": 0.587,
+        "regurgitation": 0.559,
+        "regurgitation.1": 0.559,
+        "nausea": 0.542
+    }
+}

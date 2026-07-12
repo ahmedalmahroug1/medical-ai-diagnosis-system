@@ -1,0 +1,16 @@
+{
+    "name": "viral exanthem",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.739,
+        "fever": 0.519,
+        "abnormal_appearing_skin": 0.517,
+        "skin_rash": 0.511,
+        "pulling_at_ears": 0.506,
+        "itching_of_skin": 0.499,
+        "decreased_appetite": 0.489,
+        "nasal_congestion": 0.481,
+        "vomiting": 0.479,
+        "cough": 0.468
+    }
+}

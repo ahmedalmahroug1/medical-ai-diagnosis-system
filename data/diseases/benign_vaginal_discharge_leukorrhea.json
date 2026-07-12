@@ -1,0 +1,16 @@
+{
+    "name": "benign vaginal discharge (leukorrhea)",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.677,
+        "suprapubic_pain": 0.66,
+        "vaginal_discharge": 0.528,
+        "vaginal_redness": 0.523,
+        "pain_during_pregnancy": 0.521,
+        "vaginal_itching": 0.513,
+        "frequent_urination": 0.513,
+        "problems_during_pregnancy": 0.496,
+        "burning_abdominal_pain": 0.493,
+        "sharp_abdominal_pain": 0.478
+    }
+}

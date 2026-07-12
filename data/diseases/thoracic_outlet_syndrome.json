@@ -1,0 +1,12 @@
+{
+    "name": "thoracic outlet syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 0.783,
+        "loss_of_sensation": 0.728,
+        "hand_or_finger_pain": 0.694,
+        "arm_pain": 0.661,
+        "decreased_appetite": 0.633,
+        "shoulder_pain": 0.522
+    }
+}

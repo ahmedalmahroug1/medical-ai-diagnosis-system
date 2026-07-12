@@ -1,0 +1,12 @@
+{
+    "name": "sjogren syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_eye": 0.935,
+        "difficulty_in_swallowing": 0.793,
+        "diminished_vision": 0.576,
+        "symptoms_of_eye": 0.511,
+        "ache_all_over": 0.5,
+        "joint_pain": 0.446
+    }
+}

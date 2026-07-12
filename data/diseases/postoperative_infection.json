@@ -1,0 +1,12 @@
+{
+    "name": "postoperative infection",
+    "category": "unknown",
+    "symptoms": {
+        "jaw_swelling": 0.847,
+        "skin_swelling": 0.784,
+        "skin_on_leg_or_foot_looks_infected": 0.55,
+        "fever": 0.532,
+        "abnormal_appearing_skin": 0.523,
+        "sharp_abdominal_pain": 0.477
+    }
+}

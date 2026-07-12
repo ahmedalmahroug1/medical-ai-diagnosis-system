@@ -1,0 +1,13 @@
+{
+    "name": "cold sore",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.839,
+        "lip_swelling": 0.724,
+        "mouth_ulcer": 0.719,
+        "skin_rash": 0.552,
+        "sore_throat": 0.547,
+        "lip_sore": 0.51,
+        "vaginal_itching": 0.479
+    }
+}

@@ -1,0 +1,47 @@
+RAW-LLM INTERVIEW — doctor=gpt-5.4, patient=gpt-4o-mini, 36 cases
+
+--- pass 1/8: 0/36 done, 36 remaining ---
+  t5  URTI                         -> Influenza
+  X   Pancreatic neoplasm          -> Acute viral hepatitis A
+  OK  Acute dystonic reactions     -> Acute dystonic reaction due to antipsychotic medication
+  OK  Viral pharyngitis            -> Viral pharyngitis
+  X   PSVT                         -> Decongestant-induced palpitations/anxiety/headache (sympathomimetic adverse effect, e.g., pseudoephedrine/phenylephrine)
+  OK  Pulmonary neoplasm           -> Non-small cell lung cancer (especially squamous cell carcinoma of the lung)
+  OK  Bronchiolitis                -> Viral bronchiolitis
+  OK  Cluster headache             -> Cluster headache
+  OK  Pulmonary embolism           -> Pulmonary embolism
+  X   Spontaneous rib fracture     -> Pleurisy
+  t5  Whooping cough               -> Acute viral upper respiratory infection
+  OK  Tuberculosis                 -> Pulmonary tuberculosis
+  OK  Inguinal hernia              -> Bilateral inguinal hernia
+  OK  Myasthenia gravis            -> Myasthenia gravis
+  OK  Pneumonia                    -> Mycoplasma pneumoniae pneumonia
+  X   Chagas                       -> Infectious mononucleosis due to Epstein-Barr virus
+  OK  Scombroid food poisoning     -> Scombroid poisoning (histamine fish poisoning)
+  t5  Bronchiectasis               -> Acute exacerbation of COPD with superimposed bacterial pneumonia
+  OK  Influenza                    -> Viral upper respiratory infection (non-COVID, non-influenza) with viral pharyngitis
+  X   Localized edema              -> Congestive heart failure exacerbation with bilateral peripheral edema
+  t5  Bronchitis                   -> Community-acquired pneumonia
+  t5  Acute rhinosinusitis         -> COVID-19
+  t5  Anemia                       -> Cerebral venous sinus thrombosis
+  OK  Atrial fibrillation          -> Atrial fibrillation with rapid ventricular response
+  OK  SLE                          -> Systemic lupus erythematosus
+  t5  Acute laryngitis             -> Acute viral laryngopharyngitis
+  OK  Stable angina                -> Stable angina pectoris due to coronary artery disease
+  t5  Acute otitis media           -> Acute otitis externa
+  OK  HIV (initial infection)      -> Acute HIV infection (acute retroviral syndrome)
+  t5  GERD                         -> Alcoholic gastritis
+  OK  Bronchospasm / acute asthma exacerbation -> Asthma exacerbation triggered by viral upper respiratory infection
+  X   Sarcoidosis                  -> Reactive arthritis due to Chlamydia trachomatis
+  OK  Allergic sinusitis           -> Allergic rhinitis
+  OK  Panic attack                 -> Panic attack (panic disorder)
+  X   Croup                        -> Paradoxical vocal fold motion (vocal cord dysfunction) triggered by allergic rhinitis
+  X   Chronic rhinosinusitis       -> Acute viral rhinosinusitis (post-viral sinusitis)
+  pass 1: +36
+
+========================================================
+RAW-LLM INTERVIEW (doctor=gpt-5.4) — COMPLETE
+  top-1    19/36  (52%)
+  top-3    25/36  (69%)
+  top-5    28/36  (77%)
+  top-10   30/36  (83%)

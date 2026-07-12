@@ -1,0 +1,10 @@
+{
+    "name": "cholesteatoma",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 1.0,
+        "diminished_hearing": 0.935,
+        "pus_draining_from_ear": 0.774,
+        "muscle_swelling": 0.516
+    }
+}

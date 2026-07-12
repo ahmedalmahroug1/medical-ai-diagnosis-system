@@ -1,0 +1,11 @@
+{
+    "name": "lewy body dementia",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.835,
+        "depressive_or_psychotic_symptoms": 0.734,
+        "abnormal_involuntary_movements": 0.633,
+        "disturbance_of_memory": 0.532,
+        "delusions_or_hallucinations": 0.481
+    }
+}

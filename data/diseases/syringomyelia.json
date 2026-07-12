@@ -1,0 +1,10 @@
+{
+    "name": "syringomyelia",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 1.0,
+        "headache": 0.857,
+        "shoulder_pain": 0.643,
+        "back_pain": 0.571
+    }
+}

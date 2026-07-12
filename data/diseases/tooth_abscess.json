@@ -1,0 +1,16 @@
+{
+    "name": "tooth abscess",
+    "category": "unknown",
+    "symptoms": {
+        "neck_swelling": 0.674,
+        "skin_swelling": 0.641,
+        "pain_in_gums": 0.528,
+        "gum_pain": 0.523,
+        "jaw_swelling": 0.51,
+        "peripheral_edema": 0.51,
+        "toothache": 0.508,
+        "mouth_pain": 0.508,
+        "lip_swelling": 0.502,
+        "facial_pain": 0.486
+    }
+}

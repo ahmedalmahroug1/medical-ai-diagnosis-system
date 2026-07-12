@@ -1,0 +1,16 @@
+{
+    "name": "acute otitis media",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_hearing": 0.662,
+        "coryza": 0.653,
+        "plugged_feeling_in_ear": 0.527,
+        "redness_in_ear": 0.517,
+        "fever": 0.517,
+        "ear_pain": 0.504,
+        "nasal_congestion": 0.498,
+        "cough": 0.496,
+        "sore_throat": 0.492,
+        "fluid_in_ear": 0.486
+    }
+}

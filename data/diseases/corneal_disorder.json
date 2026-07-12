@@ -1,0 +1,16 @@
+{
+    "name": "corneal disorder",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.676,
+        "white_discharge_from_eye": 0.638,
+        "spots_or_clouds_in_vision": 0.541,
+        "itchiness_of_eye": 0.528,
+        "diminished_vision": 0.521,
+        "foreign_body_sensation_in_eye": 0.519,
+        "pain_in_eye": 0.51,
+        "lacrimation": 0.494,
+        "eye_redness": 0.488,
+        "symptoms_of_eye": 0.478
+    }
+}

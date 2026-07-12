@@ -1,0 +1,9 @@
+{
+    "name": "pyloric stenosis",
+    "category": "unknown",
+    "symptoms": {
+        "arm_stiffness_or_tightness": 0.938,
+        "cough": 0.75,
+        "vomiting": 0.688
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "chronic sinusitis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.697,
+        "ear_pain": 0.664,
+        "headache": 0.524,
+        "painful_sinuses": 0.524,
+        "congestion_in_chest": 0.521,
+        "frontal_headache": 0.511,
+        "sinus_congestion": 0.508,
+        "sore_throat": 0.507,
+        "facial_pain": 0.496,
+        "fever": 0.495
+    }
+}

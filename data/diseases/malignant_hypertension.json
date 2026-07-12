@@ -1,0 +1,13 @@
+{
+    "name": "malignant hypertension",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.823,
+        "depressive_or_psychotic_symptoms": 0.773,
+        "headache": 0.552,
+        "vomiting": 0.536,
+        "lower_body_pain": 0.519,
+        "shortness_of_breath": 0.503,
+        "sharp_chest_pain": 0.47
+    }
+}

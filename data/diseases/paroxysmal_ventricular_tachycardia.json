@@ -1,0 +1,16 @@
+{
+    "name": "paroxysmal ventricular tachycardia",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 0.687,
+        "decreased_heart_rate": 0.671,
+        "fainting": 0.559,
+        "chest_tightness": 0.516,
+        "increased_heart_rate": 0.514,
+        "sharp_chest_pain": 0.514,
+        "fatigue": 0.495,
+        "weight_gain": 0.493,
+        "shortness_of_breath": 0.481,
+        "irregular_heartbeat": 0.477
+    }
+}

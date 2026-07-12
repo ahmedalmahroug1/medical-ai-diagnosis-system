@@ -1,0 +1,12 @@
+{
+    "name": "polymyalgia rheumatica",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.772,
+        "difficulty_in_swallowing": 0.772,
+        "leg_pain": 0.735,
+        "sharp_chest_pain": 0.581,
+        "shoulder_pain": 0.529,
+        "fatigue": 0.522
+    }
+}

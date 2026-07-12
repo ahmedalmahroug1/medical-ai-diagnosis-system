@@ -1,0 +1,17 @@
+{
+    "name": "eustachian tube dysfunction (ear disorder)",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 0.662,
+        "abnormal_breathing_sounds": 0.537,
+        "ringing_in_ear": 0.529,
+        "ear_pain": 0.523,
+        "diminished_hearing": 0.502,
+        "swollen_or_red_tonsils": 0.499,
+        "redness_in_ear": 0.498,
+        "dizziness": 0.495,
+        "allergic_reaction": 0.495,
+        "plugged_feeling_in_ear": 0.494,
+        "nasal_congestion": 0.488
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "neurofibromatosis",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.9,
+        "groin_mass": 0.833,
+        "headache": 0.567,
+        "abnormal_appearing_skin": 0.533
+    }
+}

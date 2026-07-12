@@ -1,0 +1,17 @@
+{
+    "name": "threatened pregnancy",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.663,
+        "cramps_and_spasms": 0.53,
+        "lower_abdominal_pain": 0.514,
+        "pelvic_pain": 0.51,
+        "intermenstrual_bleeding": 0.508,
+        "problems_during_pregnancy": 0.506,
+        "back_pain": 0.501,
+        "spotting_or_bleeding_during_pregnancy": 0.496,
+        "uterine_contractions": 0.49,
+        "blood_clots_during_menstrual_periods": 0.472,
+        "vaginal_discharge": 0.462
+    }
+}

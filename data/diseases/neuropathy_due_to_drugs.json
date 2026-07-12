@@ -1,0 +1,11 @@
+{
+    "name": "neuropathy due to drugs",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.95,
+        "foot_or_toe_pain": 0.825,
+        "cough": 0.75,
+        "problems_with_movement": 0.6,
+        "loss_of_sensation": 0.55
+    }
+}

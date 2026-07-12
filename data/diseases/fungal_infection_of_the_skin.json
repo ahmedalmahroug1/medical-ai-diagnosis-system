@@ -1,0 +1,16 @@
+{
+    "name": "fungal infection of the skin",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.666,
+        "itchy_scalp": 0.643,
+        "skin_lesion": 0.523,
+        "itching_of_skin": 0.521,
+        "skin_rash": 0.515,
+        "too_little_hair": 0.512,
+        "irregular_appearing_scalp": 0.508,
+        "abnormal_appearing_skin": 0.501,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.49,
+        "skin_swelling": 0.466
+    }
+}

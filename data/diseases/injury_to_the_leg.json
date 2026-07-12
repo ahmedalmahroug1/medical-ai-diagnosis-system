@@ -1,0 +1,18 @@
+{
+    "name": "injury to the leg",
+    "category": "unknown",
+    "symptoms": {
+        "leg_swelling": 0.523,
+        "problems_with_movement": 0.517,
+        "knee_swelling": 0.516,
+        "knee_pain": 0.512,
+        "ankle_swelling": 0.51,
+        "foot_or_toe_pain": 0.507,
+        "foot_or_toe_swelling": 0.506,
+        "ankle_pain": 0.505,
+        "irregular_appearing_nails": 0.498,
+        "leg_pain": 0.498,
+        "infant_feeding_problem": 0.493,
+        "knee_stiffness_or_tightness": 0.492
+    }
+}

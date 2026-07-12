@@ -1,0 +1,9 @@
+{
+    "name": "amyloidosis",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "wrist_weakness": 1.0,
+        "shortness_of_breath": 0.75
+    }
+}

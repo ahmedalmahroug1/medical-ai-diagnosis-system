@@ -1,0 +1,14 @@
+{
+    "name": "peritonitis",
+    "category": "unknown",
+    "symptoms": {
+        "back_pain": 0.696,
+        "side_pain": 0.685,
+        "shortness_of_breath": 0.675,
+        "intermenstrual_bleeding": 0.648,
+        "groin_mass": 0.525,
+        "vomiting": 0.514,
+        "sharp_abdominal_pain": 0.499,
+        "nausea": 0.475
+    }
+}

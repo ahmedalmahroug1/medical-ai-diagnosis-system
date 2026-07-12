@@ -1,0 +1,9 @@
+{
+    "name": "foreign body in the vagina",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.905,
+        "painful_urination": 0.857,
+        "vaginal_discharge": 0.476
+    }
+}

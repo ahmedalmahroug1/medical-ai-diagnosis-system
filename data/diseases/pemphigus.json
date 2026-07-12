@@ -1,0 +1,9 @@
+{
+    "name": "pemphigus",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 1.0,
+        "skin_lesion": 1.0,
+        "abnormal_appearing_skin": 0.571
+    }
+}

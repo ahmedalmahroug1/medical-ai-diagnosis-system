@@ -1,0 +1,176 @@
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Request timed out.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 3/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM attempt 2/3 failed (model=gpt-4o-mini): Connection error.
+Open-world KB: 158 diseases (109 distractors), 430 symptom vocab, naive-Bayes ranker
+
+--- pass 1/8: 10/108 done, 98 remaining ---
+    pass 1: +94 cases
+
+--- pass 2/8: 104/108 done, 4 remaining ---
+    pass 2: +4 cases
+[001] OK   Acute dystonic reactions       -> Acute dystonic reactions
+[002] t3   URTI                           -> Acute rhinosinusitis
+[003] X    HIV (initial infection)        -> Viral gastroenteritis
+[004] X    Croup                          -> Bronchospasm / acute asthma exacerbation
+[005] X    Whooping cough                 -> Croup
+[006] X    Acute dystonic reactions       -> COVID-19
+[007] OK   Viral pharyngitis              -> Viral pharyngitis
+[008] t3   Atrial fibrillation            -> Panic attack
+[009] X    Panic attack                   -> Atrial fibrillation
+[010] OK   Bronchiolitis                  -> Bronchiolitis
+[011] X    PSVT                           -> Atrial fibrillation
+[012] X    GERD                           -> Viral gastroenteritis
+[013] t6   Influenza                      -> URTI
+[014] X    Localized edema                -> Acute stress reaction
+[015] OK   Pancreatic neoplasm            -> Pancreatic neoplasm
+[016] X    Inguinal hernia                -> Spontaneous rib fracture
+[017] t3   Anemia                         -> Ebola
+[018] X    GERD                           -> Bronchospasm / acute asthma exacerbation
+[019] OK   HIV (initial infection)        -> HIV (initial infection)
+[020] t5   Sarcoidosis                    -> SLE
+[021] X    Pulmonary embolism             -> Hyperventilation syndrome
+[022] OK   Sarcoidosis                    -> Sarcoidosis
+[023] OK   Bronchospasm / acute asthma exacerbation -> Bronchospasm / acute asthma exacerbation
+[024] X    Inguinal hernia                -> SLE
+[025] t5   Atrial fibrillation            -> Mitral valve prolapse
+[026] X    Chagas                         -> Viral gastroenteritis
+[027] t5   Chronic rhinosinusitis         -> Bronchospasm / acute asthma exacerbation
+[028] X    Chagas                         -> Viral gastroenteritis
+[029] X    SLE                            -> Cellulitis
+[030] OK   Acute otitis media             -> Acute otitis media
+[031] OK   SLE                            -> SLE
+[032] X    Stable angina                  -> Acute pancreatitis
+[033] OK   Anemia                         -> Anemia
+[034] t7   Acute rhinosinusitis           -> Bronchiolitis
+[035] X    Acute rhinosinusitis           -> Bronchospasm / acute asthma exacerbation
+[036] X    Inguinal hernia                -> Small bowel obstruction
+[037] X    Pulmonary embolism             -> Pulmonary neoplasm
+[038] X    Pulmonary embolism             -> Pulmonary neoplasm
+[039] OK   Spontaneous rib fracture       -> Spontaneous rib fracture
+[040] t8   Allergic sinusitis             -> Bronchiolitis
+[041] OK   Influenza                      -> Influenza
+[042] X    Pancreatic neoplasm            -> Viral hepatitis
+[043] t10  Bronchiectasis                 -> Bronchospasm / acute asthma exacerbation
+[044] t6   Tuberculosis                   -> Pulmonary neoplasm
+[045] OK   Scombroid food poisoning       -> Scombroid food poisoning
+[046] X    Sarcoidosis                    -> SLE
+[047] t2   Panic attack                   -> Mitral valve prolapse
+[048] t2   Acute laryngitis               -> Viral pharyngitis
+[049] t5   Chronic rhinosinusitis         -> Bronchiolitis
+[050] t2   Pneumonia                      -> Bronchospasm / acute asthma exacerbation
+[051] X    Bronchiectasis                 -> Bronchospasm / acute asthma exacerbation
+[052] X    Stable angina                  -> Myocarditis
+[053] OK   Acute dystonic reactions       -> Acute dystonic reactions
+[054] OK   Acute otitis media             -> Acute otitis media
+[055] X    Cluster headache               -> Acute rhinosinusitis
+[056] OK   Viral pharyngitis              -> Viral pharyngitis
+[057] OK   Influenza                      -> Influenza
+[058] t4   Allergic sinusitis             -> URTI
+[059] t4   Bronchitis                     -> Bronchiolitis
+[060] X    Cluster headache               -> Acute rhinosinusitis
+[061] t5   Whooping cough                 -> Bronchospasm / acute asthma exacerbation
+[062] OK   Spontaneous rib fracture       -> Spontaneous rib fracture
+[063] t7   SLE                            -> Septic arthritis
+[064] t4   URTI                           -> Influenza
+[065] t3   Scombroid food poisoning       -> Atrial fibrillation
+[066] X    Stable angina                  -> Boerhaave
+[067] t8   Myasthenia gravis              -> Achalasia
+[068] t10  Pneumonia                      -> Influenza
+[069] t4   Allergic sinusitis             -> URTI
+[070] t2   Chronic rhinosinusitis         -> Acute rhinosinusitis
+[071] OK   Acute laryngitis               -> Acute laryngitis
+[072] t3   Spontaneous rib fracture       -> Bronchiolitis
+[073] OK   Bronchospasm / acute asthma exacerbation -> Bronchospasm / acute asthma exacerbation
+[074] OK   Bronchospasm / acute asthma exacerbation -> Bronchospasm / acute asthma exacerbation
+[075] t2   HIV (initial infection)        -> Infectious mononucleosis
+[076] t4   Whooping cough                 -> Bronchospasm / acute asthma exacerbation
+[077] OK   Scombroid food poisoning       -> Scombroid food poisoning
+[078] t8   URTI                           -> Influenza
+[079] OK   Myasthenia gravis              -> Myasthenia gravis
+[080] X    Localized edema                -> SLE
+[081] X    Chagas                         -> Lymphoma
+[082] X    Tuberculosis                   -> Bronchiolitis
+[083] OK   Pulmonary neoplasm             -> Pulmonary neoplasm
+[084] t3   Atrial fibrillation            -> Panic attack
+[085] X    Croup                          -> Influenza
+[086] X    PSVT                           -> Hyperventilation syndrome
+[087] t4   Bronchitis                     -> Acute COPD exacerbation / infection
+[088] t2   Panic attack                   -> Mitral valve prolapse
+[089] t8   Viral pharyngitis              -> Bronchiolitis
+[090] X    Cluster headache               -> Acute rhinosinusitis
+[091] t4   Anemia                         -> Atrial fibrillation
+[092] X    Bronchiectasis                 -> Bronchospasm / acute asthma exacerbation
+[093] OK   Bronchiolitis                  -> Bronchiolitis
+[094] X    Tuberculosis                   -> Cystic fibrosis
+[095] t2   Acute laryngitis               -> Viral pharyngitis
+[096] t8   PSVT                           -> Hyperventilation syndrome
+[097] t4   Acute rhinosinusitis           -> Rubeola
+[098] t3   Pancreatic neoplasm            -> Inflammatory bowel disease
+[099] OK   Myasthenia gravis              -> Myasthenia gravis
+[100] OK   Croup                          -> Croup
+[101] X    Localized edema                -> Multiple sclerosis
+[102] OK   Acute otitis media             -> Acute otitis media
+[103] OK   Pulmonary neoplasm             -> Pulmonary neoplasm
+[104] t6   GERD                           -> Acute pancreatitis
+[105] OK   Pulmonary neoplasm             -> Pulmonary neoplasm
+[106] X    Pneumonia                      -> Bronchiolitis
+[107] OK   Bronchitis                     -> Bronchitis
+[108] OK   Bronchiolitis                  -> Bronchiolitis
+
+========================================================
+OPEN-WORLD KB (naive Bayes, 158 diseases) — 108/108 cases [COMPLETE]
+  top-1    32/108  (29%)
+  top-3    46/108  (42%)
+  top-5    59/108  (54%)
+  top-10   71/108  (65%)
+
+  wrong top-1: 76  |  stolen by a DISTRACTOR: 25  |  by another DDXPlus condition: 51
+  (few distractor-steals => the distractors are real competitors the ranker still beats)
+
+Compare: python rescore_topk.py kb_openworld_results.jsonl kb_curated_results.jsonl

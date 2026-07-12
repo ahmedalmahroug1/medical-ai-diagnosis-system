@@ -1,0 +1,13 @@
+{
+    "name": "scoliosis",
+    "category": "unknown",
+    "symptoms": {
+        "knee_stiffness_or_tightness": 0.83,
+        "knee_swelling": 0.673,
+        "low_back_pain": 0.515,
+        "problems_with_movement": 0.503,
+        "lower_body_pain": 0.497,
+        "leg_pain": 0.48,
+        "back_pain": 0.474
+    }
+}

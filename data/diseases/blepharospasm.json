@@ -1,0 +1,10 @@
+{
+    "name": "blepharospasm",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "abnormal_movement_of_eyelid": 0.833,
+        "low_back_weakness": 0.833,
+        "diminished_vision": 0.5
+    }
+}

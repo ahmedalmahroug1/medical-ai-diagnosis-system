@@ -1,0 +1,13 @@
+{
+    "name": "chronic rheumatic fever",
+    "category": "unknown",
+    "symptoms": {
+        "throat_feels_tight": 0.87,
+        "dizziness": 0.669,
+        "chest_tightness": 0.55,
+        "palpitations": 0.509,
+        "increased_heart_rate": 0.497,
+        "sharp_chest_pain": 0.497,
+        "shortness_of_breath": 0.473
+    }
+}

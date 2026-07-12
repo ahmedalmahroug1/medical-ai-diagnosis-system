@@ -1,0 +1,9 @@
+{
+    "name": "uterine cancer",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 1.0,
+        "vaginal_bleeding_after_menopause": 1.0,
+        "pelvic_pain": 0.8
+    }
+}

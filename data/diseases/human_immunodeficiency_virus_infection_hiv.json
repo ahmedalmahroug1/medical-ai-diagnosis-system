@@ -1,0 +1,9 @@
+{
+    "name": "human immunodeficiency virus infection (hiv)",
+    "category": "unknown",
+    "symptoms": {
+        "drug_abuse": 1.0,
+        "fears_and_phobias": 1.0,
+        "nightmares": 1.0
+    }
+}

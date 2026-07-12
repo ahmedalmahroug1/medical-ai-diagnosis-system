@@ -1,0 +1,16 @@
+{
+    "name": "diabetic ketoacidosis",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 0.679,
+        "decreased_appetite": 0.672,
+        "nausea": 0.541,
+        "fluid_retention": 0.51,
+        "sharp_abdominal_pain": 0.51,
+        "sharp_chest_pain": 0.508,
+        "vomiting": 0.507,
+        "diarrhea": 0.505,
+        "weakness": 0.495,
+        "depressive_or_psychotic_symptoms": 0.486
+    }
+}

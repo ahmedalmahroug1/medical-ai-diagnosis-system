@@ -2,10 +2,16 @@
 #
 # File 1 (shared-state / blackboard models) → pydantic
 # File 2 (persistence layer)                → aiosqlite
-#
-# Later files will add: openai (LLM gateway), fastapi + uvicorn +
-# sse-starlette (API), httpx (PubMed). Not pinned yet so we don't pull in
-# dependencies before the code that uses them exists.
+# File 3 (LLM gateway)                      → openai
+# File 8b (API layer)                       → fastapi + uvicorn + sse-starlette + httpx
 
 pydantic>=2,<3
 aiosqlite>=0.19
+openai>=1.30
+
+# File 8b (API layer): FastAPI app, SSE streaming, and the ASGI test client.
+# httpx also covers the future PubMed retriever (NCBI E-utilities).
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sse-starlette>=2.0
+httpx>=0.27

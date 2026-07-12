@@ -1,0 +1,14 @@
+{
+    "name": "induced abortion",
+    "category": "unknown",
+    "symptoms": {
+        "intermenstrual_bleeding": 0.787,
+        "groin_pain": 0.774,
+        "sharp_abdominal_pain": 0.551,
+        "pain_during_pregnancy": 0.551,
+        "spotting_or_bleeding_during_pregnancy": 0.53,
+        "cramps_and_spasms": 0.498,
+        "vaginal_discharge": 0.498,
+        "lower_abdominal_pain": 0.491
+    }
+}

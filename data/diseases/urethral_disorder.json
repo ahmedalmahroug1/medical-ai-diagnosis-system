@@ -1,0 +1,14 @@
+{
+    "name": "urethral disorder",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.829,
+        "sharp_abdominal_pain": 0.749,
+        "side_pain": 0.676,
+        "involuntary_urination": 0.549,
+        "painful_urination": 0.527,
+        "suprapubic_pain": 0.502,
+        "abusing_alcohol": 0.495,
+        "retention_of_urine": 0.486
+    }
+}

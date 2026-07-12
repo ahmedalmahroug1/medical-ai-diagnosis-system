@@ -1,0 +1,12 @@
+{
+    "name": "adhesive capsulitis of the shoulder",
+    "category": "unknown",
+    "symptoms": {
+        "muscle_pain": 0.89,
+        "arm_pain": 0.753,
+        "shoulder_stiffness_or_tightness": 0.589,
+        "neck_pain": 0.534,
+        "ache_all_over": 0.521,
+        "shoulder_pain": 0.507
+    }
+}

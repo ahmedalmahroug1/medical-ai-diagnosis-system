@@ -1,0 +1,15 @@
+{
+    "name": "missed abortion",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_stool": 0.819,
+        "problems_during_pregnancy": 0.549,
+        "intermenstrual_bleeding": 0.539,
+        "spotting_or_bleeding_during_pregnancy": 0.528,
+        "cramps_and_spasms": 0.504,
+        "pain_during_pregnancy": 0.499,
+        "sharp_abdominal_pain": 0.499,
+        "lower_abdominal_pain": 0.491,
+        "blood_clots_during_menstrual_periods": 0.459
+    }
+}

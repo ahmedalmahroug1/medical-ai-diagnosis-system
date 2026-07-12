@@ -1,0 +1,16 @@
+{
+    "name": "ganglion cyst",
+    "category": "unknown",
+    "symptoms": {
+        "knee_lump_or_mass": 0.664,
+        "leg_pain": 0.653,
+        "foot_or_toe_pain": 0.519,
+        "skin_growth": 0.516,
+        "hand_or_finger_pain": 0.511,
+        "knee_swelling": 0.508,
+        "wrist_lump_or_mass": 0.502,
+        "wrist_swelling": 0.498,
+        "knee_pain": 0.496,
+        "hand_or_finger_lump_or_mass": 0.486
+    }
+}

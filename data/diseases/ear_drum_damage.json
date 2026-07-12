@@ -1,0 +1,17 @@
+{
+    "name": "ear drum damage",
+    "category": "unknown",
+    "symptoms": {
+        "pus_draining_from_ear": 0.675,
+        "ringing_in_ear": 0.533,
+        "redness_in_ear": 0.523,
+        "pulling_at_ears": 0.517,
+        "plugged_feeling_in_ear": 0.508,
+        "ear_pain": 0.505,
+        "fluid_in_ear": 0.498,
+        "cough": 0.495,
+        "nasal_congestion": 0.491,
+        "diminished_hearing": 0.485,
+        "bleeding_from_ear": 0.479
+    }
+}

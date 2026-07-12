@@ -1,0 +1,17 @@
+{
+    "name": "acute sinusitis",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 0.658,
+        "coryza": 0.539,
+        "sinus_congestion": 0.531,
+        "ear_pain": 0.53,
+        "frontal_headache": 0.523,
+        "cough": 0.51,
+        "facial_pain": 0.509,
+        "coughing_up_sputum": 0.502,
+        "fever": 0.496,
+        "nasal_congestion": 0.49,
+        "painful_sinuses": 0.475
+    }
+}

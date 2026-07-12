@@ -1,0 +1,15 @@
+{
+    "name": "diabetic peripheral neuropathy",
+    "category": "unknown",
+    "symptoms": {
+        "lymphedema": 0.777,
+        "foot_or_toe_stiffness_or_tightness": 0.677,
+        "skin_lesion": 0.511,
+        "leg_pain": 0.504,
+        "paresthesia": 0.502,
+        "foot_or_toe_swelling": 0.498,
+        "foot_or_toe_pain": 0.498,
+        "loss_of_sensation": 0.485,
+        "problems_with_movement": 0.476
+    }
+}

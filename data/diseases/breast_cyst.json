@@ -1,0 +1,10 @@
+{
+    "name": "breast cyst",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_dryness": 0.909,
+        "skin_growth": 0.636,
+        "pain_or_soreness_of_breast": 0.545,
+        "lump_or_mass_of_breast": 0.5
+    }
+}

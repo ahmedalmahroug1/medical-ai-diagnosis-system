@@ -1,0 +1,15 @@
+{
+    "name": "hyponatremia",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.693,
+        "back_pain": 0.669,
+        "sharp_chest_pain": 0.657,
+        "vomiting": 0.547,
+        "weakness": 0.545,
+        "nausea": 0.537,
+        "sharp_abdominal_pain": 0.527,
+        "fainting": 0.515,
+        "seizures": 0.509
+    }
+}

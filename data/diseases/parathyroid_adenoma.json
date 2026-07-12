@@ -1,0 +1,10 @@
+{
+    "name": "parathyroid adenoma",
+    "category": "unknown",
+    "symptoms": {
+        "throat_feels_tight": 1.0,
+        "anxiety_and_nervousness": 0.778,
+        "shoulder_pain": 0.556,
+        "disturbance_of_memory": 0.444
+    }
+}

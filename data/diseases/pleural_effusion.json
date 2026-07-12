@@ -1,0 +1,16 @@
+{
+    "name": "pleural effusion",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.756,
+        "weakness": 0.535,
+        "rib_pain": 0.527,
+        "hurts_to_breath": 0.517,
+        "back_pain": 0.506,
+        "side_pain": 0.491,
+        "sharp_chest_pain": 0.486,
+        "difficulty_breathing": 0.479,
+        "cough": 0.476,
+        "shortness_of_breath": 0.458
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "atrial flutter",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 0.842,
+        "swollen_lymph_nodes": 0.688,
+        "irregular_heartbeat": 0.596,
+        "increased_heart_rate": 0.575,
+        "palpitations": 0.558,
+        "frequent_urination": 0.546,
+        "shortness_of_breath": 0.533,
+        "chest_tightness": 0.496
+    }
+}

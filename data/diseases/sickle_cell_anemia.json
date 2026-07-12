@@ -1,0 +1,14 @@
+{
+    "name": "sickle cell anemia",
+    "category": "unknown",
+    "symptoms": {
+        "dry_lips": 0.881,
+        "ache_all_over": 0.544,
+        "temper_problems": 0.513,
+        "pulling_at_ears": 0.513,
+        "back_pain": 0.509,
+        "fever": 0.504,
+        "joint_pain": 0.487,
+        "leg_pain": 0.46
+    }
+}

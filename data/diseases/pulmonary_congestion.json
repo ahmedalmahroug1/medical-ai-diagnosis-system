@@ -1,0 +1,15 @@
+{
+    "name": "pulmonary congestion",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.706,
+        "chest_tightness": 0.68,
+        "leg_swelling": 0.678,
+        "sharp_chest_pain": 0.539,
+        "nasal_congestion": 0.527,
+        "shortness_of_breath": 0.511,
+        "weakness": 0.491,
+        "fever": 0.483,
+        "decreased_heart_rate": 0.477
+    }
+}

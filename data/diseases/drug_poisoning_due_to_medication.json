@@ -1,0 +1,13 @@
+{
+    "name": "drug poisoning due to medication",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.784,
+        "abusing_alcohol": 0.707,
+        "slurring_words": 0.649,
+        "drug_abuse": 0.543,
+        "depressive_or_psychotic_symptoms": 0.524,
+        "sleepiness": 0.524,
+        "depression": 0.505
+    }
+}

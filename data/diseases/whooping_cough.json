@@ -1,0 +1,11 @@
+{
+    "name": "whooping cough",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.93,
+        "sore_throat": 0.837,
+        "shortness_of_breath": 0.721,
+        "vomiting": 0.698,
+        "cough": 0.605
+    }
+}

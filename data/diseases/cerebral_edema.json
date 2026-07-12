@@ -1,0 +1,12 @@
+{
+    "name": "cerebral edema",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 0.904,
+        "vomiting": 0.74,
+        "arm_pain": 0.683,
+        "neck_pain": 0.567,
+        "headache": 0.567,
+        "focal_weakness": 0.519
+    }
+}

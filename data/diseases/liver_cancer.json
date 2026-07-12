@@ -1,0 +1,11 @@
+{
+    "name": "liver cancer",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 0.939,
+        "decreased_appetite": 0.653,
+        "sharp_abdominal_pain": 0.571,
+        "stomach_bloating": 0.571,
+        "upper_abdominal_pain": 0.49
+    }
+}

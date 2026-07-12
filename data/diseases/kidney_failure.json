@@ -1,0 +1,14 @@
+{
+    "name": "kidney failure",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_abdomen": 0.766,
+        "sharp_chest_pain": 0.688,
+        "nausea": 0.535,
+        "arm_swelling": 0.514,
+        "vomiting": 0.507,
+        "shortness_of_breath": 0.504,
+        "symptoms_of_the_kidneys": 0.5,
+        "leg_swelling": 0.489
+    }
+}

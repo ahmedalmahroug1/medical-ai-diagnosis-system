@@ -1,0 +1,15 @@
+{
+    "name": "teething syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.783,
+        "ear_pain": 0.635,
+        "symptoms_of_infants": 0.541,
+        "redness_in_ear": 0.527,
+        "diarrhea": 0.518,
+        "fever": 0.516,
+        "nasal_congestion": 0.502,
+        "decreased_appetite": 0.502,
+        "temper_problems": 0.486
+    }
+}

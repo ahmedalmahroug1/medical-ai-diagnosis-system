@@ -1,0 +1,17 @@
+{
+    "name": "otitis media",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.681,
+        "ear_pain": 0.542,
+        "coryza": 0.529,
+        "diminished_hearing": 0.513,
+        "cough": 0.5,
+        "fluid_in_ear": 0.5,
+        "fever": 0.499,
+        "pulling_at_ears": 0.499,
+        "plugged_feeling_in_ear": 0.495,
+        "nasal_congestion": 0.492,
+        "sore_throat": 0.489
+    }
+}

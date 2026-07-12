@@ -1,0 +1,11 @@
+{
+    "name": "chronic kidney disease",
+    "category": "unknown",
+    "symptoms": {
+        "fatigue": 0.8,
+        "feeling_cold": 0.7,
+        "peripheral_edema": 0.6,
+        "symptoms_of_the_kidneys": 0.5,
+        "shortness_of_breath": 0.4
+    }
+}

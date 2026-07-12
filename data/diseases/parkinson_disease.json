@@ -1,0 +1,15 @@
+{
+    "name": "parkinson disease",
+    "category": "unknown",
+    "symptoms": {
+        "focal_weakness": 0.676,
+        "stiffness_all_over": 0.674,
+        "leg_stiffness_or_tightness": 0.669,
+        "abnormal_involuntary_movements": 0.52,
+        "weakness": 0.511,
+        "difficulty_speaking": 0.489,
+        "dizziness": 0.478,
+        "disturbance_of_memory": 0.468,
+        "problems_with_movement": 0.452
+    }
+}

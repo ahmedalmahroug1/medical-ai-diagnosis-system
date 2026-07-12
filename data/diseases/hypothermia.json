@@ -1,0 +1,10 @@
+{
+    "name": "hypothermia",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 1.0,
+        "emotional_symptoms": 0.846,
+        "depressive_or_psychotic_symptoms": 0.692,
+        "weakness": 0.615
+    }
+}

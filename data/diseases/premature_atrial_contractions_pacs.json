@@ -1,0 +1,13 @@
+{
+    "name": "premature atrial contractions (pacs)",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.745,
+        "dizziness": 0.727,
+        "fainting": 0.727,
+        "muscle_swelling": 0.668,
+        "palpitations": 0.568,
+        "irregular_heartbeat": 0.532,
+        "fatigue": 0.523
+    }
+}

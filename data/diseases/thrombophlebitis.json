@@ -1,0 +1,15 @@
+{
+    "name": "thrombophlebitis",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.752,
+        "arm_swelling": 0.647,
+        "arm_pain": 0.543,
+        "foot_or_toe_pain": 0.519,
+        "ache_all_over": 0.51,
+        "lymphedema": 0.51,
+        "leg_pain": 0.508,
+        "skin_on_leg_or_foot_looks_infected": 0.503,
+        "leg_swelling": 0.492
+    }
+}

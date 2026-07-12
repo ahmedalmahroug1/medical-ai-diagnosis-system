@@ -1,0 +1,11 @@
+{
+    "name": "vocal cord polyp",
+    "category": "unknown",
+    "symptoms": {
+        "throat_swelling": 0.811,
+        "throat_feels_tight": 0.789,
+        "difficulty_speaking": 0.767,
+        "hoarse_voice": 0.5,
+        "sore_throat": 0.489
+    }
+}

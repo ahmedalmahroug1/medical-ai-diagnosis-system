@@ -1,0 +1,11 @@
+{
+    "name": "lichen simplex",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.932,
+        "difficulty_speaking": 0.814,
+        "itching_of_skin": 0.61,
+        "skin_lesion": 0.559,
+        "skin_rash": 0.542
+    }
+}

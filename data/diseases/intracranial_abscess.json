@@ -1,0 +1,9 @@
+{
+    "name": "intracranial abscess",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "depressive_or_psychotic_symptoms": 0.917,
+        "seizures": 0.667
+    }
+}

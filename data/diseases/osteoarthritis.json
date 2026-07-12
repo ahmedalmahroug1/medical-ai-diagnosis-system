@@ -1,0 +1,17 @@
+{
+    "name": "osteoarthritis",
+    "category": "unknown",
+    "symptoms": {
+        "hip_pain": 0.689,
+        "knee_weakness": 0.521,
+        "knee_pain": 0.521,
+        "ankle_pain": 0.517,
+        "muscle_pain": 0.511,
+        "knee_swelling": 0.508,
+        "elbow_pain": 0.506,
+        "back_pain": 0.502,
+        "leg_pain": 0.499,
+        "hand_or_finger_pain": 0.496,
+        "joint_pain": 0.492
+    }
+}

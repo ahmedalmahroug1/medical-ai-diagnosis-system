@@ -1,0 +1,14 @@
+{
+    "name": "pilonidal cyst",
+    "category": "unknown",
+    "symptoms": {
+        "pelvic_pain": 0.755,
+        "irregular_appearing_scalp": 0.708,
+        "bones_are_painful": 0.681,
+        "skin_growth": 0.54,
+        "skin_swelling": 0.522,
+        "pain_of_the_anus": 0.507,
+        "ache_all_over": 0.507,
+        "lower_body_pain": 0.501
+    }
+}

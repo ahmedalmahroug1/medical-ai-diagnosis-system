@@ -1,0 +1,13 @@
+{
+    "name": "substance-related mental disorder",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.798,
+        "insomnia": 0.685,
+        "anxiety_and_nervousness": 0.681,
+        "feeling_ill": 0.535,
+        "depressive_or_psychotic_symptoms": 0.535,
+        "delusions_or_hallucinations": 0.507,
+        "drug_abuse": 0.502
+    }
+}

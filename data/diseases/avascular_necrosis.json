@@ -1,0 +1,10 @@
+{
+    "name": "avascular necrosis",
+    "category": "unknown",
+    "symptoms": {
+        "drug_abuse": 1.0,
+        "shoulder_pain": 0.7,
+        "knee_pain": 0.6,
+        "hip_pain": 0.4
+    }
+}

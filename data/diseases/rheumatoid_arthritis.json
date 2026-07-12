@@ -1,0 +1,16 @@
+{
+    "name": "rheumatoid arthritis",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.678,
+        "elbow_swelling": 0.671,
+        "ache_all_over": 0.522,
+        "wrist_pain": 0.512,
+        "joint_swelling": 0.504,
+        "knee_pain": 0.504,
+        "joint_pain": 0.499,
+        "peripheral_edema": 0.493,
+        "hand_or_finger_swelling": 0.491,
+        "hand_or_finger_pain": 0.473
+    }
+}

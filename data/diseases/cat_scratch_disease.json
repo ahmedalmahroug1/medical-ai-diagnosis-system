@@ -1,0 +1,9 @@
+{
+    "name": "cat scratch disease",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 1.0,
+        "groin_mass": 1.0,
+        "itchy_eyelid": 0.667
+    }
+}

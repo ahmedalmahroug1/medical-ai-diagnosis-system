@@ -1,0 +1,11 @@
+{
+    "name": "autonomic nervous system disorder",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.881,
+        "dizziness": 0.833,
+        "decreased_appetite": 0.655,
+        "difficulty_in_swallowing": 0.607,
+        "leg_pain": 0.56
+    }
+}

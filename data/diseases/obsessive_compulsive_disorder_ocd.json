@@ -1,0 +1,15 @@
+{
+    "name": "obsessive compulsive disorder (ocd)",
+    "category": "unknown",
+    "symptoms": {
+        "feeling_ill": 0.793,
+        "lack_of_growth": 0.659,
+        "low_self-esteem": 0.513,
+        "anxiety_and_nervousness": 0.507,
+        "depression": 0.502,
+        "depressive_or_psychotic_symptoms": 0.502,
+        "hostile_behavior": 0.496,
+        "temper_problems": 0.493,
+        "obsessions_and_compulsions": 0.482
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "anal fistula",
+    "category": "unknown",
+    "symptoms": {
+        "mass_in_scrotum": 0.9,
+        "blood_in_stool": 0.85,
+        "rectal_bleeding": 0.65,
+        "pain_of_the_anus": 0.55
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "mucositis",
+    "category": "unknown",
+    "symptoms": {
+        "irritable_infant": 0.754,
+        "difficulty_in_swallowing": 0.744,
+        "mouth_ulcer": 0.571,
+        "mouth_pain": 0.547,
+        "tongue_lesions": 0.54,
+        "sore_throat": 0.536,
+        "decreased_appetite": 0.519,
+        "fever": 0.484
+    }
+}

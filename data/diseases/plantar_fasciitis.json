@@ -1,0 +1,13 @@
+{
+    "name": "plantar fasciitis",
+    "category": "unknown",
+    "symptoms": {
+        "muscle_pain": 0.779,
+        "problems_with_movement": 0.673,
+        "bones_are_painful": 0.658,
+        "knee_pain": 0.568,
+        "foot_or_toe_pain": 0.568,
+        "ankle_pain": 0.518,
+        "ankle_swelling": 0.487
+    }
+}

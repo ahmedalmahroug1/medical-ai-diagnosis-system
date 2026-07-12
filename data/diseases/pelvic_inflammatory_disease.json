@@ -1,0 +1,17 @@
+{
+    "name": "pelvic inflammatory disease",
+    "category": "unknown",
+    "symptoms": {
+        "burning_abdominal_pain": 0.682,
+        "painful_urination": 0.516,
+        "intermenstrual_bleeding": 0.516,
+        "lower_abdominal_pain": 0.513,
+        "vaginal_discharge": 0.513,
+        "nausea": 0.509,
+        "back_pain": 0.509,
+        "sharp_abdominal_pain": 0.504,
+        "vomiting": 0.501,
+        "pelvic_pain": 0.498,
+        "suprapubic_pain": 0.487
+    }
+}

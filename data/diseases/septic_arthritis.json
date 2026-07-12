@@ -1,0 +1,11 @@
+{
+    "name": "septic arthritis",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.887,
+        "hip_pain": 0.871,
+        "knee_swelling": 0.581,
+        "knee_pain": 0.532,
+        "fever": 0.484
+    }
+}

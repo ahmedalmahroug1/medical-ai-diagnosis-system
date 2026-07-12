@@ -1,0 +1,8 @@
+{
+    "name": "open wound of the knee",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 1.0,
+        "leg_swelling": 1.0
+    }
+}

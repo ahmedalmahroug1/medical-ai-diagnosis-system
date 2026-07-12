@@ -1,0 +1,16 @@
+{
+    "name": "deviated nasal septum",
+    "category": "unknown",
+    "symptoms": {
+        "facial_pain": 0.745,
+        "nosebleed": 0.526,
+        "painful_sinuses": 0.517,
+        "headache": 0.512,
+        "difficulty_breathing": 0.512,
+        "abnormal_breathing_sounds": 0.511,
+        "allergic_reaction": 0.502,
+        "apnea": 0.494,
+        "nasal_congestion": 0.488,
+        "sore_throat": 0.455
+    }
+}

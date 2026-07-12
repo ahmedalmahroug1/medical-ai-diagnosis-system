@@ -1,0 +1,16 @@
+{
+    "name": "hyperkalemia",
+    "category": "unknown",
+    "symptoms": {
+        "decreased_heart_rate": 0.699,
+        "depressive_or_psychotic_symptoms": 0.686,
+        "weakness": 0.534,
+        "feeling_ill": 0.528,
+        "dizziness": 0.522,
+        "nausea": 0.521,
+        "shortness_of_breath": 0.507,
+        "sharp_chest_pain": 0.507,
+        "vomiting": 0.501,
+        "difficulty_in_swallowing": 0.484
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "panic disorder",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 0.682,
+        "dizziness": 0.526,
+        "insomnia": 0.517,
+        "abnormal_involuntary_movements": 0.516,
+        "breathing_fast": 0.515,
+        "chest_tightness": 0.508,
+        "irregular_heartbeat": 0.501,
+        "anxiety_and_nervousness": 0.496,
+        "palpitations": 0.496,
+        "depression": 0.496,
+        "shortness_of_breath": 0.49
+    }
+}

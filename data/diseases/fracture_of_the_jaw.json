@@ -1,0 +1,12 @@
+{
+    "name": "fracture of the jaw",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.853,
+        "pain_in_eye": 0.76,
+        "facial_pain": 0.653,
+        "peripheral_edema": 0.587,
+        "jaw_swelling": 0.547,
+        "mouth_pain": 0.48
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "primary immunodeficiency",
+    "category": "unknown",
+    "symptoms": {
+        "arm_stiffness_or_tightness": 0.861,
+        "decreased_appetite": 0.861,
+        "fatigue": 0.75,
+        "cough": 0.639,
+        "frontal_headache": 0.639
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "degenerative disc disease",
+    "category": "unknown",
+    "symptoms": {
+        "shoulder_pain": 0.675,
+        "neck_pain": 0.531,
+        "low_back_pain": 0.524,
+        "loss_of_sensation": 0.517,
+        "joint_pain": 0.516,
+        "lower_body_pain": 0.513,
+        "paresthesia": 0.506,
+        "back_pain": 0.499,
+        "leg_pain": 0.496,
+        "hip_pain": 0.495,
+        "arm_pain": 0.486
+    }
+}

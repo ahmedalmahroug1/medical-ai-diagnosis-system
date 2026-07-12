@@ -1,0 +1,16 @@
+{
+    "name": "urinary tract obstruction",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.666,
+        "excessive_urination_at_night": 0.659,
+        "blood_in_urine": 0.54,
+        "frequent_urination": 0.502,
+        "symptoms_of_prostate": 0.496,
+        "suprapubic_pain": 0.495,
+        "sharp_abdominal_pain": 0.495,
+        "retention_of_urine": 0.493,
+        "back_pain": 0.493,
+        "side_pain": 0.493
+    }
+}

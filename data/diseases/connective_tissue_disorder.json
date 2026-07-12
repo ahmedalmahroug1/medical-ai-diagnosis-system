@@ -1,0 +1,9 @@
+{
+    "name": "connective tissue disorder",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_in_swallowing": 1.0,
+        "feeling_ill": 1.0,
+        "joint_pain": 0.667
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "colonic polyp",
+    "category": "unknown",
+    "symptoms": {
+        "flatulence": 0.791,
+        "sharp_abdominal_pain": 0.696,
+        "pain_of_the_anus": 0.664,
+        "blood_in_stool": 0.522,
+        "diarrhea": 0.522,
+        "heartburn": 0.507,
+        "rectal_bleeding": 0.507,
+        "upper_abdominal_pain": 0.472
+    }
+}

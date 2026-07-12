@@ -1,0 +1,11 @@
+{
+    "name": "fracture of the skull",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 0.908,
+        "vomiting": 0.785,
+        "drug_abuse": 0.785,
+        "diminished_hearing": 0.6,
+        "headache": 0.554
+    }
+}

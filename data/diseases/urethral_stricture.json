@@ -1,0 +1,14 @@
+{
+    "name": "urethral stricture",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.814,
+        "suprapubic_pain": 0.645,
+        "blood_in_urine": 0.538,
+        "painful_urination": 0.527,
+        "retention_of_urine": 0.527,
+        "symptoms_of_bladder": 0.516,
+        "involuntary_urination": 0.509,
+        "symptoms_of_prostate": 0.487
+    }
+}

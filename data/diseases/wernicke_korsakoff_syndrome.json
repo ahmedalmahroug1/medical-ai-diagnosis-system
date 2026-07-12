@@ -1,0 +1,9 @@
+{
+    "name": "wernicke korsakoff syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "abusing_alcohol": 0.833,
+        "depressive_or_psychotic_symptoms": 0.5
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acute respiratory distress syndrome (ards)",
+    "category": "unknown",
+    "symptoms": {
+        "chills": 0.747,
+        "chest_tightness": 0.65,
+        "fever": 0.523,
+        "sharp_chest_pain": 0.521,
+        "wheezing": 0.521,
+        "difficulty_breathing": 0.519,
+        "depressive_or_psychotic_symptoms": 0.512,
+        "cough": 0.506,
+        "shortness_of_breath": 0.492
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "social phobia",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 0.681,
+        "excessive_appetite": 0.679,
+        "excessive_anger": 0.675,
+        "depression": 0.511,
+        "fears_and_phobias": 0.501,
+        "insomnia": 0.489,
+        "anxiety_and_nervousness": 0.489,
+        "delusions_or_hallucinations": 0.483,
+        "depressive_or_psychotic_symptoms": 0.472
+    }
+}

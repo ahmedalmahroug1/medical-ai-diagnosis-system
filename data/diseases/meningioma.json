@@ -1,0 +1,11 @@
+{
+    "name": "meningioma",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "depressive_or_psychotic_symptoms": 0.944,
+        "weakness": 0.722,
+        "headache": 0.722,
+        "disturbance_of_memory": 0.722
+    }
+}

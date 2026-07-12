@@ -1,0 +1,16 @@
+{
+    "name": "tooth disorder",
+    "category": "unknown",
+    "symptoms": {
+        "peripheral_edema": 0.68,
+        "mouth_ulcer": 0.663,
+        "ear_pain": 0.541,
+        "toothache": 0.501,
+        "jaw_swelling": 0.498,
+        "bleeding_gums": 0.498,
+        "facial_pain": 0.498,
+        "gum_pain": 0.49,
+        "pain_in_gums": 0.481,
+        "headache": 0.48
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "arrhythmia",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 0.833,
+        "dizziness": 0.779,
+        "shortness_of_breath": 0.717,
+        "palpitations": 0.605,
+        "sharp_chest_pain": 0.562,
+        "fatigue": 0.558,
+        "chest_tightness": 0.539,
+        "leg_cramps_or_spasms": 0.473
+    }
+}

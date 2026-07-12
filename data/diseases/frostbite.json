@@ -1,0 +1,9 @@
+{
+    "name": "frostbite",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "elbow_weakness": 0.917,
+        "foot_or_toe_pain": 0.833
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "arthritis of the hip",
+    "category": "unknown",
+    "symptoms": {
+        "pelvic_pain": 0.527,
+        "knee_pain": 0.515,
+        "ache_all_over": 0.508,
+        "groin_pain": 0.506,
+        "hip_stiffness_or_tightness": 0.506,
+        "problems_with_movement": 0.504,
+        "hip_pain": 0.502,
+        "back_pain": 0.501,
+        "lower_body_pain": 0.498,
+        "low_back_pain": 0.495,
+        "joint_pain": 0.492,
+        "leg_pain": 0.488
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "rotator cuff injury",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.874,
+        "arm_stiffness_or_tightness": 0.766,
+        "shoulder_pain": 0.523,
+        "shoulder_weakness": 0.514,
+        "shoulder_stiffness_or_tightness": 0.505,
+        "arm_pain": 0.505
+    }
+}

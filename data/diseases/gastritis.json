@@ -1,0 +1,16 @@
+{
+    "name": "gastritis",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.676,
+        "diarrhea": 0.67,
+        "sharp_abdominal_pain": 0.51,
+        "regurgitation.1": 0.502,
+        "nausea": 0.499,
+        "vomiting": 0.492,
+        "vomiting_blood": 0.49,
+        "fever": 0.486,
+        "sharp_chest_pain": 0.485,
+        "burning_abdominal_pain": 0.485
+    }
+}

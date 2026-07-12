@@ -1,0 +1,10 @@
+{
+    "name": "infection of open wound",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_swelling": 1.0,
+        "insomnia": 0.886,
+        "leg_pain": 0.8,
+        "abnormal_appearing_skin": 0.457
+    }
+}

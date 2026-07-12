@@ -1,0 +1,10 @@
+{
+    "name": "anemia of chronic disease",
+    "category": "unknown",
+    "symptoms": {
+        "feeling_ill": 0.95,
+        "dizziness": 0.925,
+        "emotional_symptoms": 0.625,
+        "weakness": 0.5
+    }
+}

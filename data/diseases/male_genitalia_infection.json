@@ -1,0 +1,12 @@
+{
+    "name": "male genitalia infection",
+    "category": "unknown",
+    "symptoms": {
+        "irritable_infant": 0.826,
+        "swelling_of_scrotum": 0.775,
+        "abnormal_appearing_skin": 0.681,
+        "bumps_on_penis": 0.659,
+        "pain_in_testicles": 0.616,
+        "mass_in_scrotum": 0.572
+    }
+}

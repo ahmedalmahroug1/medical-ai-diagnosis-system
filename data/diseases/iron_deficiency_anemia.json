@@ -1,0 +1,17 @@
+{
+    "name": "iron deficiency anemia",
+    "category": "unknown",
+    "symptoms": {
+        "intermenstrual_bleeding": 0.662,
+        "heartburn": 0.662,
+        "weakness": 0.524,
+        "heavy_menstrual_flow": 0.524,
+        "rectal_bleeding": 0.521,
+        "fatigue": 0.505,
+        "blood_in_stool": 0.496,
+        "regurgitation": 0.495,
+        "regurgitation.1": 0.495,
+        "weight_gain": 0.495,
+        "dizziness": 0.493
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "name": "aspergillosis",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

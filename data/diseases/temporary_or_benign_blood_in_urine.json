@@ -1,0 +1,18 @@
+{
+    "name": "temporary or benign blood in urine",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.686,
+        "suprapubic_pain": 0.523,
+        "frequent_urination": 0.521,
+        "lower_abdominal_pain": 0.521,
+        "back_pain": 0.511,
+        "regurgitation": 0.508,
+        "regurgitation.1": 0.508,
+        "blood_in_urine": 0.508,
+        "involuntary_urination": 0.504,
+        "sharp_abdominal_pain": 0.494,
+        "retention_of_urine": 0.493,
+        "symptoms_of_bladder": 0.488
+    }
+}

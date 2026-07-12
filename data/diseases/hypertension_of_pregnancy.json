@@ -1,0 +1,12 @@
+{
+    "name": "hypertension of pregnancy",
+    "category": "unknown",
+    "symptoms": {
+        "heartburn": 0.857,
+        "problems_during_pregnancy": 0.607,
+        "headache": 0.571,
+        "pain_during_pregnancy": 0.554,
+        "spotting_or_bleeding_during_pregnancy": 0.554,
+        "uterine_contractions": 0.554
+    }
+}

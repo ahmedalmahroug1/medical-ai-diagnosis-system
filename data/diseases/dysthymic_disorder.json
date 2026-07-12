@@ -1,0 +1,15 @@
+{
+    "name": "dysthymic disorder",
+    "category": "unknown",
+    "symptoms": {
+        "excessive_anger": 0.685,
+        "loss_of_sex_drive": 0.667,
+        "temper_problems": 0.661,
+        "depression": 0.533,
+        "disturbance_of_memory": 0.523,
+        "insomnia": 0.519,
+        "anxiety_and_nervousness": 0.517,
+        "depressive_or_psychotic_symptoms": 0.509,
+        "slurring_words": 0.497
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "testicular disorder",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_scrotum_and_testes": 0.902,
+        "hoarse_voice": 0.869,
+        "loss_of_sex_drive": 0.656,
+        "impotence": 0.59,
+        "fatigue": 0.492
+    }
+}

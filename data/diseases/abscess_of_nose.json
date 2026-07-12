@@ -1,0 +1,14 @@
+{
+    "name": "abscess of nose",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.807,
+        "irritable_infant": 0.776,
+        "sore_throat": 0.531,
+        "nasal_congestion": 0.531,
+        "coryza": 0.524,
+        "sinus_congestion": 0.507,
+        "fever": 0.503,
+        "cough": 0.503
+    }
+}

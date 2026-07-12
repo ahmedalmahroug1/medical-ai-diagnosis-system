@@ -1,0 +1,19 @@
+# اعتماديات طبقة التجسيد (robot/) — منفصلة عن requirements.txt الخاص بدماغ الأطروحة.
+#
+# المحرّكات (motor.py):
+pyserial>=3.5
+
+# الرؤية / التعرّف على الوجوه (vision/):
+numpy>=1.24
+opencv-python>=4.8        # الكاميرا + قراءة الصور
+deepface>=0.0.92          # embeddings للوجوه (ArcFace) — يسحب tensorflow
+tf-keras>=2.16            # يلزم DeepFace مع TensorFlow الحديث
+
+# ملاحظة: أول استدعاء لـDeepFace ينزّل أوزان النموذج مرّة واحدة (يحتاج إنترنت مرّة).
+
+# الصوت (voice/):
+edge-tts>=6.1             # نطق عربي/إنجليزي عصبي (TTS) — يحتاج إنترنت
+pygame>=2.5              # تشغيل صوت mp3 على Windows
+faster-whisper>=1.0      # تفريغ الكلام (STT) محلياً — ينزّل نموذجاً مرّة واحدة
+sounddevice>=0.4         # تسجيل من المايك
+

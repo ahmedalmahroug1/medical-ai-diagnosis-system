@@ -1,0 +1,8 @@
+{
+    "name": "open wound of the chest",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "drug_abuse": 1.0
+    }
+}

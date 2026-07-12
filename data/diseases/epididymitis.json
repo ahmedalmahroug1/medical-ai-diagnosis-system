@@ -1,0 +1,15 @@
+{
+    "name": "epididymitis",
+    "category": "unknown",
+    "symptoms": {
+        "mass_in_scrotum": 0.691,
+        "painful_urination": 0.659,
+        "retention_of_urine": 0.642,
+        "sharp_abdominal_pain": 0.532,
+        "groin_pain": 0.532,
+        "pain_in_testicles": 0.515,
+        "swelling_of_scrotum": 0.503,
+        "side_pain": 0.503,
+        "lower_body_pain": 0.485
+    }
+}

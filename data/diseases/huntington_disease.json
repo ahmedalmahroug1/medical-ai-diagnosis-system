@@ -1,0 +1,8 @@
+{
+    "name": "huntington disease",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "elbow_weakness": 1.0
+    }
+}

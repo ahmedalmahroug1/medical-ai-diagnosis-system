@@ -1,0 +1,16 @@
+{
+    "name": "skin cancer",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_appearing_scalp": 0.681,
+        "lip_swelling": 0.672,
+        "skin_lesion": 0.522,
+        "skin_growth": 0.514,
+        "skin_moles": 0.513,
+        "warts": 0.51,
+        "skin_irritation": 0.501,
+        "abnormal_appearing_skin": 0.495,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.493,
+        "skin_swelling": 0.484
+    }
+}

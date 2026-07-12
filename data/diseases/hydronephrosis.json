@@ -1,0 +1,14 @@
+{
+    "name": "hydronephrosis",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_testicles": 0.756,
+        "suprapubic_pain": 0.721,
+        "lower_abdominal_pain": 0.691,
+        "vomiting": 0.547,
+        "side_pain": 0.515,
+        "back_pain": 0.5,
+        "sharp_abdominal_pain": 0.488,
+        "nausea": 0.479
+    }
+}

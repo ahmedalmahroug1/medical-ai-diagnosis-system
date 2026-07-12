@@ -1,0 +1,12 @@
+{
+    "name": "vulvar disorder",
+    "category": "unknown",
+    "symptoms": {
+        "pain_during_intercourse": 0.775,
+        "vaginal_itching": 0.769,
+        "vaginal_pain": 0.688,
+        "vaginal_discharge": 0.681,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.506,
+        "vulvar_irritation": 0.5
+    }
+}

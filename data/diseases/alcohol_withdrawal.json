@@ -1,0 +1,16 @@
+{
+    "name": "alcohol withdrawal",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 0.672,
+        "depressive_or_psychotic_symptoms": 0.647,
+        "vomiting": 0.534,
+        "seizures": 0.529,
+        "antisocial_behavior": 0.519,
+        "abusing_alcohol": 0.516,
+        "fainting": 0.51,
+        "sharp_chest_pain": 0.51,
+        "abnormal_involuntary_movements": 0.507,
+        "delusions_or_hallucinations": 0.48
+    }
+}

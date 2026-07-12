@@ -1,0 +1,11 @@
+{
+    "name": "foreign body in the ear",
+    "category": "unknown",
+    "symptoms": {
+        "throat_feels_tight": 0.88,
+        "ear_pain": 0.52,
+        "bleeding_from_ear": 0.52,
+        "diminished_hearing": 0.4,
+        "fluid_in_ear": 0.4
+    }
+}

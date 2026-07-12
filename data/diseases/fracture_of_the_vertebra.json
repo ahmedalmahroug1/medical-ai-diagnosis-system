@@ -1,0 +1,14 @@
+{
+    "name": "fracture of the vertebra",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.785,
+        "bones_are_painful": 0.696,
+        "low_back_pain": 0.567,
+        "neck_pain": 0.559,
+        "back_pain": 0.526,
+        "pelvic_pain": 0.511,
+        "hip_pain": 0.493,
+        "leg_stiffness_or_tightness": 0.452
+    }
+}

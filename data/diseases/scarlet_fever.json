@@ -1,0 +1,12 @@
+{
+    "name": "scarlet fever",
+    "category": "unknown",
+    "symptoms": {
+        "throat_swelling": 0.856,
+        "skin_swelling": 0.7,
+        "fever": 0.611,
+        "skin_rash": 0.522,
+        "sore_throat": 0.489,
+        "cough": 0.444
+    }
+}

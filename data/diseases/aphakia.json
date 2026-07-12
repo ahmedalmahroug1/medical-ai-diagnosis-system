@@ -1,0 +1,10 @@
+{
+    "name": "aphakia",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_eye": 1.0,
+        "eye_burns_or_stings": 0.778,
+        "diminished_vision": 0.778,
+        "spots_or_clouds_in_vision": 0.556
+    }
+}

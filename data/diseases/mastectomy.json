@@ -1,0 +1,9 @@
+{
+    "name": "mastectomy",
+    "category": "unknown",
+    "symptoms": {
+        "arm_stiffness_or_tightness": 0.941,
+        "pain_or_soreness_of_breast": 0.941,
+        "skin_swelling": 0.706
+    }
+}

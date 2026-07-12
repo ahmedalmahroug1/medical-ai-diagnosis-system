@@ -1,0 +1,17 @@
+{
+    "name": "common cold",
+    "category": "unknown",
+    "symptoms": {
+        "chills": 0.66,
+        "headache": 0.531,
+        "ear_pain": 0.528,
+        "cough": 0.518,
+        "wheezing": 0.513,
+        "vomiting": 0.513,
+        "fever": 0.512,
+        "flu-like_syndrome": 0.508,
+        "coryza": 0.505,
+        "nasal_congestion": 0.495,
+        "sore_throat": 0.484
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "spermatocele",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 0.914,
+        "retention_of_urine": 0.778,
+        "elbow_weakness": 0.716,
+        "mass_in_scrotum": 0.568,
+        "pain_in_testicles": 0.543
+    }
+}

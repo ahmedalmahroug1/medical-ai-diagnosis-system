@@ -1,0 +1,12 @@
+{
+    "name": "hidradenitis suppurativa",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 0.849,
+        "skin_swelling": 0.77,
+        "skin_lesion": 0.77,
+        "arm_pain": 0.755,
+        "skin_growth": 0.547,
+        "skin_rash": 0.489
+    }
+}

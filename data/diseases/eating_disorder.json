@@ -1,0 +1,15 @@
+{
+    "name": "eating disorder",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 0.706,
+        "insomnia": 0.688,
+        "acne_or_pimples": 0.676,
+        "depression": 0.54,
+        "difficulty_eating": 0.528,
+        "anxiety_and_nervousness": 0.516,
+        "depressive_or_psychotic_symptoms": 0.51,
+        "decreased_appetite": 0.502,
+        "weight_gain": 0.48
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Influenza",
+  "category": "respiratory",
+  "symptoms": [
+    "fever",
+    "cough",
+    "fatigue",
+    "body_ache",
+    "headache"
+  ],
+  "questions": [
+    {
+      "symptom": "fever",
+      "text": "Do you have a fever or feel unusually warm?"
+    },
+    {
+      "symptom": "cough",
+      "text": "Are you experiencing a cough?"
+    },
+    {
+      "symptom": "fatigue",
+      "text": "Do you feel extremely tired or fatigued?"
+    },
+    {
+      "symptom": "body_ache",
+      "text": "Are you experiencing muscle or body aches?"
+    },
+    {
+      "symptom": "headache",
+      "text": "Do you have a headache?"
+    }
+  ],
+  "red_flags": [
+    "shortness_breath",
+    "chest_pain",
+    "severe_dizziness"
+  ],
+  "advice": "Rest, drink plenty of fluids, and take over-the-counter pain relievers if needed. Seek medical attention if you experience shortness of breath or chest pain."
+}

@@ -1,0 +1,16 @@
+{
+    "name": "erectile dysfunction",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.757,
+        "loss_of_sex_drive": 0.536,
+        "symptoms_of_prostate": 0.52,
+        "frequent_urination": 0.517,
+        "blood_in_urine": 0.513,
+        "impotence": 0.513,
+        "excessive_urination_at_night": 0.51,
+        "pain_during_intercourse": 0.485,
+        "pain_in_testicles": 0.482,
+        "retention_of_urine": 0.47
+    }
+}

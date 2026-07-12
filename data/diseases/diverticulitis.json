@@ -1,0 +1,18 @@
+{
+    "name": "diverticulitis",
+    "category": "unknown",
+    "symptoms": {
+        "constipation": 0.526,
+        "sharp_abdominal_pain": 0.517,
+        "lower_abdominal_pain": 0.512,
+        "diarrhea": 0.508,
+        "nausea": 0.508,
+        "vomiting": 0.499,
+        "side_pain": 0.498,
+        "chills": 0.498,
+        "burning_abdominal_pain": 0.491,
+        "fever": 0.491,
+        "blood_in_stool": 0.474,
+        "upper_abdominal_pain": 0.474
+    }
+}

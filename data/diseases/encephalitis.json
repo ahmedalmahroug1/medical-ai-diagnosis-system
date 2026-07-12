@@ -1,0 +1,11 @@
+{
+    "name": "encephalitis",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.851,
+        "disturbance_of_memory": 0.713,
+        "dizziness": 0.649,
+        "loss_of_sensation": 0.628,
+        "headache": 0.5
+    }
+}

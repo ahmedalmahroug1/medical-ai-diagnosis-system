@@ -1,0 +1,18 @@
+{
+    "name": "conjunctivitis due to allergy",
+    "category": "unknown",
+    "symptoms": {
+        "eye_redness": 0.521,
+        "sneezing": 0.518,
+        "itchiness_of_eye": 0.516,
+        "nasal_congestion": 0.514,
+        "symptoms_of_eye": 0.509,
+        "pain_in_eye": 0.508,
+        "lacrimation": 0.508,
+        "swollen_eye": 0.505,
+        "allergic_reaction": 0.501,
+        "diminished_vision": 0.495,
+        "eye_burns_or_stings": 0.476,
+        "cough": 0.474
+    }
+}

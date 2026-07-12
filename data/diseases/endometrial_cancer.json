@@ -1,0 +1,11 @@
+{
+    "name": "endometrial cancer",
+    "category": "unknown",
+    "symptoms": {
+        "absence_of_menstruation": 0.795,
+        "hot_flashes": 0.75,
+        "vaginal_itching": 0.739,
+        "vaginal_bleeding_after_menopause": 0.602,
+        "intermenstrual_bleeding": 0.511
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "multiple myeloma",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.922,
+        "problems_with_movement": 0.627,
+        "fatigue": 0.569,
+        "disturbance_of_memory": 0.549,
+        "weakness": 0.451
+    }
+}

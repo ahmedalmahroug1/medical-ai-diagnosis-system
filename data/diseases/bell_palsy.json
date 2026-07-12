@@ -1,0 +1,16 @@
+{
+    "name": "bell palsy",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_vision": 0.655,
+        "abnormal_involuntary_movements": 0.644,
+        "peripheral_edema": 0.524,
+        "focal_weakness": 0.523,
+        "symptoms_of_eye": 0.515,
+        "symptoms_of_the_face": 0.514,
+        "facial_pain": 0.496,
+        "headache": 0.489,
+        "weakness": 0.489,
+        "loss_of_sensation": 0.483
+    }
+}

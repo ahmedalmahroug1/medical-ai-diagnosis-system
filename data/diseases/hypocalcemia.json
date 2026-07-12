@@ -1,0 +1,11 @@
+{
+    "name": "hypocalcemia",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "abnormal_involuntary_movements": 0.804,
+        "shortness_of_breath": 0.717,
+        "constipation": 0.5,
+        "leg_weakness": 0.457
+    }
+}

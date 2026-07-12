@@ -1,0 +1,17 @@
+{
+    "name": "kidney stone",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.706,
+        "back_pain": 0.527,
+        "side_pain": 0.524,
+        "frequent_urination": 0.513,
+        "painful_urination": 0.51,
+        "low_back_pain": 0.509,
+        "suprapubic_pain": 0.501,
+        "sharp_abdominal_pain": 0.493,
+        "lower_abdominal_pain": 0.49,
+        "retention_of_urine": 0.48,
+        "blood_in_urine": 0.478
+    }
+}

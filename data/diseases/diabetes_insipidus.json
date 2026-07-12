@@ -1,0 +1,8 @@
+{
+    "name": "diabetes insipidus",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "emotional_symptoms": 0.833
+    }
+}

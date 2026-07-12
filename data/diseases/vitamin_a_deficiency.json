@@ -1,0 +1,8 @@
+{
+    "name": "vitamin a deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_pain": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "nasal polyp",
+    "category": "unknown",
+    "symptoms": {
+        "frontal_headache": 0.708,
+        "painful_sinuses": 0.705,
+        "hoarse_voice": 0.683,
+        "cough": 0.683,
+        "headache": 0.57,
+        "nasal_congestion": 0.548,
+        "allergic_reaction": 0.528,
+        "facial_pain": 0.503
+    }
+}

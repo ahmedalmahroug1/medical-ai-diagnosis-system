@@ -1,0 +1,8 @@
+{
+    "name": "toxoplasmosis",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.917,
+        "diminished_vision": 0.917
+    }
+}

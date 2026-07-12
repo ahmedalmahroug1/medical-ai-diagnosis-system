@@ -1,0 +1,15 @@
+{
+    "name": "endometriosis",
+    "category": "unknown",
+    "symptoms": {
+        "hot_flashes": 0.802,
+        "lower_abdominal_pain": 0.54,
+        "burning_abdominal_pain": 0.532,
+        "intermenstrual_bleeding": 0.516,
+        "infertility": 0.516,
+        "pelvic_pain": 0.508,
+        "painful_menstruation": 0.508,
+        "sharp_abdominal_pain": 0.497,
+        "heavy_menstrual_flow": 0.487
+    }
+}

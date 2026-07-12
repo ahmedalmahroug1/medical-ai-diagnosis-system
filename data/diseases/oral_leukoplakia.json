@@ -1,0 +1,9 @@
+{
+    "name": "oral leukoplakia",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 1.0,
+        "tongue_lesions": 1.0,
+        "elbow_weakness": 0.75
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "volvulus",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "vomiting": 0.818,
+        "elbow_weakness": 0.636,
+        "sharp_abdominal_pain": 0.636
+    }
+}

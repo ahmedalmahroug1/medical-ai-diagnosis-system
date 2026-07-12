@@ -1,0 +1,16 @@
+{
+    "name": "conductive hearing loss",
+    "category": "unknown",
+    "symptoms": {
+        "hoarse_voice": 0.732,
+        "plugged_feeling_in_ear": 0.532,
+        "ear_pain": 0.532,
+        "low_self-esteem": 0.52,
+        "difficulty_speaking": 0.513,
+        "diminished_hearing": 0.513,
+        "redness_in_ear": 0.503,
+        "ringing_in_ear": 0.49,
+        "fluid_in_ear": 0.488,
+        "dizziness": 0.46
+    }
+}

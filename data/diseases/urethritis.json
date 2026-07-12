@@ -1,0 +1,15 @@
+{
+    "name": "urethritis",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.746,
+        "suprapubic_pain": 0.656,
+        "painful_urination": 0.53,
+        "penile_discharge": 0.514,
+        "blood_in_urine": 0.512,
+        "retention_of_urine": 0.503,
+        "penis_pain": 0.494,
+        "sharp_abdominal_pain": 0.483,
+        "frequent_urination": 0.472
+    }
+}

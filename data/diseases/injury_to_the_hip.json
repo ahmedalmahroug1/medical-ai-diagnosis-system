@@ -1,0 +1,10 @@
+{
+    "name": "injury to the hip",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_swelling": 0.938,
+        "neck_pain": 0.75,
+        "leg_pain": 0.5,
+        "hip_pain": 0.438
+    }
+}

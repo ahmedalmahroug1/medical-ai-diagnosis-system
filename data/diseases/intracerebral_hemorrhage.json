@@ -1,0 +1,16 @@
+{
+    "name": "intracerebral hemorrhage",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_vision": 0.776,
+        "focal_weakness": 0.522,
+        "nausea": 0.504,
+        "headache": 0.499,
+        "seizures": 0.498,
+        "weakness": 0.496,
+        "dizziness": 0.489,
+        "blindness": 0.489,
+        "depressive_or_psychotic_symptoms": 0.484,
+        "vomiting": 0.468
+    }
+}

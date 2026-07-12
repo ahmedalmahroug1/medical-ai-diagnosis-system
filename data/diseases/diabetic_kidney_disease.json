@@ -1,0 +1,8 @@
+{
+    "name": "diabetic kidney disease",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_stool": 1.0,
+        "impotence": 1.0
+    }
+}

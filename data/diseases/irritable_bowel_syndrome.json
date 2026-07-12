@@ -1,0 +1,15 @@
+{
+    "name": "irritable bowel syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "flatulence": 0.682,
+        "insomnia": 0.671,
+        "nausea": 0.663,
+        "lower_abdominal_pain": 0.512,
+        "upper_abdominal_pain": 0.504,
+        "sharp_abdominal_pain": 0.504,
+        "diarrhea": 0.482,
+        "burning_abdominal_pain": 0.482,
+        "anxiety_and_nervousness": 0.467
+    }
+}

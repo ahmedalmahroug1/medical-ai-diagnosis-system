@@ -1,0 +1,13 @@
+{
+    "name": "poisoning due to gas",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 0.851,
+        "sharp_chest_pain": 0.773,
+        "headache": 0.768,
+        "wheezing": 0.66,
+        "shortness_of_breath": 0.582,
+        "cough": 0.562,
+        "drainage_in_throat": 0.495
+    }
+}

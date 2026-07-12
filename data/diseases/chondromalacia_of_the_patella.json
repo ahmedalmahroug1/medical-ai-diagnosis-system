@@ -1,0 +1,12 @@
+{
+    "name": "chondromalacia of the patella",
+    "category": "unknown",
+    "symptoms": {
+        "knee_weakness": 0.792,
+        "problems_with_movement": 0.679,
+        "knee_pain": 0.566,
+        "leg_pain": 0.491,
+        "knee_swelling": 0.491,
+        "bones_are_painful": 0.472
+    }
+}

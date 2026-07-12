@@ -1,0 +1,9 @@
+{
+    "name": "testicular cancer",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "diminished_hearing": 1.0,
+        "mass_in_scrotum": 0.6
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "temporomandibular joint disorder",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_eye": 0.727,
+        "sore_throat": 0.695,
+        "diminished_hearing": 0.674,
+        "facial_pain": 0.54,
+        "headache": 0.519,
+        "nasal_congestion": 0.516,
+        "ear_pain": 0.478,
+        "neck_pain": 0.434
+    }
+}

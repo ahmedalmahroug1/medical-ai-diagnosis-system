@@ -1,0 +1,8 @@
+{
+    "name": "tricuspid valve disease",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "emotional_symptoms": 1.0
+    }
+}

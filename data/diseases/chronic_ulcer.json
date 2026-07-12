@@ -1,0 +1,8 @@
+{
+    "name": "chronic ulcer",
+    "category": "unknown",
+    "symptoms": {
+        "skin_lesion": 1.0,
+        "skin_pain": 1.0
+    }
+}

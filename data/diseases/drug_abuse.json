@@ -1,0 +1,16 @@
+{
+    "name": "drug abuse",
+    "category": "unknown",
+    "symptoms": {
+        "smoking_problems": 0.755,
+        "antisocial_behavior": 0.547,
+        "drug_abuse": 0.537,
+        "abusing_alcohol": 0.521,
+        "sweating": 0.507,
+        "depression": 0.498,
+        "hostile_behavior": 0.494,
+        "delusions_or_hallucinations": 0.491,
+        "anxiety_and_nervousness": 0.476,
+        "depressive_or_psychotic_symptoms": 0.473
+    }
+}

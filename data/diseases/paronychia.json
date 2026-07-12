@@ -1,0 +1,15 @@
+{
+    "name": "paronychia",
+    "category": "unknown",
+    "symptoms": {
+        "sinus_congestion": 0.76,
+        "hand_or_finger_swelling": 0.692,
+        "abnormal_appearing_skin": 0.548,
+        "foot_or_toe_swelling": 0.546,
+        "foot_or_toe_pain": 0.521,
+        "skin_on_leg_or_foot_looks_infected": 0.514,
+        "hand_or_finger_pain": 0.498,
+        "hand_or_finger_lump_or_mass": 0.482,
+        "skin_on_arm_or_hand_looks_infected": 0.463
+    }
+}

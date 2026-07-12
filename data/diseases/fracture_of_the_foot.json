@@ -1,0 +1,12 @@
+{
+    "name": "fracture of the foot",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_pain": 0.786,
+        "foot_or_toe_weakness": 0.643,
+        "foot_or_toe_swelling": 0.571,
+        "ankle_pain": 0.571,
+        "ankle_swelling": 0.571,
+        "foot_or_toe_stiffness_or_tightness": 0.5
+    }
+}

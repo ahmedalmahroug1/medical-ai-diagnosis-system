@@ -1,0 +1,12 @@
+{
+    "name": "fibroadenoma",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_dryness": 0.825,
+        "hot_flashes": 0.701,
+        "bones_are_painful": 0.691,
+        "pain_or_soreness_of_breast": 0.619,
+        "bleeding_or_discharge_from_nipple": 0.567,
+        "lump_or_mass_of_breast": 0.485
+    }
+}

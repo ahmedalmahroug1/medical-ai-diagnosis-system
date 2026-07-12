@@ -1,0 +1,10 @@
+{
+    "name": "ovarian cancer",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 0.842,
+        "stomach_bloating": 0.737,
+        "sharp_abdominal_pain": 0.632,
+        "decreased_appetite": 0.421
+    }
+}

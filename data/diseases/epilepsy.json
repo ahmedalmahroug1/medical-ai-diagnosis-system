@@ -1,0 +1,13 @@
+{
+    "name": "epilepsy",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.8,
+        "abnormal_involuntary_movements": 0.533,
+        "disturbance_of_memory": 0.533,
+        "seizures": 0.507,
+        "difficulty_speaking": 0.453,
+        "muscle_weakness": 0.453,
+        "headache": 0.427
+    }
+}

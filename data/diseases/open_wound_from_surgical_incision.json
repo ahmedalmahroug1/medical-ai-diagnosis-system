@@ -1,0 +1,9 @@
+{
+    "name": "open wound from surgical incision",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.857,
+        "flatulence": 0.857,
+        "skin_lesion": 0.571
+    }
+}

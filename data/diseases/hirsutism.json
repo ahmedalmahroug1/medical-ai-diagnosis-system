@@ -1,0 +1,10 @@
+{
+    "name": "hirsutism",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_appearing_skin": 0.968,
+        "acne_or_pimples": 0.839,
+        "apnea": 0.774,
+        "unwanted_hair": 0.71
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "otosclerosis",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 1.0,
+        "dizziness": 0.947,
+        "diminished_hearing": 0.526
+    }
+}

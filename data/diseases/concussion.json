@@ -1,0 +1,18 @@
+{
+    "name": "concussion",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.528,
+        "headache": 0.519,
+        "disturbance_of_memory": 0.513,
+        "double_vision": 0.509,
+        "back_pain": 0.508,
+        "facial_pain": 0.505,
+        "sleepiness": 0.505,
+        "rib_pain": 0.504,
+        "neck_pain": 0.503,
+        "vomiting": 0.503,
+        "difficulty_speaking": 0.497,
+        "dizziness": 0.496
+    }
+}

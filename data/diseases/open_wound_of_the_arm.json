@@ -1,0 +1,10 @@
+{
+    "name": "open wound of the arm",
+    "category": "unknown",
+    "symptoms": {
+        "knee_weakness": 0.9,
+        "arm_pain": 0.7,
+        "redness_in_or_around_nose": 0.4,
+        "elbow_pain": 0.3
+    }
+}

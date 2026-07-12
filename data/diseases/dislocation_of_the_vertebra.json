@@ -1,0 +1,11 @@
+{
+    "name": "dislocation of the vertebra",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.974,
+        "elbow_weakness": 0.895,
+        "neck_pain": 0.737,
+        "back_pain": 0.605,
+        "low_back_pain": 0.605
+    }
+}

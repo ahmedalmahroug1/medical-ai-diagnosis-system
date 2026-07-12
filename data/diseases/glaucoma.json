@@ -1,0 +1,15 @@
+{
+    "name": "glaucoma",
+    "category": "unknown",
+    "symptoms": {
+        "foreign_body_sensation_in_eye": 0.671,
+        "itchiness_of_eye": 0.665,
+        "itchy_eyelid": 0.637,
+        "lacrimation": 0.534,
+        "spots_or_clouds_in_vision": 0.532,
+        "symptoms_of_eye": 0.532,
+        "eye_redness": 0.52,
+        "diminished_vision": 0.516,
+        "pain_in_eye": 0.508
+    }
+}

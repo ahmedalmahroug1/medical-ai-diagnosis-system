@@ -1,0 +1,11 @@
+{
+    "name": "trichiasis",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_vision": 1.0,
+        "emotional_symptoms": 0.833,
+        "foreign_body_sensation_in_eye": 0.7,
+        "eye_redness": 0.667,
+        "eyelid_lesion_or_rash": 0.667
+    }
+}

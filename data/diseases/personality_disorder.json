@@ -1,0 +1,17 @@
+{
+    "name": "personality disorder",
+    "category": "unknown",
+    "symptoms": {
+        "temper_problems": 0.66,
+        "hostile_behavior": 0.542,
+        "delusions_or_hallucinations": 0.518,
+        "insomnia": 0.508,
+        "low_self-esteem": 0.508,
+        "fears_and_phobias": 0.503,
+        "excessive_anger": 0.502,
+        "drug_abuse": 0.501,
+        "depression": 0.499,
+        "anxiety_and_nervousness": 0.491,
+        "depressive_or_psychotic_symptoms": 0.491
+    }
+}

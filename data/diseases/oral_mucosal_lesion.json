@@ -1,0 +1,16 @@
+{
+    "name": "oral mucosal lesion",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.728,
+        "lip_swelling": 0.512,
+        "fever": 0.503,
+        "mouth_pain": 0.5,
+        "toothache": 0.498,
+        "facial_pain": 0.498,
+        "gum_pain": 0.495,
+        "tongue_lesions": 0.487,
+        "mouth_ulcer": 0.485,
+        "sore_throat": 0.469
+    }
+}

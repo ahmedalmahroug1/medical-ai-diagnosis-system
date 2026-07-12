@@ -1,0 +1,11 @@
+{
+    "name": "goiter",
+    "category": "unknown",
+    "symptoms": {
+        "lump_in_throat": 0.827,
+        "hot_flashes": 0.813,
+        "difficulty_in_swallowing": 0.773,
+        "fatigue": 0.64,
+        "weight_gain": 0.56
+    }
+}

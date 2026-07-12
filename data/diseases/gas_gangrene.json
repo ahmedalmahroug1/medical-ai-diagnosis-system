@@ -1,0 +1,8 @@
+{
+    "name": "gas gangrene",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 1.0,
+        "wrist_pain": 1.0
+    }
+}

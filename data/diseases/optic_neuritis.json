@@ -1,0 +1,10 @@
+{
+    "name": "optic neuritis",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "retention_of_urine": 0.8,
+        "diminished_vision": 0.7,
+        "blindness": 0.6
+    }
+}

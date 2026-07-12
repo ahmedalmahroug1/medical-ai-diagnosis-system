@@ -1,0 +1,9 @@
+{
+    "name": "vitamin d deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "arm_stiffness_or_tightness": 0.941,
+        "hot_flashes": 0.824,
+        "fatigue": 0.647
+    }
+}

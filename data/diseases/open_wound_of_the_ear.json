@@ -1,0 +1,11 @@
+{
+    "name": "open wound of the ear",
+    "category": "unknown",
+    "symptoms": {
+        "dry_lips": 0.939,
+        "facial_pain": 0.576,
+        "ear_pain": 0.545,
+        "bleeding_from_ear": 0.545,
+        "fluid_in_ear": 0.455
+    }
+}

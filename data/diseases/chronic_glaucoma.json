@@ -1,0 +1,16 @@
+{
+    "name": "chronic glaucoma",
+    "category": "unknown",
+    "symptoms": {
+        "itchiness_of_eye": 0.683,
+        "white_discharge_from_eye": 0.654,
+        "spots_or_clouds_in_vision": 0.519,
+        "pain_in_eye": 0.513,
+        "diminished_vision": 0.503,
+        "symptoms_of_eye": 0.497,
+        "mass_on_eyelid": 0.494,
+        "lacrimation": 0.488,
+        "eye_burns_or_stings": 0.488,
+        "foreign_body_sensation_in_eye": 0.478
+    }
+}

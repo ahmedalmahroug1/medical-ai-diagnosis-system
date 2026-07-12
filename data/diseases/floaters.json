@@ -1,0 +1,11 @@
+{
+    "name": "floaters",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_eye": 0.792,
+        "lacrimation": 0.667,
+        "foreign_body_sensation_in_eye": 0.667,
+        "diminished_vision": 0.542,
+        "spots_or_clouds_in_vision": 0.458
+    }
+}

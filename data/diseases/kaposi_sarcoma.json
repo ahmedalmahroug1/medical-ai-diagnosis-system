@@ -1,0 +1,8 @@
+{
+    "name": "kaposi sarcoma",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 1.0,
+        "elbow_weakness": 1.0
+    }
+}

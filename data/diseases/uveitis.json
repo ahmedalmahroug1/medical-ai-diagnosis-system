@@ -1,0 +1,9 @@
+{
+    "name": "uveitis",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_weakness": 0.947,
+        "symptoms_of_eye": 0.895,
+        "diminished_vision": 0.632
+    }
+}

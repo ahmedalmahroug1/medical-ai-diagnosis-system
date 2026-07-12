@@ -1,0 +1,15 @@
+{
+    "name": "ileus",
+    "category": "unknown",
+    "symptoms": {
+        "lower_abdominal_pain": 0.775,
+        "headache": 0.684,
+        "diarrhea": 0.535,
+        "vomiting": 0.514,
+        "sharp_abdominal_pain": 0.501,
+        "pain_of_the_anus": 0.499,
+        "burning_abdominal_pain": 0.499,
+        "nausea": 0.497,
+        "constipation": 0.497
+    }
+}

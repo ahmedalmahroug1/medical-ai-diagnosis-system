@@ -1,0 +1,10 @@
+{
+    "name": "dislocation of the wrist",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_weakness": 0.844,
+        "hand_or_finger_pain": 0.844,
+        "depression": 0.733,
+        "arm_pain": 0.6
+    }
+}

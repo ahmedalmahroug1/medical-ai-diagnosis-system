@@ -1,0 +1,15 @@
+{
+    "name": "adjustment reaction",
+    "category": "unknown",
+    "symptoms": {
+        "delusions_or_hallucinations": 0.702,
+        "insomnia": 0.688,
+        "depression": 0.668,
+        "hostile_behavior": 0.531,
+        "fears_and_phobias": 0.515,
+        "anxiety_and_nervousness": 0.505,
+        "restlessness": 0.503,
+        "excessive_anger": 0.497,
+        "nightmares": 0.489
+    }
+}

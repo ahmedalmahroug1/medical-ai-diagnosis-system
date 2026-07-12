@@ -1,0 +1,14 @@
+{
+    "name": "anemia",
+    "category": "unknown",
+    "symptoms": {
+        "changes_in_stool_appearance": 0.773,
+        "vomiting_blood": 0.68,
+        "nosebleed": 0.677,
+        "dizziness": 0.565,
+        "weakness": 0.556,
+        "melena": 0.556,
+        "shortness_of_breath": 0.526,
+        "fatigue": 0.486
+    }
+}

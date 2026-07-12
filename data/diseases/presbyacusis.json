@@ -1,0 +1,11 @@
+{
+    "name": "presbyacusis",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.873,
+        "ear_pain": 0.673,
+        "dizziness": 0.545,
+        "diminished_hearing": 0.509,
+        "ringing_in_ear": 0.473
+    }
+}

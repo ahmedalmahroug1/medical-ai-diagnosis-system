@@ -1,0 +1,10 @@
+{
+    "name": "injury to the finger",
+    "category": "unknown",
+    "symptoms": {
+        "swelling_of_scrotum": 0.857,
+        "hand_or_finger_swelling": 0.571,
+        "hand_or_finger_pain": 0.571,
+        "hand_or_finger_stiffness_or_tightness": 0.286
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "fibrocystic breast disease",
+    "category": "unknown",
+    "symptoms": {
+        "intermenstrual_bleeding": 0.929,
+        "pain_or_soreness_of_breast": 0.714,
+        "bleeding_or_discharge_from_nipple": 0.714,
+        "lump_or_mass_of_breast": 0.571
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "spinocerebellar ataxia",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "abnormal_involuntary_movements": 0.75,
+        "dizziness": 0.625,
+        "problems_with_movement": 0.375
+    }
+}

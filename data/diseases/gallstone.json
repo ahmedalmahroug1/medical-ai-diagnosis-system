@@ -1,0 +1,17 @@
+{
+    "name": "gallstone",
+    "category": "unknown",
+    "symptoms": {
+        "regurgitation.1": 0.668,
+        "back_pain": 0.531,
+        "burning_abdominal_pain": 0.522,
+        "nausea": 0.519,
+        "upper_abdominal_pain": 0.517,
+        "sharp_abdominal_pain": 0.512,
+        "lower_body_pain": 0.51,
+        "side_pain": 0.51,
+        "heartburn": 0.504,
+        "vomiting": 0.491,
+        "sharp_chest_pain": 0.481
+    }
+}

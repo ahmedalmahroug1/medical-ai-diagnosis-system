@@ -1,0 +1,12 @@
+{
+    "name": "open wound of the mouth",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_ulcer": 0.884,
+        "lip_swelling": 0.874,
+        "peripheral_edema": 0.663,
+        "seizures": 0.653,
+        "toothache": 0.611,
+        "tongue_lesions": 0.6
+    }
+}

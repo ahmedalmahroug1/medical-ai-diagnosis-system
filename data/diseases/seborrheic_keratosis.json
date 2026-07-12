@@ -1,0 +1,17 @@
+{
+    "name": "seborrheic keratosis",
+    "category": "unknown",
+    "symptoms": {
+        "itching_of_skin": 0.66,
+        "skin_moles": 0.546,
+        "abnormal_appearing_skin": 0.54,
+        "skin_growth": 0.537,
+        "skin_irritation": 0.517,
+        "skin_rash": 0.516,
+        "warts": 0.514,
+        "skin_lesion": 0.508,
+        "irregular_appearing_scalp": 0.507,
+        "acne_or_pimples": 0.503,
+        "skin_swelling": 0.482
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "gout",
+    "category": "unknown",
+    "symptoms": {
+        "knee_pain": 0.534,
+        "foot_or_toe_pain": 0.518,
+        "knee_swelling": 0.517,
+        "foot_or_toe_swelling": 0.516,
+        "ankle_pain": 0.511,
+        "wrist_swelling": 0.511,
+        "ankle_swelling": 0.505,
+        "hand_or_finger_swelling": 0.504,
+        "wrist_pain": 0.496,
+        "joint_pain": 0.495,
+        "hand_or_finger_pain": 0.484,
+        "leg_swelling": 0.473
+    }
+}

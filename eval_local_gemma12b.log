@@ -1,0 +1,236 @@
+SPLIT: reasoning=ollama/gemma3:12b  fast+patient=ollama/llama3.2:3b  tag=local_gemma12b
+Cases=15 (per_pathology=5)  configs=['raw', 'sys', 'fusion']  max_interview=5
+
+=== config 'raw' — 0/15 done, 15 to run ===
+  [001/15] OK  Allergic sinusitis             -> Allergic Rhinitis
+  [002/15] X   Bronchiectasis                 -> Pneumonia (acute or recurrent)
+  [003/15] t5  Bronchiolitis                  -> Asthma
+  [004/15] OK  Myasthenia gravis              -> Myasthenia Gravis
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [005/15] X   Spontaneous rib fracture       -> Metastatic Breast Cancer with Rib/Pleural Involvement
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [006/15] X   Acute dystonic reactions       -> Stimulant Medication-Induced Psychosis/Anxiety
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [007/15] X   Pancreatic neoplasm            -> Obstructive Cholangitis
+  [008/15] OK  Acute otitis media             -> Otitis Media
+  [009/15] OK  Acute dystonic reactions       -> Risperidone-induced Dystonia
+  [010/15] OK  Tuberculosis                   -> Tuberculosis
+  [011/15] X   HIV (initial infection)        -> HIV/AIDS
+  [012/15] t5  Acute dystonic reactions       -> Neuroleptic Malignant Syndrome
+  [013/15] OK  Acute otitis media             -> Otitis Media with Possible Complication (e.g., Mastoiditis)
+  [014/15] t5  Cluster headache               -> Trigeminal Neuralgia
+  [015/15] t5  Acute rhinosinusitis           -> Trigeminal Neuralgia
+
+=== config 'sys' — 0/15 done, 15 to run ===
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+  [001/15] X   Allergic sinusitis             -> Ollama returned invalid JSON: no JSON value found in model output: line 1 column 1 (char 0)
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [002/15] X   Bronchiectasis                 -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis)
+  [003/15] X   Bronchiolitis                  -> ?
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [004/15] X   Myasthenia gravis              -> Ollama call failed after 4 attempt(s): HTTPStatusError: Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [005/15] X   Spontaneous rib fracture       -> Ollama call failed after 4 attempt(s): HTTPStatusError: Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [006/15] X   Acute dystonic reactions       -> Ollama call failed after 4 attempt(s): HTTPStatusError: Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+  [007/15] X   Pancreatic neoplasm            -> Ollama returned invalid JSON: Expecting ',' delimiter: line 6 column 151 (char 918)
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [008/15] X   Acute otitis media             -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [009/15] X   Acute dystonic reactions       -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis)
+  [010/15] X   Tuberculosis                   -> ?
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [011/15] X   HIV (initial infection)        -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+  [012/15] X   Acute dystonic reactions       -> Ollama returned invalid JSON: no JSON value found in model output: line 1 column 1 (char 0)
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [013/15] X   Acute otitis media             -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [014/15] X   Cluster headache               -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+  [015/15] X   Acute rhinosinusitis           -> Ollama returned invalid JSON: no JSON value found in model output: line 1 column 1 (char 0)
+
+=== config 'fusion' — 0/15 done, 15 to run ===
+  [001/15] X   Allergic sinusitis             -> Ollama returned invalid JSON: no JSON value found in model output: line 1 column 1 (char 0)
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [002/15] X   Bronchiectasis                 -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis, kb_rerank)
+  [003/15] X   Bronchiolitis                  -> ?
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [004/15] X   Myasthenia gravis              -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+  [005/15] X   Spontaneous rib fracture       -> Ollama returned invalid JSON: no JSON value found in model output: line 1 column 1 (char 0)
+  [006/15] X   Acute dystonic reactions       -> Ollama returned invalid JSON: Expecting ',' delimiter: line 5 column 294 (char 691)
+  [007/15] t10 Pancreatic neoplasm            -> Hemolytic Anemia
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis, kb_rerank)
+  [008/15] X   Acute otitis media             -> ?
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [009/15] X   Acute dystonic reactions       -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis, kb_rerank)
+  [010/15] X   Tuberculosis                   -> ?
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  [011/15] X   HIV (initial infection)        -> Ollama call failed after 4 attempt(s): HTTPStatusError: Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [012/15] X   Acute dystonic reactions       -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [013/15] X   Acute otitis media             -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 3/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 4/4 failed (model=gemma3:12b): 
+  [014/15] X   Cluster headache               -> Ollama call failed after 4 attempt(s): ReadTimeout: 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 1/4 failed (model=gemma3:12b): 
+WARNING:app.llm.ollama_gateway: Ollama attempt 2/4 failed (model=gemma3:12b): 
+WARNING:app.execution.executor: Task 'differential' timed out after 240.00s
+WARNING:app.paths.diagnosis.milestone: Milestone could not complete (failed/skipped: differential, working_diagnosis, kb_rerank)
+  [015/15] X   Acute rhinosinusitis           -> ?
+
+============================================================
+HONEST EVAL SUMMARY — ollama / gemma3:12b — 15 cases
+============================================================
+results_local_gemma12b_raw N= 15  t1=40% t3=66% t5=66% t10=66%
+results_local_gemma12b_sys N= 15  t1=0% t3=0% t5=0% t10=0%
+results_local_gemma12b_fusion N= 15  t1=0% t3=0% t5=0% t10=6%

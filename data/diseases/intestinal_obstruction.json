@@ -1,0 +1,15 @@
+{
+    "name": "intestinal obstruction",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.771,
+        "nausea": 0.658,
+        "stomach_bloating": 0.53,
+        "sharp_abdominal_pain": 0.521,
+        "retention_of_urine": 0.512,
+        "vomiting": 0.506,
+        "pain_of_the_anus": 0.503,
+        "constipation": 0.503,
+        "burning_abdominal_pain": 0.497
+    }
+}

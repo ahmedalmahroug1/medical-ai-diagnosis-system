@@ -1,0 +1,13 @@
+{
+    "name": "pulmonary eosinophilia",
+    "category": "unknown",
+    "symptoms": {
+        "paresthesia": 0.816,
+        "dizziness": 0.757,
+        "cough": 0.557,
+        "nasal_congestion": 0.519,
+        "sharp_chest_pain": 0.514,
+        "fever": 0.503,
+        "shortness_of_breath": 0.497
+    }
+}

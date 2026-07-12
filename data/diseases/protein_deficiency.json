@@ -1,0 +1,11 @@
+{
+    "name": "protein deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 0.906,
+        "vomiting": 0.812,
+        "smoking_problems": 0.75,
+        "weakness": 0.672,
+        "nausea": 0.594
+    }
+}

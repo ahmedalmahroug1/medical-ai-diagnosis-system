@@ -1,0 +1,14 @@
+{
+    "name": "abscess of the pharynx",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 0.78,
+        "headache": 0.727,
+        "throat_swelling": 0.695,
+        "sore_throat": 0.528,
+        "fever": 0.507,
+        "difficulty_in_swallowing": 0.499,
+        "cough": 0.493,
+        "nasal_congestion": 0.487
+    }
+}

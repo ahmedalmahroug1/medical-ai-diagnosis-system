@@ -1,0 +1,15 @@
+{
+    "name": "joint effusion",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_pain": 0.759,
+        "knee_stiffness_or_tightness": 0.699,
+        "ankle_swelling": 0.541,
+        "knee_swelling": 0.537,
+        "ankle_pain": 0.535,
+        "problems_with_movement": 0.51,
+        "wrist_swelling": 0.508,
+        "knee_pain": 0.508,
+        "elbow_pain": 0.481
+    }
+}

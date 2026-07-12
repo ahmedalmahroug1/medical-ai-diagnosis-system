@@ -1,0 +1,9 @@
+{
+    "name": "poisoning due to antipsychotics",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 1.0,
+        "sharp_chest_pain": 1.0,
+        "delusions_or_hallucinations": 0.6
+    }
+}

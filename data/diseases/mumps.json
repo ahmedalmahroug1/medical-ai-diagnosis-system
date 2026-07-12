@@ -1,0 +1,10 @@
+{
+    "name": "mumps",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_lymph_nodes": 0.911,
+        "shoulder_swelling": 0.822,
+        "ear_pain": 0.8,
+        "sore_throat": 0.689
+    }
+}

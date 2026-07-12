@@ -1,0 +1,18 @@
+{
+    "name": "liver disease",
+    "category": "unknown",
+    "symptoms": {
+        "upper_abdominal_pain": 0.524,
+        "nausea": 0.521,
+        "blood_in_stool": 0.511,
+        "peripheral_edema": 0.51,
+        "jaundice": 0.51,
+        "sharp_abdominal_pain": 0.507,
+        "unusual_color_or_odor_to_urine": 0.505,
+        "side_pain": 0.499,
+        "diarrhea": 0.497,
+        "weakness": 0.497,
+        "heartburn": 0.495,
+        "shortness_of_breath": 0.477
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "asperger syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "excessive_anger": 0.754,
+        "hostile_behavior": 0.669,
+        "lack_of_growth": 0.666,
+        "depressive_or_psychotic_symptoms": 0.562,
+        "antisocial_behavior": 0.536,
+        "depression": 0.524,
+        "anxiety_and_nervousness": 0.512,
+        "fainting": 0.506
+    }
+}

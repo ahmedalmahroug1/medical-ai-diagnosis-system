@@ -1,0 +1,10 @@
+{
+    "name": "myoclonus",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 1.0,
+        "muscle_swelling": 0.727,
+        "seizures": 0.636,
+        "abnormal_involuntary_movements": 0.545
+    }
+}

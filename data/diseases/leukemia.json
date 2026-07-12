@@ -1,0 +1,10 @@
+{
+    "name": "leukemia",
+    "category": "unknown",
+    "symptoms": {
+        "muscle_stiffness_or_tightness": 1.0,
+        "mouth_pain": 0.6,
+        "fatigue": 0.5,
+        "fever": 0.4
+    }
+}

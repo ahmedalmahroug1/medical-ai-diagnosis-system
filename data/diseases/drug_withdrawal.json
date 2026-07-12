@@ -1,0 +1,13 @@
+{
+    "name": "drug withdrawal",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 0.757,
+        "sharp_abdominal_pain": 0.706,
+        "anxiety_and_nervousness": 0.702,
+        "dizziness": 0.655,
+        "vomiting": 0.537,
+        "chills": 0.51,
+        "nausea": 0.494
+    }
+}

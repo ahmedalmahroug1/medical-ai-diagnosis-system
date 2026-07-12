@@ -1,0 +1,11 @@
+{
+    "name": "open wound of the eye",
+    "category": "unknown",
+    "symptoms": {
+        "white_discharge_from_eye": 0.938,
+        "pain_in_eye": 0.719,
+        "spots_or_clouds_in_vision": 0.594,
+        "symptoms_of_eye": 0.531,
+        "diminished_vision": 0.469
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "coagulation (bleeding) disorder",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_urine": 0.8,
+        "melena": 0.733,
+        "knee_swelling": 0.711,
+        "leg_pain": 0.5,
+        "eye_redness": 0.478
+    }
+}

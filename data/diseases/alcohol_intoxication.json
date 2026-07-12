@@ -1,0 +1,14 @@
+{
+    "name": "alcohol intoxication",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.709,
+        "anxiety_and_nervousness": 0.704,
+        "sharp_chest_pain": 0.695,
+        "problems_with_movement": 0.692,
+        "depressive_or_psychotic_symptoms": 0.558,
+        "abusing_alcohol": 0.553,
+        "vomiting": 0.553,
+        "depression": 0.521
+    }
+}

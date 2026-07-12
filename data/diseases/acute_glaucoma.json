@@ -1,0 +1,14 @@
+{
+    "name": "acute glaucoma",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.729,
+        "foreign_body_sensation_in_eye": 0.695,
+        "diminished_vision": 0.571,
+        "pain_in_eye": 0.567,
+        "symptoms_of_eye": 0.538,
+        "eye_redness": 0.505,
+        "blindness": 0.486,
+        "spots_or_clouds_in_vision": 0.471
+    }
+}

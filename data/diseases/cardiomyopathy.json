@@ -1,0 +1,14 @@
+{
+    "name": "cardiomyopathy",
+    "category": "unknown",
+    "symptoms": {
+        "decreased_heart_rate": 0.743,
+        "chest_tightness": 0.695,
+        "irregular_heartbeat": 0.685,
+        "fatigue": 0.595,
+        "sharp_chest_pain": 0.556,
+        "shortness_of_breath": 0.531,
+        "heartburn": 0.502,
+        "peripheral_edema": 0.463
+    }
+}

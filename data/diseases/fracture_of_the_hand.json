@@ -1,0 +1,14 @@
+{
+    "name": "fracture of the hand",
+    "category": "unknown",
+    "symptoms": {
+        "arm_stiffness_or_tightness": 0.622,
+        "wrist_swelling": 0.586,
+        "arm_pain": 0.523,
+        "wrist_stiffness_or_tightness": 0.523,
+        "hand_or_finger_pain": 0.514,
+        "wrist_pain": 0.514,
+        "hand_or_finger_swelling": 0.505,
+        "hand_or_finger_stiffness_or_tightness": 0.486
+    }
+}

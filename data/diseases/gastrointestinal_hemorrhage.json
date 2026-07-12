@@ -1,0 +1,18 @@
+{
+    "name": "gastrointestinal hemorrhage",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_stool": 0.517,
+        "rectal_bleeding": 0.514,
+        "vomiting": 0.508,
+        "nausea": 0.508,
+        "sharp_abdominal_pain": 0.508,
+        "vomiting_blood": 0.499,
+        "fainting": 0.497,
+        "changes_in_stool_appearance": 0.493,
+        "diarrhea": 0.487,
+        "melena": 0.487,
+        "weakness": 0.476,
+        "dizziness": 0.474
+    }
+}

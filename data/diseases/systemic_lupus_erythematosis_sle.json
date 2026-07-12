@@ -1,0 +1,12 @@
+{
+    "name": "systemic lupus erythematosis (sle)",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.774,
+        "bones_are_painful": 0.767,
+        "knee_pain": 0.692,
+        "leg_swelling": 0.673,
+        "sharp_chest_pain": 0.56,
+        "ache_all_over": 0.553
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "guillain barre syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 0.877,
+        "hand_or_finger_pain": 0.877,
+        "leg_pain": 0.842,
+        "difficulty_speaking": 0.737,
+        "loss_of_sensation": 0.684
+    }
+}

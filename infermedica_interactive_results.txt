@@ -1,0 +1,5 @@
+Metric       Hits   Accuracy
+top-1        5/31       16%
+top-3        6/31       19%
+top-5        7/31       22%
+top-10       7/31       22%

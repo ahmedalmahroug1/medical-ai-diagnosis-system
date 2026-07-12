@@ -1,0 +1,8 @@
+{
+    "name": "lymphangitis",
+    "category": "unknown",
+    "symptoms": {
+        "arm_pain": 1.0,
+        "neck_swelling": 1.0
+    }
+}

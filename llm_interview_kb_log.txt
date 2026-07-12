@@ -1,0 +1,123 @@
+WARNING:app.llm.openai_gateway: LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+WARNING:app.llm.openai_gateway: LLM attempt 1/3 failed (model=gpt-4o-mini): Connection error.
+LLM-INTERVIEW + STRONG-TRUST KB — 108 cases, gpt-4o-mini interview, 36-disease KB diagnoses
+
+--- pass 1/8: 0/108 done, 108 remaining ---
+  LLM:OK KB:OK np= 5  Acute dystonic reactions   -> KB:Acute dystonic reactions
+  LLM:OK KB:X  np= 5  URTI                       -> KB:Bronchiolitis
+  LLM:X  KB:OK np= 4  HIV (initial infection)    -> KB:HIV (initial infection)
+  LLM:X  KB:X  np= 5  Croup                      -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 4  Whooping cough             -> KB:Bronchitis
+  LLM:X  KB:OK np= 6  Acute dystonic reactions   -> KB:Acute dystonic reactions
+  LLM:X  KB:OK np= 6  Viral pharyngitis          -> KB:Viral pharyngitis
+  LLM:X  KB:OK np= 6  Atrial fibrillation        -> KB:Atrial fibrillation
+  LLM:OK KB:X  np= 8  Panic attack               -> KB:Atrial fibrillation
+  LLM:X  KB:OK np= 5  Bronchiolitis              -> KB:Bronchiolitis
+  LLM:X  KB:X  np= 4  PSVT                       -> KB:Anemia
+  LLM:X  KB:OK np= 7  GERD                       -> KB:GERD
+  LLM:X  KB:OK np= 7  Influenza                  -> KB:Influenza
+  LLM:X  KB:X  np= 5  Localized edema            -> KB:Pulmonary neoplasm
+  LLM:X  KB:OK np= 4  Pancreatic neoplasm        -> KB:Pancreatic neoplasm
+  LLM:OK KB:X  np= 6  Inguinal hernia            -> KB:Localized edema
+  LLM:X  KB:X  np= 6  Anemia                     -> KB:Tuberculosis
+  LLM:OK KB:X  np= 6  GERD                       -> KB:Pulmonary neoplasm
+  LLM:X  KB:OK np= 8  HIV (initial infection)    -> KB:HIV (initial infection)
+  LLM:X  KB:X  np= 5  Sarcoidosis                -> KB:Tuberculosis
+  LLM:OK KB:X  np=11  Pulmonary embolism         -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 4  Sarcoidosis                -> KB:SLE
+  LLM:OK KB:OK np= 6  Bronchospasm / acute asthma exacerbation -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 3  Inguinal hernia            -> KB:Localized edema
+  LLM:OK KB:OK np= 6  Atrial fibrillation        -> KB:Atrial fibrillation
+  LLM:X  KB:X  np= 6  Chagas                     -> KB:Acute rhinosinusitis
+  LLM:X  KB:X  np= 4  Chronic rhinosinusitis     -> KB:Bronchiolitis
+  LLM:X  KB:X  np= 6  Chagas                     -> KB:Pancreatic neoplasm
+  LLM:OK KB:OK np= 4  SLE                        -> KB:SLE
+  LLM:OK KB:X  np= 4  Acute otitis media         -> KB:Acute rhinosinusitis
+  LLM:OK KB:OK np= 5  SLE                        -> KB:SLE
+  LLM:X  KB:X  np= 6  Stable angina              -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 5  Anemia                     -> KB:SLE
+  LLM:OK KB:OK np= 8  Acute rhinosinusitis       -> KB:Chronic rhinosinusitis
+  LLM:OK KB:X  np=12  Acute rhinosinusitis       -> KB:URTI
+  LLM:OK KB:X  np= 3  Inguinal hernia            -> KB:Localized edema
+  LLM:OK KB:X  np=10  Pulmonary embolism         -> KB:Bronchitis
+  LLM:OK KB:X  np=11  Pulmonary embolism         -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 7  Spontaneous rib fracture   -> KB:Pulmonary neoplasm
+  LLM:OK KB:OK np= 7  Allergic sinusitis         -> KB:Allergic sinusitis
+  LLM:X  KB:X  np= 9  Influenza                  -> KB:HIV (initial infection)
+  LLM:X  KB:OK np= 4  Pancreatic neoplasm        -> KB:Pancreatic neoplasm
+  LLM:X  KB:X  np= 8  Bronchiectasis             -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 5  Tuberculosis               -> KB:Pulmonary neoplasm
+  LLM:X  KB:OK np= 4  Scombroid food poisoning   -> KB:Scombroid food poisoning
+  LLM:X  KB:X  np= 5  Sarcoidosis                -> KB:Localized edema
+  LLM:X  KB:X  np= 3  Panic attack               -> KB:SLE
+  LLM:X  KB:X  np= 4  Acute laryngitis           -> KB:Influenza
+  LLM:X  KB:X  np= 5  Chronic rhinosinusitis     -> KB:Acute rhinosinusitis
+  LLM:OK KB:OK np= 8  Pneumonia                  -> KB:Pneumonia
+  LLM:X  KB:X  np= 8  Bronchiectasis             -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 5  Stable angina              -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 3  Acute dystonic reactions   -> KB:Pulmonary neoplasm
+  LLM:OK KB:X  np= 3  Acute otitis media         -> KB:Influenza
+  LLM:X  KB:X  np= 2  Cluster headache           -> KB:URTI
+  LLM:OK KB:X  np= 3  Viral pharyngitis          -> KB:Bronchitis
+  LLM:X  KB:OK np= 8  Influenza                  -> KB:Influenza
+  LLM:OK KB:X  np= 7  Allergic sinusitis         -> KB:Bronchiolitis
+  LLM:X  KB:X  np= 6  Bronchitis                 -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:OK KB:X  np= 2  Cluster headache           -> KB:Acute rhinosinusitis
+  LLM:OK KB:X  np= 9  Whooping cough             -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 6  Spontaneous rib fracture   -> KB:Pulmonary neoplasm
+  LLM:OK KB:X  np= 4  SLE                        -> KB:Acute rhinosinusitis
+  LLM:X  KB:X  np= 6  URTI                       -> KB:Acute rhinosinusitis
+  LLM:X  KB:X  np= 5  Scombroid food poisoning   -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 7  Stable angina              -> KB:Pancreatic neoplasm
+  LLM:OK KB:OK np= 7  Myasthenia gravis          -> KB:Myasthenia gravis
+  LLM:OK KB:X  np=11  Pneumonia                  -> KB:Influenza
+  LLM:OK KB:X  np= 2  Allergic sinusitis         -> KB:URTI
+  LLM:X  KB:X  np= 5  Chronic rhinosinusitis     -> KB:Acute rhinosinusitis
+  LLM:X  KB:OK np= 4  Acute laryngitis           -> KB:Acute laryngitis
+  LLM:X  KB:X  np= 7  Spontaneous rib fracture   -> KB:Pulmonary neoplasm
+  LLM:OK KB:OK np= 3  Bronchospasm / acute asthma exacerbation -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:OK KB:OK np= 8  Bronchospasm / acute asthma exacerbation -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 9  HIV (initial infection)    -> KB:Influenza
+  LLM:X  KB:X  np= 5  Whooping cough             -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:OK np= 7  Scombroid food poisoning   -> KB:Scombroid food poisoning
+  LLM:X  KB:X  np= 6  URTI                       -> KB:Influenza
+  LLM:OK KB:X  np= 3  Myasthenia gravis          -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 4  Localized edema            -> KB:Anemia
+  LLM:X  KB:X  np= 7  Chagas                     -> KB:Pulmonary neoplasm
+  LLM:X  KB:OK np= 7  Tuberculosis               -> KB:Tuberculosis
+  LLM:OK KB:OK np= 8  Pulmonary neoplasm         -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 6  Atrial fibrillation        -> KB:Pulmonary neoplasm
+  LLM:OK KB:X  np= 5  Croup                      -> KB:Pneumonia
+  LLM:X  KB:X  np= 6  PSVT                       -> KB:Panic attack
+  LLM:OK KB:OK np= 7  Bronchitis                 -> KB:Bronchitis
+  LLM:OK KB:OK np= 8  Panic attack               -> KB:Panic attack
+  LLM:OK KB:X  np= 5  Viral pharyngitis          -> KB:URTI
+  LLM:OK KB:X  np= 3  Cluster headache           -> KB:Acute rhinosinusitis
+  LLM:X  KB:X  np= 5  Anemia                     -> KB:Panic attack
+  LLM:X  KB:X  np= 5  Bronchiectasis             -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:OK np= 6  Bronchiolitis              -> KB:Bronchiolitis
+  LLM:OK KB:OK np= 8  Tuberculosis               -> KB:Tuberculosis
+  LLM:X  KB:X  np= 5  Acute laryngitis           -> KB:Viral pharyngitis
+  LLM:X  KB:OK np= 6  PSVT                       -> KB:PSVT
+  LLM:OK KB:X  np=10  Acute rhinosinusitis       -> KB:SLE
+  LLM:X  KB:X  np= 3  Pancreatic neoplasm        -> KB:SLE
+  LLM:OK KB:X  np= 5  Myasthenia gravis          -> KB:Anemia
+  LLM:X  KB:X  np= 5  Croup                      -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:OK np= 5  Localized edema            -> KB:Localized edema
+  LLM:OK KB:OK np= 4  Acute otitis media         -> KB:Acute otitis media
+  LLM:OK KB:OK np= 7  Pulmonary neoplasm         -> KB:Pulmonary neoplasm
+  LLM:X  KB:OK np= 7  GERD                       -> KB:GERD
+  LLM:OK KB:OK np= 8  Pulmonary neoplasm         -> KB:Pulmonary neoplasm
+  LLM:OK KB:X  np= 8  Pneumonia                  -> KB:Pulmonary neoplasm
+  LLM:X  KB:X  np= 7  Bronchitis                 -> KB:Bronchospasm / acute asthma exacerbation
+  LLM:X  KB:X  np= 8  Bronchiolitis              -> KB:Influenza
+  pass 1: +108
+
+============================================================
+LLM-INTERVIEW: doctor-LLM vs strong-trust KB — COMPLETE
+  k       LLM differential     strong-KB
+  top-1        43/108( 39%)     37/108( 34%)
+  top-3        62/108( 57%)     60/108( 55%)
+  top-5        67/108( 62%)     75/108( 69%)
+  top-10       74/108( 68%)     90/108( 83%)
+  (refs: Direct-LLM open-book 52% · raw LLM-interview 39% · closed-36 KB on full case 49%)

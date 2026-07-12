@@ -1,0 +1,14 @@
+{
+    "name": "vitreous degeneration",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.78,
+        "eye_redness": 0.695,
+        "foreign_body_sensation_in_eye": 0.689,
+        "lacrimation": 0.528,
+        "symptoms_of_eye": 0.528,
+        "diminished_vision": 0.525,
+        "spots_or_clouds_in_vision": 0.507,
+        "pain_in_eye": 0.484
+    }
+}

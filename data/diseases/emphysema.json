@@ -1,0 +1,10 @@
+{
+    "name": "emphysema",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.968,
+        "cough": 0.968,
+        "emotional_symptoms": 0.806,
+        "sharp_chest_pain": 0.452
+    }
+}

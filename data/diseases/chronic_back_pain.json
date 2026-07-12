@@ -1,0 +1,17 @@
+{
+    "name": "chronic back pain",
+    "category": "unknown",
+    "symptoms": {
+        "back_cramps_or_spasms": 0.676,
+        "side_pain": 0.528,
+        "low_back_pain": 0.523,
+        "hip_pain": 0.512,
+        "neck_pain": 0.509,
+        "back_stiffness_or_tightness": 0.506,
+        "back_pain": 0.504,
+        "lower_body_pain": 0.503,
+        "loss_of_sensation": 0.498,
+        "groin_pain": 0.497,
+        "leg_pain": 0.485
+    }
+}

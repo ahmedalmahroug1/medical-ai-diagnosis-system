@@ -1,0 +1,11 @@
+{
+    "name": "nonalcoholic liver disease (nash)",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_ulcer": 0.871,
+        "sharp_abdominal_pain": 0.839,
+        "dizziness": 0.726,
+        "nausea": 0.548,
+        "weight_gain": 0.435
+    }
+}

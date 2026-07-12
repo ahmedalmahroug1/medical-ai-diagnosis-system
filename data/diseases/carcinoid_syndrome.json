@@ -1,0 +1,8 @@
+{
+    "name": "carcinoid syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

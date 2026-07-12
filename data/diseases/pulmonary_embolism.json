@@ -1,0 +1,17 @@
+{
+    "name": "pulmonary embolism",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.689,
+        "sharp_chest_pain": 0.53,
+        "cough": 0.523,
+        "side_pain": 0.515,
+        "difficulty_breathing": 0.509,
+        "leg_swelling": 0.508,
+        "sweating": 0.508,
+        "shortness_of_breath": 0.506,
+        "hemoptysis": 0.501,
+        "weakness": 0.498,
+        "chest_tightness": 0.49
+    }
+}

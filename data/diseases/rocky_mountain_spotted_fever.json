@@ -1,0 +1,8 @@
+{
+    "name": "rocky mountain spotted fever",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 1.0,
+        "wrist_pain": 1.0
+    }
+}

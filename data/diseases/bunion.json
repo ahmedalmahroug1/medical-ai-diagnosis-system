@@ -1,0 +1,11 @@
+{
+    "name": "bunion",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.947,
+        "skin_moles": 0.868,
+        "foot_or_toe_pain": 0.842,
+        "knee_pain": 0.526,
+        "foot_or_toe_lump_or_mass": 0.526
+    }
+}

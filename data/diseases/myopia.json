@@ -1,0 +1,15 @@
+{
+    "name": "myopia",
+    "category": "unknown",
+    "symptoms": {
+        "foreign_body_sensation_in_eye": 0.777,
+        "eye_deviation": 0.65,
+        "eye_redness": 0.527,
+        "diminished_vision": 0.522,
+        "pain_in_eye": 0.52,
+        "blindness": 0.513,
+        "eye_moves_abnormally": 0.509,
+        "symptoms_of_eye": 0.509,
+        "spots_or_clouds_in_vision": 0.502
+    }
+}

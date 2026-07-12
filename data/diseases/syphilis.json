@@ -1,0 +1,10 @@
+{
+    "name": "syphilis",
+    "category": "unknown",
+    "symptoms": {
+        "muscle_pain": 0.967,
+        "vaginal_discharge": 0.8,
+        "skin_rash": 0.633,
+        "headache": 0.567
+    }
+}

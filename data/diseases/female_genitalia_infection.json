@@ -1,0 +1,13 @@
+{
+    "name": "female genitalia infection",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.863,
+        "vaginal_discharge": 0.701,
+        "skin_lesion": 0.68,
+        "vulvar_irritation": 0.543,
+        "vaginal_pain": 0.523,
+        "vulvar_sore": 0.492,
+        "groin_pain": 0.452
+    }
+}

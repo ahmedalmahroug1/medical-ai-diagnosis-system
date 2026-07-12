@@ -1,0 +1,10 @@
+{
+    "name": "acariasis",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 0.917,
+        "swelling_of_scrotum": 0.722,
+        "itching_of_skin": 0.472,
+        "skin_rash": 0.472
+    }
+}

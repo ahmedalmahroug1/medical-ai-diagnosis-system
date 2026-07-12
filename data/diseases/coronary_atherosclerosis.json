@@ -1,0 +1,14 @@
+{
+    "name": "coronary atherosclerosis",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.759,
+        "palpitations": 0.545,
+        "burning_chest_pain": 0.536,
+        "sharp_chest_pain": 0.5,
+        "fatigue": 0.5,
+        "shortness_of_breath": 0.491,
+        "leg_cramps_or_spasms": 0.491,
+        "chest_tightness": 0.464
+    }
+}

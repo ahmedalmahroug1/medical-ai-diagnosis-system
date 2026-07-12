@@ -1,0 +1,11 @@
+{
+    "name": "pharyngitis",
+    "category": "unknown",
+    "symptoms": {
+        "hoarse_voice": 1.0,
+        "wheezing": 0.789,
+        "cough": 0.737,
+        "sore_throat": 0.579,
+        "fever": 0.474
+    }
+}

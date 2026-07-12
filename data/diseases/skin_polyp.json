@@ -1,0 +1,17 @@
+{
+    "name": "skin polyp",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.671,
+        "skin_moles": 0.551,
+        "warts": 0.535,
+        "irregular_appearing_scalp": 0.525,
+        "skin_growth": 0.511,
+        "acne_or_pimples": 0.509,
+        "abnormal_appearing_skin": 0.508,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.505,
+        "skin_irritation": 0.493,
+        "itching_of_skin": 0.491,
+        "skin_lesion": 0.487
+    }
+}

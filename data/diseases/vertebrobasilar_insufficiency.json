@@ -1,0 +1,10 @@
+{
+    "name": "vertebrobasilar insufficiency",
+    "category": "unknown",
+    "symptoms": {
+        "back_pain": 1.0,
+        "sharp_chest_pain": 0.957,
+        "leg_pain": 0.783,
+        "dizziness": 0.522
+    }
+}

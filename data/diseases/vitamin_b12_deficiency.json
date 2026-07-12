@@ -1,0 +1,11 @@
+{
+    "name": "vitamin b12 deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "knee_stiffness_or_tightness": 0.8,
+        "hot_flashes": 0.762,
+        "disturbance_of_memory": 0.725,
+        "fatigue": 0.525,
+        "problems_with_movement": 0.525
+    }
+}

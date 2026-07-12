@@ -1,0 +1,13 @@
+{
+    "name": "thrombocytopenia",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_appearing_scalp": 0.889,
+        "blood_in_urine": 0.587,
+        "sharp_chest_pain": 0.579,
+        "fatigue": 0.556,
+        "blood_in_stool": 0.532,
+        "nosebleed": 0.532,
+        "bleeding_gums": 0.516
+    }
+}

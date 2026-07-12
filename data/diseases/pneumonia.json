@@ -1,0 +1,18 @@
+{
+    "name": "pneumonia",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.52,
+        "nasal_congestion": 0.515,
+        "cough": 0.515,
+        "weakness": 0.508,
+        "sore_throat": 0.502,
+        "sharp_chest_pain": 0.501,
+        "wheezing": 0.494,
+        "difficulty_breathing": 0.494,
+        "chills": 0.492,
+        "coryza": 0.492,
+        "fever": 0.488,
+        "shortness_of_breath": 0.485
+    }
+}

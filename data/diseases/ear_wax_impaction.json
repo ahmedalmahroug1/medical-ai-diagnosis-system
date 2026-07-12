@@ -1,0 +1,16 @@
+{
+    "name": "ear wax impaction",
+    "category": "unknown",
+    "symptoms": {
+        "fluid_in_ear": 0.693,
+        "sinus_congestion": 0.649,
+        "plugged_feeling_in_ear": 0.522,
+        "ringing_in_ear": 0.521,
+        "diminished_hearing": 0.504,
+        "nasal_congestion": 0.501,
+        "fever": 0.501,
+        "pulling_at_ears": 0.501,
+        "ear_pain": 0.487,
+        "cough": 0.484
+    }
+}

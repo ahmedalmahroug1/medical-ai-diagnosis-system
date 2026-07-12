@@ -1,0 +1,15 @@
+{
+    "name": "indigestion",
+    "category": "unknown",
+    "symptoms": {
+        "stomach_bloating": 0.743,
+        "heartburn": 0.694,
+        "sharp_abdominal_pain": 0.519,
+        "diarrhea": 0.519,
+        "vomiting": 0.503,
+        "nausea": 0.501,
+        "sharp_chest_pain": 0.499,
+        "decreased_appetite": 0.497,
+        "burning_abdominal_pain": 0.488
+    }
+}

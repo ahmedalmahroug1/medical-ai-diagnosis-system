@@ -1,0 +1,13 @@
+{
+    "name": "broken tooth",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.818,
+        "dry_lips": 0.745,
+        "toothache": 0.6,
+        "bleeding_gums": 0.515,
+        "facial_pain": 0.515,
+        "difficulty_eating": 0.503,
+        "gum_pain": 0.503
+    }
+}

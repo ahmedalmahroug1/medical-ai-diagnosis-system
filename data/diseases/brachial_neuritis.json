@@ -1,0 +1,17 @@
+{
+    "name": "brachial neuritis",
+    "category": "unknown",
+    "symptoms": {
+        "elbow_pain": 0.676,
+        "neck_pain": 0.531,
+        "paresthesia": 0.521,
+        "low_back_pain": 0.52,
+        "back_pain": 0.518,
+        "shoulder_pain": 0.506,
+        "hand_or_finger_pain": 0.504,
+        "hand_or_finger_weakness": 0.502,
+        "arm_pain": 0.494,
+        "loss_of_sensation": 0.491,
+        "headache": 0.487
+    }
+}

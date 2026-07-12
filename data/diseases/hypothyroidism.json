@@ -1,0 +1,12 @@
+{
+    "name": "hypothyroidism",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.878,
+        "hot_flashes": 0.716,
+        "fatigue": 0.581,
+        "weight_gain": 0.568,
+        "too_little_hair": 0.541,
+        "muscle_pain": 0.473
+    }
+}

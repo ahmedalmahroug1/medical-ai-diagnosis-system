@@ -1,0 +1,14 @@
+{
+    "name": "cranial nerve palsy",
+    "category": "unknown",
+    "symptoms": {
+        "facial_pain": 0.771,
+        "difficulty_speaking": 0.703,
+        "abnormal_movement_of_eyelid": 0.685,
+        "headache": 0.538,
+        "abnormal_involuntary_movements": 0.524,
+        "double_vision": 0.518,
+        "diminished_vision": 0.515,
+        "symptoms_of_the_face": 0.485
+    }
+}

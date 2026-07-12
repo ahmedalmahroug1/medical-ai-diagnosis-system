@@ -1,0 +1,11 @@
+{
+    "name": "hyperhidrosis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 1.0,
+        "warts": 0.75,
+        "fever": 0.625,
+        "sweating": 0.5,
+        "acne_or_pimples": 0.458
+    }
+}

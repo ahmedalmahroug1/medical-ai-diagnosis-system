@@ -1,0 +1,10 @@
+{
+    "name": "congenital heart defect",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_stiffness_or_tightness": 0.917,
+        "arm_swelling": 0.778,
+        "lack_of_growth": 0.722,
+        "sharp_chest_pain": 0.556
+    }
+}

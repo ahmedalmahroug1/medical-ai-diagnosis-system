@@ -1,0 +1,8 @@
+{
+    "name": "open wound of the head",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 1.0,
+        "headache": 1.0
+    }
+}

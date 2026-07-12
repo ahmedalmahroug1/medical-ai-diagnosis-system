@@ -1,0 +1,8 @@
+{
+    "name": "open wound due to trauma",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 1.0,
+        "skin_on_arm_or_hand_looks_infected": 1.0
+    }
+}

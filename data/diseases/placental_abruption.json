@@ -1,0 +1,10 @@
+{
+    "name": "placental abruption",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 1.0,
+        "emotional_symptoms": 0.929,
+        "spotting_or_bleeding_during_pregnancy": 0.786,
+        "uterine_contractions": 0.5
+    }
+}

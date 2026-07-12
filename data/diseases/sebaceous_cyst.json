@@ -1,0 +1,17 @@
+{
+    "name": "sebaceous cyst",
+    "category": "unknown",
+    "symptoms": {
+        "skin_moles": 0.67,
+        "skin_growth": 0.529,
+        "neck_mass": 0.52,
+        "hand_or_finger_lump_or_mass": 0.519,
+        "irregular_appearing_scalp": 0.51,
+        "acne_or_pimples": 0.501,
+        "abnormal_appearing_skin": 0.495,
+        "back_mass_or_lump": 0.492,
+        "skin_swelling": 0.49,
+        "skin_lesion": 0.486,
+        "arm_lump_or_mass": 0.484
+    }
+}

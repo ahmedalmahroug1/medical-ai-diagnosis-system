@@ -1,0 +1,13 @@
+{
+    "name": "foreign body in the throat",
+    "category": "unknown",
+    "symptoms": {
+        "throat_swelling": 0.878,
+        "shortness_of_breath": 0.731,
+        "sore_throat": 0.551,
+        "difficulty_in_swallowing": 0.538,
+        "vomiting": 0.519,
+        "cough": 0.513,
+        "infant_spitting_up": 0.513
+    }
+}

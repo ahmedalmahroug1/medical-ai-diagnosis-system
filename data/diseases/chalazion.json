@@ -1,0 +1,16 @@
+{
+    "name": "chalazion",
+    "category": "unknown",
+    "symptoms": {
+        "eyelid_swelling": 0.68,
+        "diminished_vision": 0.677,
+        "mass_on_eyelid": 0.524,
+        "lacrimation": 0.521,
+        "foreign_body_sensation_in_eye": 0.515,
+        "swollen_eye": 0.513,
+        "eye_redness": 0.506,
+        "pain_in_eye": 0.504,
+        "symptoms_of_eye": 0.5,
+        "skin_growth": 0.476
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "orbital cellulitis",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_hearing": 0.824,
+        "peripheral_edema": 0.7,
+        "pain_in_eye": 0.553,
+        "eye_redness": 0.541,
+        "swollen_eye": 0.524,
+        "symptoms_of_eye": 0.488,
+        "fever": 0.482
+    }
+}

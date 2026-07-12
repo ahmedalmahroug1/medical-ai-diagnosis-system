@@ -1,0 +1,12 @@
+{
+    "name": "intertrigo (skin condition)",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.848,
+        "skin_lesion": 0.79,
+        "skin_rash": 0.59,
+        "skin_swelling": 0.562,
+        "abnormal_appearing_skin": 0.552,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.505
+    }
+}

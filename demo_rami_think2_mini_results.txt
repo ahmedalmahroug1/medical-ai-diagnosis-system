@@ -1,0 +1,50 @@
+==================================================================================
+  gpt-4o-mini interview + honest BROAD table + DISCRIMINATIVE deep thinking (36-case)
+  doctor=gpt-4o-mini  patient=gpt-4o-mini  temp=0  max_q=8
+  one case per DDXPlus non-emergent pathology — same cases as Rami / bare / think-v1
+----------------------------------------------------------------------------------
+  cases=36  scored=36  errors=0
+  top-1  = 13/36  (36%)
+  top-3  = 17/36  (47%)
+  top-5  = 18/36  (50%)
+  top-10 = 18/36  (50%)
+==================================================================================
+
+expected condition             rank   first prediction
+----------------------------------------------------------------------------------
+URTI                             @4   Acute viral sinusitis
+Pancreatic neoplasm               ·   Hepatitis
+Acute dystonic reactions          ·   Respiratory condition
+Viral pharyngitis                @1   Streptococcal pharyngitis
+PSVT                              ·   Tension-type headache
+Pulmonary neoplasm               @1   Lung cancer
+Bronchiolitis                     ·   Bacterial pneumonia
+Cluster headache                 @1   Cluster headache
+Pulmonary embolism               @1   Pulmonary embolism
+Spontaneous rib fracture          ·   Musculoskeletal pain (e.g., costochondritis)
+Whooping cough                    ·   Foreign body aspiration
+Tuberculosis                     @2   Lung Cancer
+Inguinal hernia                  @2   Epididymitis
+Myasthenia gravis                @1   Myasthenia Gravis
+Pneumonia                        @1   Pneumonia
+Chagas                            ·   Lymphoma
+Scombroid food poisoning          ·   Allergic reaction
+Bronchiectasis                    ·   Asthma exacerbation
+Influenza                         ·   Bacterial infection (e.g., streptococcal pha
+Localized edema                   ·   Peripheral edema due to heart failure
+Bronchitis                       @2   Bacterial Pneumonia
+Acute rhinosinusitis             @1   Acute viral sinusitis
+Anemia                            ·   Tension-type headache
+Atrial fibrillation              @3   Heart failure
+SLE                              @1   Systemic lupus erythematosus
+Acute laryngitis                 @1   Laryngitis
+Stable angina                     ·   Chronic fatigue syndrome
+Acute otitis media               @1   Otitis media
+HIV (initial infection)           ·   Chronic infection (e.g., HIV or tuberculosis
+GERD                             @1   Gastroesophageal reflux disease (GERD)
+Bronchospasm / acute asthma e    @1   Asthma exacerbation
+Sarcoidosis                       ·   Vasovagal syncope
+Allergic sinusitis               @1   Allergic Rhinitis
+Panic attack                      ·   Acute Appendicitis
+Croup                             ·   Upper airway obstruction
+Chronic rhinosinusitis            ·   Burning mouth syndrome

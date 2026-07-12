@@ -1,0 +1,12 @@
+{
+    "name": "idiopathic nonmenstrual bleeding",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.918,
+        "sharp_abdominal_pain": 0.878,
+        "vaginal_discharge": 0.745,
+        "long_menstrual_periods": 0.673,
+        "intermenstrual_bleeding": 0.622,
+        "unpredictable_menstruation": 0.561
+    }
+}

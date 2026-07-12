@@ -1,0 +1,31 @@
+Provider=groq  reasoning=openai/gpt-oss-20b  fast=openai/gpt-oss-20b  patient=llama-3.1-8b-instant  tag=gptoss20b
+Cases=12 (per_pathology=1)  configs=['raw', 'sys', 'max']  max_interview=8
+
+=== config 'raw' — 0/12 done, 12 to run ===
+WARNING:app.llm.openai_gateway: LLM attempt 1/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 2/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 4/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 6/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+  [001/12] t10 URTI                           -> COVID-19
+WARNING:app.llm.openai_gateway: LLM attempt 2/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 4/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+  [002/12] X   Pancreatic neoplasm            -> Pancreatic ductal adenocarcinoma
+  [003/12] OK  Acute dystonic reactions       -> Acute dystonic reaction
+  [004/12] OK  Viral pharyngitis              -> Streptococcal pharyngitis
+  [005/12] X   PSVT                           -> Medication overuse headache
+  [006/12] X   Pulmonary neoplasm             -> Squamous cell carcinoma of the lung
+  [007/12] X   Bronchiolitis                  -> Acute asthma exacerbation
+  [008/12] t5  Cluster headache               -> Migraine with autonomic features
+  [009/12] OK  Pulmonary embolism             -> Pulmonary embolism
+  [010/12] t10 Spontaneous rib fracture       -> tuberculosis
+WARNING:app.llm.openai_gateway: LLM attempt 4/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+  [011/12] t5  Whooping cough                 -> Acute bronchitis
+  [012/12] OK  Tuberculosis                   -> Pulmonary tuberculosis
+
+=== config 'sys' — 0/12 done, 12 to run ===
+  [001/12] OK  URTI                           -> Acute viral upper respiratory infection (common cold, influenza, COVID‑19)
+WARNING:app.llm.openai_gateway: LLM attempt 2/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 2/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 3/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+WARNING:app.llm.openai_gateway: LLM attempt 5/13 failed (model=openai/gpt-oss-20b): Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+  [002/12] X   Pancreatic neoplasm            -> LLM call failed after 13 attempt(s): Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kwv8vnkqfw09b9bbz78970xv` service tier `on_demand

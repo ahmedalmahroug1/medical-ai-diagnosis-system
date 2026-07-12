@@ -1,0 +1,14 @@
+{
+    "name": "alzheimer disease",
+    "category": "unknown",
+    "symptoms": {
+        "eye_burns_or_stings": 0.75,
+        "hostile_behavior": 0.685,
+        "irregular_appearing_scalp": 0.676,
+        "depressive_or_psychotic_symptoms": 0.554,
+        "difficulty_speaking": 0.539,
+        "delusions_or_hallucinations": 0.536,
+        "disturbance_of_memory": 0.53,
+        "depression": 0.509
+    }
+}

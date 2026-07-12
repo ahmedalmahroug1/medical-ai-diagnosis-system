@@ -1,0 +1,14 @@
+{
+    "name": "varicose veins",
+    "category": "unknown",
+    "symptoms": {
+        "leg_cramps_or_spasms": 0.743,
+        "ache_all_over": 0.54,
+        "leg_swelling": 0.531,
+        "skin_lesion": 0.522,
+        "leg_pain": 0.504,
+        "leg_lump_or_mass": 0.504,
+        "peripheral_edema": 0.469,
+        "lymphedema": 0.442
+    }
+}

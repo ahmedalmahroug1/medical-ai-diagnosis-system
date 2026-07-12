@@ -1,0 +1,9 @@
+{
+    "name": "lymphogranuloma venereum",
+    "category": "unknown",
+    "symptoms": {
+        "ear_pain": 0.95,
+        "knee_lump_or_mass": 0.85,
+        "sore_throat": 0.55
+    }
+}

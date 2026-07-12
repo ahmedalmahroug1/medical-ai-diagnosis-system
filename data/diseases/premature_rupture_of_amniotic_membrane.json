@@ -1,0 +1,9 @@
+{
+    "name": "premature rupture of amniotic membrane",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 1.0,
+        "uterine_contractions": 1.0,
+        "elbow_weakness": 0.889
+    }
+}

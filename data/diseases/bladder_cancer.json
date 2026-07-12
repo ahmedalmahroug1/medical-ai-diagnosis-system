@@ -1,0 +1,13 @@
+{
+    "name": "bladder cancer",
+    "category": "unknown",
+    "symptoms": {
+        "mass_in_scrotum": 0.912,
+        "retention_of_urine": 0.6,
+        "groin_mass": 0.552,
+        "bladder_mass": 0.544,
+        "blood_in_urine": 0.536,
+        "excessive_urination_at_night": 0.528,
+        "symptoms_of_bladder": 0.496
+    }
+}

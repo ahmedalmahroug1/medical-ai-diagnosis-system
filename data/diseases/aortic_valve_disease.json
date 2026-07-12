@@ -1,0 +1,15 @@
+{
+    "name": "aortic valve disease",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.769,
+        "sharp_chest_pain": 0.683,
+        "difficulty_breathing": 0.539,
+        "palpitations": 0.53,
+        "fainting": 0.53,
+        "lymphedema": 0.519,
+        "peripheral_edema": 0.494,
+        "shortness_of_breath": 0.492,
+        "groin_mass": 0.455
+    }
+}

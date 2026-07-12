@@ -1,0 +1,10 @@
+{
+    "name": "cysticercosis",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.833,
+        "elbow_weakness": 0.833,
+        "seizures": 0.528,
+        "headache": 0.5
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "heart block",
+    "category": "unknown",
+    "symptoms": {
+        "weight_gain": 0.751,
+        "weakness": 0.55,
+        "irregular_heartbeat": 0.518,
+        "palpitations": 0.508,
+        "fainting": 0.503,
+        "chest_tightness": 0.5,
+        "peripheral_edema": 0.492,
+        "dizziness": 0.48,
+        "shortness_of_breath": 0.474,
+        "sharp_chest_pain": 0.474
+    }
+}

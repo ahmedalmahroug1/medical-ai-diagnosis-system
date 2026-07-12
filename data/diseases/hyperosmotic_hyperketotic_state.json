@@ -1,0 +1,9 @@
+{
+    "name": "hyperosmotic hyperketotic state",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 1.0,
+        "weakness": 0.8,
+        "frequent_urination": 0.6
+    }
+}

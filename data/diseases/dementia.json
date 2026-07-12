@@ -1,0 +1,14 @@
+{
+    "name": "dementia",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.77,
+        "depressive_or_psychotic_symptoms": 0.687,
+        "hostile_behavior": 0.67,
+        "delusions_or_hallucinations": 0.519,
+        "focal_weakness": 0.516,
+        "disturbance_of_memory": 0.499,
+        "abnormal_involuntary_movements": 0.472,
+        "problems_with_movement": 0.472
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "ischemic heart disease",
+    "category": "unknown",
+    "symptoms": {
+        "muscle_pain": 0.638,
+        "sharp_chest_pain": 0.538,
+        "peripheral_edema": 0.534,
+        "chest_tightness": 0.525,
+        "fatigue": 0.52,
+        "palpitations": 0.515,
+        "difficulty_breathing": 0.515,
+        "dizziness": 0.511,
+        "throat_feels_tight": 0.502,
+        "lymphedema": 0.502,
+        "shortness_of_breath": 0.491
+    }
+}

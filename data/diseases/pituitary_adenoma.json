@@ -1,0 +1,10 @@
+{
+    "name": "pituitary adenoma",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.897,
+        "pain_in_eye": 0.897,
+        "headache": 0.552,
+        "muscle_swelling": 0.517
+    }
+}

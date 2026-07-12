@@ -1,0 +1,14 @@
+{
+    "name": "torticollis",
+    "category": "unknown",
+    "symptoms": {
+        "throat_swelling": 0.796,
+        "arm_pain": 0.671,
+        "neck_stiffness_or_tightness": 0.521,
+        "abnormal_involuntary_movements": 0.521,
+        "headache": 0.518,
+        "shoulder_pain": 0.493,
+        "neck_cramps_or_spasms": 0.479,
+        "neck_pain": 0.468
+    }
+}

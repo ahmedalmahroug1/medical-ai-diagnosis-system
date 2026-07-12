@@ -1,0 +1,10 @@
+{
+    "name": "open wound of the nose",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_hearing": 1.0,
+        "nosebleed": 0.636,
+        "facial_pain": 0.545,
+        "headache": 0.364
+    }
+}

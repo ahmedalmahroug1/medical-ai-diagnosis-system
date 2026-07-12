@@ -1,0 +1,14 @@
+{
+    "name": "fluid overload",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.755,
+        "vomiting": 0.688,
+        "sharp_chest_pain": 0.682,
+        "shortness_of_breath": 0.538,
+        "hand_or_finger_swelling": 0.529,
+        "peripheral_edema": 0.508,
+        "sharp_abdominal_pain": 0.495,
+        "fluid_retention": 0.477
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "osteochondroma",
+    "category": "unknown",
+    "symptoms": {
+        "lower_abdominal_pain": 0.829,
+        "skin_growth": 0.692,
+        "skin_lesion": 0.659,
+        "abnormal_appearing_skin": 0.536,
+        "knee_pain": 0.507,
+        "foot_or_toe_pain": 0.507,
+        "lip_swelling": 0.464
+    }
+}

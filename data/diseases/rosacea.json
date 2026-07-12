@@ -1,0 +1,16 @@
+{
+    "name": "rosacea",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_appearing_skin": 0.674,
+        "symptoms_of_eye": 0.665,
+        "skin_growth": 0.519,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.509,
+        "acne_or_pimples": 0.509,
+        "skin_moles": 0.504,
+        "skin_lesion": 0.501,
+        "skin_swelling": 0.481,
+        "lymphedema": 0.473,
+        "itching_of_skin": 0.473
+    }
+}

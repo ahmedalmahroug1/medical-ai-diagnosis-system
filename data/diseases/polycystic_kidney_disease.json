@@ -1,0 +1,14 @@
+{
+    "name": "polycystic kidney disease",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.896,
+        "side_pain": 0.607,
+        "back_pain": 0.579,
+        "blood_in_urine": 0.546,
+        "sharp_abdominal_pain": 0.546,
+        "low_back_pain": 0.536,
+        "kidney_mass": 0.53,
+        "skin_growth": 0.486
+    }
+}

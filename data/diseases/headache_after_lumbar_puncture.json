@@ -1,0 +1,13 @@
+{
+    "name": "headache after lumbar puncture",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.828,
+        "nausea": 0.692,
+        "headache": 0.527,
+        "neck_pain": 0.497,
+        "vomiting": 0.497,
+        "low_back_pain": 0.497,
+        "dizziness": 0.473
+    }
+}

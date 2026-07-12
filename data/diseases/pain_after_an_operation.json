@@ -1,0 +1,17 @@
+{
+    "name": "pain after an operation",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.676,
+        "low_back_pain": 0.532,
+        "nausea": 0.532,
+        "headache": 0.522,
+        "neck_pain": 0.522,
+        "back_pain": 0.513,
+        "vomiting": 0.506,
+        "side_pain": 0.5,
+        "lower_abdominal_pain": 0.497,
+        "sharp_chest_pain": 0.496,
+        "sharp_abdominal_pain": 0.482
+    }
+}

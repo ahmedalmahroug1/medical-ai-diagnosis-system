@@ -1,0 +1,10 @@
+{
+    "name": "salivary gland disorder",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.839,
+        "throat_feels_tight": 0.79,
+        "sore_throat": 0.758,
+        "swollen_lymph_nodes": 0.726
+    }
+}

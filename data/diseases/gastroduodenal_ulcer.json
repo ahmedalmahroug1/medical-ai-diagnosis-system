@@ -1,0 +1,16 @@
+{
+    "name": "gastroduodenal ulcer",
+    "category": "unknown",
+    "symptoms": {
+        "changes_in_stool_appearance": 0.673,
+        "blood_in_stool": 0.647,
+        "vomiting_blood": 0.53,
+        "upper_abdominal_pain": 0.518,
+        "vomiting": 0.518,
+        "sharp_abdominal_pain": 0.512,
+        "heartburn": 0.512,
+        "nausea": 0.507,
+        "sharp_chest_pain": 0.492,
+        "burning_abdominal_pain": 0.469
+    }
+}

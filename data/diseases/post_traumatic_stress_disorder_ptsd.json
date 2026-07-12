@@ -1,0 +1,16 @@
+{
+    "name": "post-traumatic stress disorder (ptsd)",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.759,
+        "temper_problems": 0.529,
+        "insomnia": 0.517,
+        "drug_abuse": 0.502,
+        "abusing_alcohol": 0.502,
+        "delusions_or_hallucinations": 0.499,
+        "excessive_anger": 0.493,
+        "depression": 0.489,
+        "depressive_or_psychotic_symptoms": 0.479,
+        "anxiety_and_nervousness": 0.458
+    }
+}

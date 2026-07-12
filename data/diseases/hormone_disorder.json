@@ -1,0 +1,11 @@
+{
+    "name": "hormone disorder",
+    "category": "unknown",
+    "symptoms": {
+        "acne_or_pimples": 0.945,
+        "hot_flashes": 0.891,
+        "headache": 0.855,
+        "lack_of_growth": 0.709,
+        "excessive_growth": 0.655
+    }
+}

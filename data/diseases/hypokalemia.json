@@ -1,0 +1,16 @@
+{
+    "name": "hypokalemia",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 0.816,
+        "diarrhea": 0.598,
+        "nausea": 0.586,
+        "fainting": 0.579,
+        "sharp_abdominal_pain": 0.556,
+        "vomiting": 0.556,
+        "shortness_of_breath": 0.552,
+        "fever": 0.542,
+        "loss_of_sensation": 0.529,
+        "headache": 0.515
+    }
+}

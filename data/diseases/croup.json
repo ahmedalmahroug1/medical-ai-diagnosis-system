@@ -1,0 +1,17 @@
+{
+    "name": "croup",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.694,
+        "vomiting": 0.552,
+        "cough": 0.523,
+        "pulling_at_ears": 0.52,
+        "abnormal_breathing_sounds": 0.512,
+        "hoarse_voice": 0.503,
+        "fever": 0.503,
+        "wheezing": 0.5,
+        "coryza": 0.488,
+        "sore_throat": 0.486,
+        "shortness_of_breath": 0.481
+    }
+}

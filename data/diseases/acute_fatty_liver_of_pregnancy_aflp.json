@@ -1,0 +1,8 @@
+{
+    "name": "acute fatty liver of pregnancy (aflp)",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 1.0,
+        "sharp_abdominal_pain": 0.889
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "neonatal jaundice",
+    "category": "unknown",
+    "symptoms": {
+        "lack_of_growth": 0.941,
+        "infant_feeding_problem": 0.618,
+        "jaundice": 0.559,
+        "changes_in_stool_appearance": 0.529,
+        "irritable_infant": 0.441
+    }
+}

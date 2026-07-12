@@ -1,0 +1,8 @@
+{
+    "name": "high blood pressure",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "headache": 1.0
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "meniere disease",
+    "category": "unknown",
+    "symptoms": {
+        "facial_pain": 0.783,
+        "ear_pain": 0.665,
+        "ringing_in_ear": 0.523,
+        "nausea": 0.52,
+        "dizziness": 0.512,
+        "diminished_hearing": 0.509,
+        "headache": 0.502,
+        "allergic_reaction": 0.491
+    }
+}

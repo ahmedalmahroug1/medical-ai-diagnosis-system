@@ -1,0 +1,12 @@
+{
+    "name": "colorectal cancer",
+    "category": "unknown",
+    "symptoms": {
+        "rectal_bleeding": 0.733,
+        "blood_in_stool": 0.6,
+        "sharp_abdominal_pain": 0.533,
+        "pain_of_the_anus": 0.467,
+        "mass_or_swelling_around_the_anus": 0.467,
+        "drainage_in_throat": 0.267
+    }
+}

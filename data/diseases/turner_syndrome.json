@@ -1,0 +1,8 @@
+{
+    "name": "turner syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 1.0,
+        "emotional_symptoms": 1.0
+    }
+}

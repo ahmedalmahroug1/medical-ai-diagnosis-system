@@ -1,0 +1,10 @@
+{
+    "name": "acanthosis nigricans",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.867,
+        "acne_or_pimples": 0.833,
+        "skin_lesion": 0.633,
+        "weight_gain": 0.633
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "urethral valves",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.971,
+        "elbow_weakness": 0.771,
+        "lower_abdominal_pain": 0.657,
+        "side_pain": 0.657,
+        "sharp_abdominal_pain": 0.629
+    }
+}

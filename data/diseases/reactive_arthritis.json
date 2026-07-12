@@ -1,0 +1,8 @@
+{
+    "name": "reactive arthritis",
+    "category": "unknown",
+    "symptoms": {
+        "hip_pain": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

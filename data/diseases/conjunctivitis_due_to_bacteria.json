@@ -1,0 +1,12 @@
+{
+    "name": "conjunctivitis due to bacteria",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_appearing_skin": 0.799,
+        "nasal_congestion": 0.766,
+        "cough": 0.74,
+        "sore_throat": 0.734,
+        "eye_redness": 0.552,
+        "fever": 0.519
+    }
+}

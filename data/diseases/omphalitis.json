@@ -1,0 +1,9 @@
+{
+    "name": "omphalitis",
+    "category": "unknown",
+    "symptoms": {
+        "emotional_symptoms": 1.0,
+        "flatulence": 1.0,
+        "irregular_belly_button": 1.0
+    }
+}

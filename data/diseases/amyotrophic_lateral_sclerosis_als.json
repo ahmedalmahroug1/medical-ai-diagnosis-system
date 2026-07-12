@@ -1,0 +1,11 @@
+{
+    "name": "amyotrophic lateral sclerosis (als)",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.9,
+        "difficulty_in_swallowing": 0.867,
+        "difficulty_speaking": 0.817,
+        "leg_cramps_or_spasms": 0.733,
+        "weakness": 0.7
+    }
+}

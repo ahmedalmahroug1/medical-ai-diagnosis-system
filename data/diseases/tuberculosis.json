@@ -1,0 +1,10 @@
+{
+    "name": "tuberculosis",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.87,
+        "cough": 0.652,
+        "congestion_in_chest": 0.652,
+        "shortness_of_breath": 0.478
+    }
+}

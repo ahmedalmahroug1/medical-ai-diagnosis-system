@@ -1,0 +1,237 @@
+demo DB (isolated): C:\Users\ahmed\AppData\Local\Temp\rami_tl90_xs9oy60w\eval.db
+36 cases | doctor=gpt-4o-mini patient=gpt-4o-mini oracle=gpt-4o-mini | test-loop until >90% conf
+
+  ✗  90%  URTI                     -> Influenza (Flu)            (1tr/10t)
+  ✗  90%  Acute dystonic reactions -> Asthma                     (1tr/10t)
+  ✓  90%  Viral pharyngitis        -> Viral Pharyngitis (التهاب  (1tr/10t)
+  ✓  80%  Pancreatic neoplasm      -> Pancreatic cancer (سرطان ا (1tr/22t)
+  ✗  90%  PSVT                     -> Panic attack (نوبة هلع)    (1tr/11t)
+  ✗  70%  Bronchiolitis            -> Bronchitis (التهاب الشعب ا (1tr/9t)
+  ✓  90%  Pulmonary neoplasm       -> Lung cancer (سرطان الرئة)  (1tr/12t)
+  ✓  70%  Cluster headache         -> Cluster headache (صداع عنق (1tr/10t)
+  ✗  85%  Whooping cough           -> Acute bronchitis           (0tr/9t)
+  ✓  95%  Pulmonary embolism       -> Pulmonary embolism (انسداد (1tr/9t)
+  ✓  40%  Spontaneous rib fracture -> Rib Fractures              (1tr/9t)
+  ER  Inguinal hernia            RateLimitError("Error code: 429 - {'erro
+  ✓  80%  Tuberculosis             -> Tuberculosis (سل)          (2tr/11t)
+  ✓  95%  Pneumonia                -> Pneumonia (التهاب الرئة)   (1tr/5t)
+  ✓  95%  Myasthenia gravis        -> Myasthenia Gravis          (1tr/13t)
+  ✗  80%  Chagas                   -> Lymphoma                   (1tr/9t)
+  ✗  95%  Scombroid food poisoning -> Allergic reaction (Anaphyl (1tr/9t)
+  ✓  90%  Bronchiectasis           -> Bronchiectasis (توسع القصب (1tr/11t)
+  ✓  90%  Influenza                -> Viral infection (likely in (1tr/11t)
+  ✗  95%  Localized edema          -> Muscle strain              (2tr/11t)
+  ✓  80%  Bronchitis               -> Bronchitis (التهاب الشعب ا (1tr/9t)
+  ✓  95%  Acute rhinosinusitis     -> Sinusitis (التهاب الجيوب ا (1tr/10t)
+  ✓  90%  Atrial fibrillation      -> Atrial Fibrillation (AF)   (1tr/11t)
+  ✗  90%  Anemia                   -> Tension-type headache (صدا (1tr/11t)
+  ✓  95%  SLE                      -> Systemic Lupus Erythematos (1tr/9t)
+  ✗  50%  Acute laryngitis         -> Tonsillitis                (1tr/11t)
+  ✓  90%  Stable angina            -> Angina Pectoris            (1tr/14t)
+  ✓  95%  Acute otitis media       -> Acute Otitis Media (Middle (1tr/9t)
+  ✗  90%  HIV (initial infection)  -> Viral meningitis (herpes s (1tr/11t)
+  ✓  90%  Bronchospasm / acute ast -> Asthma Exacerbation        (1tr/12t)
+  ✗  95%  GERD                     -> Esophagitis                (1tr/12t)
+  ✓  95%  Allergic sinusitis       -> Allergic Rhinitis (Hay Fev (1tr/9t)
+  ✗  90%  Sarcoidosis              -> Vitamin B12 deficiency     (2tr/12t)
+  ✗  40%  Panic attack             -> Pancreatitis               (1tr/11t)
+  ✓  90%  Chronic rhinosinusitis   -> Sinusitis                  (1tr/12t)
+  ✗  95%  Croup                    -> Asthma                     (1tr/11t)
+
+phase 2: sequential retry of 1 case(s) ...
+   done Inguinal hernia            ✓
+
+==========================================================================================
+  Dr. Rami DEMO (original brain) — test-ordering consultation until >90% confidence
+  doctor=gpt-4o-mini  patient=gpt-4o-mini  oracle=gpt-4o-mini  temp=0
+  36-case DDXPlus non-emergent subset — third model generates realistic test results
+------------------------------------------------------------------------------------------
+  cases=36  scored=36  errors=0
+  FINAL top-1 (final diagnosis correct) = 21/36  (58%)
+  reached >90% confidence: 11/36   mean test-rounds=1.1   mean turns=10.8
+==========================================================================================
+
+  PER-DISEASE: tests ordered + final diagnosis
+==========================================================================================
+[✗] URTI   (final 90% conf, 1 test-rounds, 10 turns)
+     final diagnosis : Influenza (Flu)
+     final top-3     : Influenza (Flu) 90%, Sinusitis (Sinus Infection) 5%, Common Cold 5%
+     tests ordered   : COVID-19 test; Influenza test
+------------------------------------------------------------------------------------------
+[✓] Pancreatic neoplasm   (final 80% conf, 1 test-rounds, 22 turns)
+     final diagnosis : Pancreatic cancer (سرطان البنكرياس)
+     final top-3     : Pancreatic cancer (سرطان البنكرياس) 80%, Pancreatitis (التهاب البنكرياس) 15%, Cholecystitis (التهاب المرارة) 5%
+     tests ordered   : Abdominal ultrasound (الأشعة فوق الصوتية للبطن); Amylase and lipase (أميلاز وليباز); Liver function tests (اختبارات وظائف الكبد)
+------------------------------------------------------------------------------------------
+[✗] Acute dystonic reactions   (final 90% conf, 1 test-rounds, 10 turns)
+     final diagnosis : Asthma
+     final top-3     : Asthma 90%, Anxiety 5%, Muscle Strain 3%
+     tests ordered   : Chest X-ray; Spirometry
+------------------------------------------------------------------------------------------
+[✓] Viral pharyngitis   (final 90% conf, 1 test-rounds, 10 turns)
+     final diagnosis : Viral Pharyngitis (التهاب البلعوم الفيروسي)
+     final top-3     : Pharyngitis (التهاب البلعوم) 90%, Tonsillitis (التهاب اللوزتين) 10%
+     tests ordered   : Throat swab test (اختبار مسحة الحلق)
+------------------------------------------------------------------------------------------
+[✗] PSVT   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Panic attack (نوبة هلع)
+     final top-3     : Panic attack (نوبة هلع) 90%, Tension-type headache (صداع التوتر) 5%, Migraine (الشقيقة) 3%
+     tests ordered   : Blood test (تحليل دم); ECG (تخطيط القلب)
+------------------------------------------------------------------------------------------
+[✓] Pulmonary neoplasm   (final 90% conf, 1 test-rounds, 12 turns)
+     final diagnosis : Lung cancer (سرطان الرئة)
+     final top-3     : Lung cancer (سرطان الرئة) 90%, Tuberculosis (السل) 5%, Pneumonia (التهاب رئوي) 5%
+     tests ordered   : CT scan of the chest
+------------------------------------------------------------------------------------------
+[✗] Bronchiolitis   (final 70% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Bronchitis (التهاب الشعب الهوائية)
+     final top-3     : Bronchitis (التهاب الشعب الهوائية) 70%, Pneumonia (التهاب الرئة) 20%, COVID-19 (كوفيد-19) 5%
+     tests ordered   : Chest X-ray (أشعة سينية على الصدر); Sputum test (اختبار البلغم)
+------------------------------------------------------------------------------------------
+[✓] Cluster headache   (final 70% conf, 1 test-rounds, 10 turns)
+     final diagnosis : Cluster headache (صداع عنقودي)
+     final top-3     : Cluster headache (صداع عنقودي) 70%, Migraine (الشقيقة) 20%, Trigeminal neuralgia (ألم العصب الثلاثي التوائم) 10%
+     tests ordered   : CT scan of the sinuses (تصوير مقطعي للجيوب الأنفية)
+------------------------------------------------------------------------------------------
+[✓] Pulmonary embolism   (final 95% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Pulmonary embolism (انسداد رئوي)
+     final top-3     : Pulmonary embolism (انسداد رئوي) 95%, Pneumonia (التهاب رئوي) 2%, Lung cancer (سرطان الرئة) 2%
+     tests ordered   : CT scan of the chest; D-dimer test
+------------------------------------------------------------------------------------------
+[✓] Spontaneous rib fracture   (final 40% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Rib Fractures
+     final top-3     : Pulmonary Embolism 40%, Myocardial Infarction (Heart Attack) 30%, Aortic Dissection 20%
+     tests ordered   : Chest X-ray; ECG
+------------------------------------------------------------------------------------------
+[✗] Whooping cough   (final 85% conf, 0 test-rounds, 9 turns)
+     final diagnosis : Acute bronchitis
+     final top-3     : Acute bronchitis 85%, Pneumonia 10%, Gastroesophageal reflux disease (GERD) 5%
+     tests ordered   : (none)
+------------------------------------------------------------------------------------------
+[✓] Tuberculosis   (final 80% conf, 2 test-rounds, 11 turns)
+     final diagnosis : Tuberculosis (سل)
+     final top-3     : Tuberculosis (سل) 80%, Lung cancer (سرطان الرئة) 15%, Pneumonia (التهاب رئوي) 5%
+     tests ordered   : CT scan of the chest (تصوير مقطعي محوسب للصدر); Chest X-ray (أشعة سينية على الصدر); Sputum test for acid-fast bacilli (اختبار البلغم للجراثيم المقاومة للأحمض)
+------------------------------------------------------------------------------------------
+[✓] Inguinal hernia   (final 90% conf, 1 test-rounds, 14 turns)
+     final diagnosis : Inguinal hernia (فتق إربي)
+     final top-3     : Inguinal hernia (فتق إربي) 90%, Appendicitis (التهاب الزائدة الدودية) 5%, Testicular torsion (التواء الخصية) 5%
+     tests ordered   : Abdominal ultrasound (الأشعة فوق الصوتية للبطن); Testicular ultrasound (الأشعة فوق الصوتية للخصية)
+------------------------------------------------------------------------------------------
+[✓] Myasthenia gravis   (final 95% conf, 1 test-rounds, 13 turns)
+     final diagnosis : Myasthenia Gravis
+     final top-3     : Myasthenia Gravis 95%, Multiple Sclerosis 2%, Guillain-Barré Syndrome 2%
+     tests ordered   : Acetylcholine receptor antibodies; CT scan of the chest
+------------------------------------------------------------------------------------------
+[✓] Pneumonia   (final 95% conf, 1 test-rounds, 5 turns)
+     final diagnosis : Pneumonia (التهاب الرئة)
+     final top-3     : Pneumonia (التهاب الرئة) 95%, Pleuritis (التهاب الجنبة) 5%
+     tests ordered   : Chest X-ray (أشعة سينية على الصدر); Complete blood count (عد دم كامل)
+------------------------------------------------------------------------------------------
+[✗] Chagas   (final 80% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Lymphoma
+     final top-3     : Lymphoma 80%, Kidney infection (Pyelonephritis) 10%, Gastroenteritis 5%
+     tests ordered   : CT scan of abdomen; Urine analysis
+------------------------------------------------------------------------------------------
+[✗] Scombroid food poisoning   (final 95% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Allergic reaction (Anaphylaxis)
+     final top-3     : Allergic reaction (Anaphylaxis) 95%, Vasovagal syncope 5%, Asthma exacerbation 0%
+     tests ordered   : Blood test for histamine levels; Skin allergy test
+------------------------------------------------------------------------------------------
+[✓] Bronchiectasis   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Bronchiectasis (توسع القصبات الهوائية)
+     final top-3     : Bronchiectasis (توسع القصبات الهوائية) 90%, Pneumonia (التهاب رئوي) 5%, Pulmonary embolism (انسداد رئوي) 3%
+     tests ordered   : Chest X-ray (أشعة سينية على الصدر); Sputum culture (زراعة البلغم)
+------------------------------------------------------------------------------------------
+[✓] Influenza   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Viral infection (likely influenza)
+     final top-3     : Viral infection (e.g., influenza) 90%, Meningitis 5%, Thyroid storm 5%
+     tests ordered   : Complete blood count (CBC); Throat swab for strep throat
+------------------------------------------------------------------------------------------
+[✗] Localized edema   (final 95% conf, 2 test-rounds, 11 turns)
+     final diagnosis : Muscle strain
+     final top-3     : Muscle strain 95%, Peripheral neuropathy 2%, Vascular issues (e.g., claudication) 2%
+     tests ordered   : MRI of the thigh; Pain medication prescription; Ultrasound of the thigh
+------------------------------------------------------------------------------------------
+[✓] Bronchitis   (final 80% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Bronchitis (التهاب الشعب الهوائية)
+     final top-3     : Bronchitis (التهاب الشعب الهوائية) 80%, Gastroesophageal reflux disease (GERD) (مرض الجزر المعدي المريئي) 15%, Pulmonary embolism (انسداد رئوي) 5%
+     tests ordered   : Chest X-ray (أشعة سينية على الصدر); Sputum culture (زراعة البلغم)
+------------------------------------------------------------------------------------------
+[✓] Acute rhinosinusitis   (final 95% conf, 1 test-rounds, 10 turns)
+     final diagnosis : Sinusitis (التهاب الجيوب الأنفية)
+     final top-3     : Sinusitis (التهاب الجيوب الأنفية) 95%, Viral infection (عدوى فيروسية) 3%, Dental abscess (خراج الأسنان) 1%
+     tests ordered   : CT scan of the sinuses
+------------------------------------------------------------------------------------------
+[✗] Anemia   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Tension-type headache (صداع التوتر)
+     final top-3     : Tension-type headache (صداع التوتر) 90%, Cervicogenic headache (صداع عنقي) 5%, Migraine (الشقيقة) 5%
+     tests ordered   : CT scan of the head; Complete blood count (CBC); Kidney function tests
+------------------------------------------------------------------------------------------
+[✓] Atrial fibrillation   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Atrial Fibrillation (AF)
+     final top-3     : Atrial Fibrillation (AF) 90%, Pulmonary Embolism (PE) 5%, Heart Failure 5%
+     tests ordered   : Chest X-ray; Electrocardiogram (ECG)
+------------------------------------------------------------------------------------------
+[✓] SLE   (final 95% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Systemic Lupus Erythematosus (SLE)
+     final top-3     : Systemic Lupus Erythematosus (SLE) 95%, Rheumatoid Arthritis 3%, Vasculitis 2%
+     tests ordered   : Anti-double-stranded DNA Antibodies; Antinuclear Antibodies (ANA); Complete Blood Count (CBC); Inflammatory Markers
+------------------------------------------------------------------------------------------
+[✗] Acute laryngitis   (final 50% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Tonsillitis
+     final top-3     : Tonsillitis 50%, Pharyngitis 30%, Laryngitis 15%
+     tests ordered   : Throat swab for strep test
+------------------------------------------------------------------------------------------
+[✓] Stable angina   (final 90% conf, 1 test-rounds, 14 turns)
+     final diagnosis : Angina Pectoris
+     final top-3     : Angina Pectoris 90%, Myocardial Infarction (Heart Attack) 5%, Musculoskeletal Pain 5%
+     tests ordered   : Cardiac Enzymes Blood Test; Electrocardiogram (ECG)
+------------------------------------------------------------------------------------------
+[✓] Acute otitis media   (final 95% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Acute Otitis Media (Middle Ear Infection)
+     final top-3     : Acute Otitis Media (Middle Ear Infection) 95%, Eustachian Tube Dysfunction 5%, Earwax Impaction 0%
+     tests ordered   : Ear Examination; Hearing Test
+------------------------------------------------------------------------------------------
+[✗] HIV (initial infection)   (final 90% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Viral meningitis (herpes simplex virus)
+     final top-3     : Meningitis (viral, likely due to HSV-1) 90%, Viral infection (non-meningitis) 5%, Cervical spondylosis 3%
+     tests ordered   : Herpes simplex virus test; Lumbar puncture; Syphilis test
+------------------------------------------------------------------------------------------
+[✗] GERD   (final 95% conf, 1 test-rounds, 12 turns)
+     final diagnosis : Esophagitis
+     final top-3     : Esophagitis 95%, Gastroesophageal reflux disease (GERD) 5%, Peptic ulcer disease 0%
+     tests ordered   : Upper endoscopy
+------------------------------------------------------------------------------------------
+[✓] Bronchospasm / acute asthma exacerbation   (final 90% conf, 1 test-rounds, 12 turns)
+     final diagnosis : Asthma Exacerbation
+     final top-3     : Asthma Exacerbation 90%, Acute Bronchitis 5%, COPD Exacerbation 5%
+     tests ordered   : Chest X-ray; Peak Flow Test
+------------------------------------------------------------------------------------------
+[✗] Sarcoidosis   (final 90% conf, 2 test-rounds, 12 turns)
+     final diagnosis : Vitamin B12 deficiency
+     final top-3     : Vitamin B12 deficiency 90%, Peripheral neuropathy 5%, Vascular issue (e.g., deep vein thrombosis) 3%
+     tests ordered   : Blood glucose level; Folate level; MRI of lumbar spine; Thyroid function tests; Vitamin B12 level
+------------------------------------------------------------------------------------------
+[✓] Allergic sinusitis   (final 95% conf, 1 test-rounds, 9 turns)
+     final diagnosis : Allergic Rhinitis (Hay Fever)
+     final top-3     : Allergic Rhinitis (Hay Fever) 95%, Asthma 5%, Upper Respiratory Infection (URI) 0%
+     tests ordered   : Allergy Skin Test
+------------------------------------------------------------------------------------------
+[✗] Panic attack   (final 40% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Pancreatitis
+     final top-3     : Acute appendicitis 40%, Pancreatitis 35%, Pulmonary embolism 15%
+     tests ordered   : Abdominal ultrasound; Chest X-ray
+------------------------------------------------------------------------------------------
+[✗] Croup   (final 95% conf, 1 test-rounds, 11 turns)
+     final diagnosis : Asthma
+     final top-3     : Asthma 95%, Allergic Rhinitis 3%, Bronchitis 1%
+     tests ordered   : Spirometry
+------------------------------------------------------------------------------------------
+[✓] Chronic rhinosinusitis   (final 90% conf, 1 test-rounds, 12 turns)
+     final diagnosis : Sinusitis
+     final top-3     : Sinusitis 90%, Allergic rhinitis 5%, Post-viral inflammation 5%
+     tests ordered   : CT scan of the sinuses; nasal endoscopy
+------------------------------------------------------------------------------------------
+
+Saved: demo_rami_testloop90_mini_results.txt , demo_rami_testloop90_mini.jsonl

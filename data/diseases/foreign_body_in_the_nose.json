@@ -1,0 +1,8 @@
+{
+    "name": "foreign body in the nose",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 1.0,
+        "regurgitation.1": 1.0
+    }
+}

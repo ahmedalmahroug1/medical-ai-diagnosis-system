@@ -1,0 +1,16 @@
+{
+    "name": "impetigo",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_ulcer": 0.679,
+        "skin_swelling": 0.665,
+        "skin_lesion": 0.511,
+        "sore_in_nose": 0.501,
+        "skin_rash": 0.496,
+        "abnormal_appearing_skin": 0.496,
+        "nasal_congestion": 0.495,
+        "cough": 0.492,
+        "fever": 0.49,
+        "itching_of_skin": 0.479
+    }
+}

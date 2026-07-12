@@ -1,0 +1,12 @@
+{
+    "name": "anemia due to chronic kidney disease",
+    "category": "unknown",
+    "symptoms": {
+        "recent_weight_loss": 0.84,
+        "weakness": 0.66,
+        "shortness_of_breath": 0.56,
+        "peripheral_edema": 0.54,
+        "fatigue": 0.5,
+        "ankle_swelling": 0.48
+    }
+}

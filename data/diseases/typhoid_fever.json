@@ -1,0 +1,8 @@
+{
+    "name": "typhoid fever",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_pain": 1.0,
+        "fever": 1.0
+    }
+}

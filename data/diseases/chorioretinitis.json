@@ -1,0 +1,11 @@
+{
+    "name": "chorioretinitis",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.803,
+        "muscle_swelling": 0.803,
+        "pain_in_eye": 0.724,
+        "diminished_vision": 0.592,
+        "spots_or_clouds_in_vision": 0.553
+    }
+}

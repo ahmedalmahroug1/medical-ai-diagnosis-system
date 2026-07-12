@@ -1,0 +1,18 @@
+{
+    "name": "fungal infection of the hair",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.518,
+        "skin_rash": 0.511,
+        "pelvic_pain": 0.51,
+        "irregular_appearing_scalp": 0.509,
+        "skin_lesion": 0.508,
+        "acne_or_pimples": 0.502,
+        "itching_of_skin": 0.5,
+        "itchy_scalp": 0.496,
+        "abnormal_appearing_skin": 0.495,
+        "skin_swelling": 0.486,
+        "skin_irritation": 0.485,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.479
+    }
+}

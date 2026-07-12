@@ -1,0 +1,10 @@
+{
+    "name": "chronic inflammatory demyelinating polyneuropathy (cidp)",
+    "category": "unknown",
+    "symptoms": {
+        "dizziness": 1.0,
+        "problems_with_movement": 0.833,
+        "weakness": 0.611,
+        "loss_of_sensation": 0.611
+    }
+}

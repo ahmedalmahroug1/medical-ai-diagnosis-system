@@ -1,0 +1,8 @@
+{
+    "name": "cryptococcosis",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "cross-eyed": 1.0
+    }
+}

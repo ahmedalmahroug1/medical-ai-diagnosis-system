@@ -1,0 +1,12 @@
+{
+    "name": "peripheral arterial embolism",
+    "category": "unknown",
+    "symptoms": {
+        "paresthesia": 0.822,
+        "knee_swelling": 0.726,
+        "abnormal_appearing_skin": 0.696,
+        "leg_pain": 0.585,
+        "loss_of_sensation": 0.585,
+        "leg_swelling": 0.556
+    }
+}

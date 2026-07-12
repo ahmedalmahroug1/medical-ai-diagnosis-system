@@ -1,0 +1,10 @@
+{
+    "name": "adrenal adenoma",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.914,
+        "anxiety_and_nervousness": 0.857,
+        "back_weakness": 0.829,
+        "sharp_abdominal_pain": 0.571
+    }
+}

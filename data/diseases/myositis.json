@@ -1,0 +1,12 @@
+{
+    "name": "myositis",
+    "category": "unknown",
+    "symptoms": {
+        "hip_pain": 0.825,
+        "problems_with_movement": 0.774,
+        "headache": 0.737,
+        "leg_pain": 0.584,
+        "knee_pain": 0.54,
+        "loss_of_sensation": 0.474
+    }
+}

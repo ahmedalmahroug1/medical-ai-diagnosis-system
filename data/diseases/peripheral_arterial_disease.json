@@ -1,0 +1,14 @@
+{
+    "name": "peripheral arterial disease",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_the_kidneys": 0.655,
+        "leg_cramps_or_spasms": 0.575,
+        "skin_lesion": 0.558,
+        "feeling_cold": 0.531,
+        "lymphedema": 0.522,
+        "leg_pain": 0.513,
+        "poor_circulation": 0.496,
+        "foot_or_toe_pain": 0.469
+    }
+}

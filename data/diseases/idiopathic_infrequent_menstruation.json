@@ -1,0 +1,10 @@
+{
+    "name": "idiopathic infrequent menstruation",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.96,
+        "nausea": 0.88,
+        "retention_of_urine": 0.74,
+        "unpredictable_menstruation": 0.46
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "idiopathic absence of menstruation",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.702,
+        "sharp_abdominal_pain": 0.7,
+        "lower_abdominal_pain": 0.677,
+        "absence_of_menstruation": 0.527,
+        "pelvic_pain": 0.523,
+        "heartburn": 0.523,
+        "pain_or_soreness_of_breast": 0.503,
+        "long_menstrual_periods": 0.503,
+        "nausea": 0.501
+    }
+}

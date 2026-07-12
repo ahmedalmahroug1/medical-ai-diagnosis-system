@@ -1,0 +1,13 @@
+{
+    "name": "pulmonary fibrosis",
+    "category": "unknown",
+    "symptoms": {
+        "chest_tightness": 0.864,
+        "fever": 0.585,
+        "sharp_chest_pain": 0.568,
+        "shortness_of_breath": 0.568,
+        "fainting": 0.559,
+        "cough": 0.542,
+        "difficulty_breathing": 0.492
+    }
+}

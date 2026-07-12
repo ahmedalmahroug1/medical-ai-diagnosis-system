@@ -1,0 +1,11 @@
+{
+    "name": "hypercholesterolemia",
+    "category": "unknown",
+    "symptoms": {
+        "weight_gain": 0.75,
+        "palpitations": 0.625,
+        "hand_or_finger_stiffness_or_tightness": 0.5,
+        "sharp_chest_pain": 0.5,
+        "excessive_urination_at_night": 0.375
+    }
+}

@@ -1,0 +1,92 @@
+demo DB (isolated): C:\Users\ahmed\AppData\Local\Temp\rami_topk_pq_rh373\eval.db
+36 cases | doctor=gpt-4o-mini patient=gpt-4o-mini temp=0 | history-only top-k
+
+   miss  Pancreatic neoplasm        Pancreatitis (Pancreas inflammatio
+   miss  URTI                       COVID-19
+   miss  Acute dystonic reactions   Anxiety
+     @2  Viral pharyngitis          Tonsillitis (التهاب اللوزتين)
+     @3  Pulmonary neoplasm         Pulmonary embolism (انسداد رئوي)
+   miss  PSVT                       Tension-type headache (صداع توتري)
+     @3  Cluster headache           Sinusitis (التهاب الجيوب الأنفية)
+   miss  Bronchiolitis              Pneumonia (التهاب الرئة)
+     @1  Pulmonary embolism         Pulmonary embolism (انسداد رئوي)
+   miss  Spontaneous rib fracture   Pulmonary Embolism
+     @4  Whooping cough             Acute bronchitis
+     @1  Tuberculosis               Tuberculosis (سل)
+     @1  Myasthenia gravis          Myasthenia Gravis
+     @1  Inguinal hernia            Inguinal Hernia
+     @1  Pneumonia                  Pneumonia (التهاب الرئة)
+   miss  Chagas                     Kidney stones (حصى الكلى)
+   miss  Scombroid food poisoning   Allergic reaction (e.g., anaphylax
+   miss  Bronchiectasis             Pneumonia (التهاب رئوي)
+     @1  Influenza                  Viral infection (e.g., influenza)
+   miss  Localized edema            Deep Vein Thrombosis (DVT)
+     @2  Bronchitis                 Pneumonia (التهاب الرئة)
+     @1  Acute rhinosinusitis       Sinusitis (Sinus Infection)
+   miss  Anemia                     Tension-type headache
+     @2  Atrial fibrillation        Pulmonary Embolism (PE)
+     @1  SLE                        Systemic lupus erythematosus (SLE)
+     @3  Acute laryngitis           Acute Pharyngitis (Sore Throat)
+     @2  Stable angina              Myocardial Infarction (Heart Attac
+     @1  Acute otitis media         Acute Otitis Media (Middle Ear Inf
+   miss  HIV (initial infection)    Meningitis
+     @1  GERD                       Gastroesophageal reflux disease (G
+     @1  Bronchospasm / acute asthm Asthma exacerbation
+   miss  Sarcoidosis                Nerve compression (e.g., sciatica)
+     @2  Allergic sinusitis         Asthma
+   miss  Panic attack               Kidney stones (حصى الكلى)
+   miss  Croup                      Asthma
+     @1  Chronic rhinosinusitis     Sinusitis (التهاب الجيوب الأنفية)
+
+==================================================================================
+  Dr. Rami DEMO — history-only top-k diagnostic accuracy (DEMO ONLY, not thesis)
+  doctor=gpt-4o-mini  patient=gpt-4o-mini  temp=0  max_turns=8
+  one case per DDXPlus non-emergent pathology (36-case subset)
+----------------------------------------------------------------------------------
+  cases=36  scored=36  errors=0
+  top-1  = 12/36  (33%)
+  top-3  = 20/36  (56%)
+  top-5  = 21/36  (58%)
+  top-10 = 21/36  (58%)
+==================================================================================
+
+expected condition             rank   first prediction
+----------------------------------------------------------------------------------
+URTI                              ·   COVID-19
+Pancreatic neoplasm               ·   Pancreatitis (Pancreas inflammation)
+Acute dystonic reactions          ·   Anxiety
+Viral pharyngitis                @2   Tonsillitis (التهاب اللوزتين)
+PSVT                              ·   Tension-type headache (صداع توتري)
+Pulmonary neoplasm               @3   Pulmonary embolism (انسداد رئوي)
+Bronchiolitis                     ·   Pneumonia (التهاب الرئة)
+Cluster headache                 @3   Sinusitis (التهاب الجيوب الأنفية)
+Pulmonary embolism               @1   Pulmonary embolism (انسداد رئوي)
+Spontaneous rib fracture          ·   Pulmonary Embolism
+Whooping cough                   @4   Acute bronchitis
+Tuberculosis                     @1   Tuberculosis (سل)
+Inguinal hernia                  @1   Inguinal Hernia
+Myasthenia gravis                @1   Myasthenia Gravis
+Pneumonia                        @1   Pneumonia (التهاب الرئة)
+Chagas                            ·   Kidney stones (حصى الكلى)
+Scombroid food poisoning          ·   Allergic reaction (e.g., anaphylaxis)
+Bronchiectasis                    ·   Pneumonia (التهاب رئوي)
+Influenza                        @1   Viral infection (e.g., influenza)
+Localized edema                   ·   Deep Vein Thrombosis (DVT)
+Bronchitis                       @2   Pneumonia (التهاب الرئة)
+Acute rhinosinusitis             @1   Sinusitis (Sinus Infection)
+Anemia                            ·   Tension-type headache
+Atrial fibrillation              @2   Pulmonary Embolism (PE)
+SLE                              @1   Systemic lupus erythematosus (SLE)
+Acute laryngitis                 @3   Acute Pharyngitis (Sore Throat)
+Stable angina                    @2   Myocardial Infarction (Heart Attack)
+Acute otitis media               @1   Acute Otitis Media (Middle Ear Infection)
+HIV (initial infection)           ·   Meningitis
+GERD                             @1   Gastroesophageal reflux disease (GERD)
+Bronchospasm / acute asthma e    @1   Asthma exacerbation
+Sarcoidosis                       ·   Nerve compression (e.g., sciatica)
+Allergic sinusitis               @2   Asthma
+Panic attack                      ·   Kidney stones (حصى الكلى)
+Croup                             ·   Asthma
+Chronic rhinosinusitis           @1   Sinusitis (التهاب الجيوب الأنفية)
+
+Saved: demo_rami_topk_mini_results.txt , demo_rami_topk_mini.jsonl

@@ -1,0 +1,14 @@
+{
+    "name": "venous insufficiency",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.768,
+        "skin_on_leg_or_foot_looks_infected": 0.702,
+        "burning_chest_pain": 0.676,
+        "abnormal_appearing_skin": 0.551,
+        "lymphedema": 0.533,
+        "skin_lesion": 0.518,
+        "leg_cramps_or_spasms": 0.479,
+        "fluid_retention": 0.458
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "essential tremor",
+    "category": "unknown",
+    "symptoms": {
+        "hoarse_voice": 0.862,
+        "dizziness": 0.728,
+        "loss_of_sensation": 0.677,
+        "abnormal_involuntary_movements": 0.574,
+        "problems_with_movement": 0.508,
+        "muscle_pain": 0.503,
+        "disturbance_of_memory": 0.441
+    }
+}

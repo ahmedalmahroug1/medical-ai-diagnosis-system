@@ -1,0 +1,11 @@
+{
+    "name": "allergy to animals",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 0.974,
+        "cough": 0.795,
+        "cross-eyed": 0.769,
+        "nasal_congestion": 0.667,
+        "allergic_reaction": 0.667
+    }
+}

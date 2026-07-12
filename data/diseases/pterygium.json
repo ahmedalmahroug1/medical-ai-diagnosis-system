@@ -1,0 +1,13 @@
+{
+    "name": "pterygium",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_eye": 0.791,
+        "acne_or_pimples": 0.781,
+        "lacrimation": 0.726,
+        "foreign_body_sensation_in_eye": 0.698,
+        "eye_redness": 0.567,
+        "spots_or_clouds_in_vision": 0.563,
+        "diminished_vision": 0.521
+    }
+}

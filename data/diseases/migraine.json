@@ -1,0 +1,15 @@
+{
+    "name": "migraine",
+    "category": "unknown",
+    "symptoms": {
+        "blindness": 0.656,
+        "nausea": 0.566,
+        "diminished_vision": 0.543,
+        "vomiting": 0.538,
+        "spots_or_clouds_in_vision": 0.534,
+        "disturbance_of_memory": 0.516,
+        "dizziness": 0.511,
+        "headache": 0.502,
+        "symptoms_of_the_face": 0.484
+    }
+}

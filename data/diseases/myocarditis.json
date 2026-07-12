@@ -1,0 +1,9 @@
+{
+    "name": "myocarditis",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "dizziness": 1.0,
+        "palpitations": 1.0
+    }
+}

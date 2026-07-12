@@ -1,0 +1,9 @@
+{
+    "name": "tuberous sclerosis",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "elbow_weakness": 0.833,
+        "seizures": 0.667
+    }
+}

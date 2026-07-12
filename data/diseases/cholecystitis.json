@@ -1,0 +1,18 @@
+{
+    "name": "cholecystitis",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting": 0.521,
+        "back_pain": 0.517,
+        "side_pain": 0.517,
+        "sharp_abdominal_pain": 0.515,
+        "burning_abdominal_pain": 0.514,
+        "symptoms_of_the_kidneys": 0.506,
+        "regurgitation.1": 0.506,
+        "lower_body_pain": 0.503,
+        "nausea": 0.5,
+        "upper_abdominal_pain": 0.493,
+        "sharp_chest_pain": 0.481,
+        "stomach_bloating": 0.478
+    }
+}

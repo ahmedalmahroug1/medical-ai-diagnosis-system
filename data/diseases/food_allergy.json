@@ -1,0 +1,15 @@
+{
+    "name": "food allergy",
+    "category": "unknown",
+    "symptoms": {
+        "lip_swelling": 0.742,
+        "cough": 0.685,
+        "allergic_reaction": 0.526,
+        "abnormal_appearing_skin": 0.515,
+        "itching_of_skin": 0.511,
+        "hand_or_finger_swelling": 0.507,
+        "vomiting": 0.493,
+        "skin_rash": 0.491,
+        "nasal_congestion": 0.487
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acne",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_appearing_scalp": 0.692,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.679,
+        "long_menstrual_periods": 0.669,
+        "abnormal_appearing_skin": 0.548,
+        "skin_rash": 0.528,
+        "acne_or_pimples": 0.514,
+        "skin_moles": 0.512,
+        "skin_swelling": 0.498,
+        "skin_growth": 0.498
+    }
+}

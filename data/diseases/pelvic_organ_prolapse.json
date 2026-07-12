@@ -1,0 +1,15 @@
+{
+    "name": "pelvic organ prolapse",
+    "category": "unknown",
+    "symptoms": {
+        "blood_in_urine": 0.747,
+        "intermenstrual_bleeding": 0.632,
+        "involuntary_urination": 0.534,
+        "frequent_urination": 0.527,
+        "suprapubic_pain": 0.521,
+        "vaginal_pain": 0.516,
+        "symptoms_of_bladder": 0.502,
+        "retention_of_urine": 0.498,
+        "vaginal_discharge": 0.479
+    }
+}

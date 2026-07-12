@@ -1,0 +1,14 @@
+{
+    "name": "hepatitis due to a toxin",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.728,
+        "depression": 0.709,
+        "rectal_bleeding": 0.686,
+        "feeling_ill": 0.683,
+        "sharp_abdominal_pain": 0.543,
+        "vomiting": 0.532,
+        "itching_of_skin": 0.524,
+        "jaundice": 0.515
+    }
+}

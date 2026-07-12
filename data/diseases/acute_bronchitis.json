@@ -1,0 +1,18 @@
+{
+    "name": "acute bronchitis",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.523,
+        "fever": 0.52,
+        "coryza": 0.519,
+        "headache": 0.516,
+        "cough": 0.516,
+        "sore_throat": 0.509,
+        "sharp_chest_pain": 0.502,
+        "congestion_in_chest": 0.5,
+        "wheezing": 0.496,
+        "coughing_up_sputum": 0.495,
+        "difficulty_breathing": 0.49,
+        "shortness_of_breath": 0.486
+    }
+}

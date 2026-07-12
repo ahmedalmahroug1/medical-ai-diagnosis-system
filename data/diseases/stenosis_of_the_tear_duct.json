@@ -1,0 +1,11 @@
+{
+    "name": "stenosis of the tear duct",
+    "category": "unknown",
+    "symptoms": {
+        "white_discharge_from_eye": 0.824,
+        "abnormal_movement_of_eyelid": 0.755,
+        "cough": 0.696,
+        "symptoms_of_eye": 0.647,
+        "lacrimation": 0.471
+    }
+}

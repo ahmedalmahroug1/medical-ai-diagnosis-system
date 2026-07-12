@@ -1,0 +1,15 @@
+{
+    "name": "onychomycosis",
+    "category": "unknown",
+    "symptoms": {
+        "skin_growth": 0.685,
+        "abnormal_appearing_skin": 0.675,
+        "skin_swelling": 0.65,
+        "skin_on_leg_or_foot_looks_infected": 0.531,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.525,
+        "too_little_hair": 0.523,
+        "skin_rash": 0.523,
+        "foot_or_toe_pain": 0.509,
+        "irregular_appearing_nails": 0.505
+    }
+}

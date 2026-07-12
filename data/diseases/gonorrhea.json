@@ -1,0 +1,12 @@
+{
+    "name": "gonorrhea",
+    "category": "unknown",
+    "symptoms": {
+        "problems_with_movement": 0.863,
+        "vaginal_pain": 0.733,
+        "vaginal_itching": 0.695,
+        "sharp_abdominal_pain": 0.603,
+        "penile_discharge": 0.565,
+        "vaginal_discharge": 0.496
+    }
+}

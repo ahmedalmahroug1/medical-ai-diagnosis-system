@@ -1,0 +1,10 @@
+{
+    "name": "cervical disorder",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_itching": 0.884,
+        "pain_during_intercourse": 0.791,
+        "sharp_abdominal_pain": 0.721,
+        "pelvic_pain": 0.395
+    }
+}

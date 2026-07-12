@@ -1,0 +1,8 @@
+{
+    "name": "meckel diverticulum",
+    "category": "unknown",
+    "symptoms": {
+        "lower_abdominal_pain": 1.0,
+        "knee_lump_or_mass": 1.0
+    }
+}

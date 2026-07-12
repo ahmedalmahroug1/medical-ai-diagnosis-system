@@ -1,0 +1,14 @@
+{
+    "name": "athlete's foot",
+    "category": "unknown",
+    "symptoms": {
+        "skin_lesion": 0.696,
+        "irregular_appearing_nails": 0.683,
+        "abnormal_appearing_skin": 0.681,
+        "skin_swelling": 0.662,
+        "foot_or_toe_swelling": 0.516,
+        "foot_or_toe_pain": 0.513,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.51,
+        "skin_rash": 0.482
+    }
+}

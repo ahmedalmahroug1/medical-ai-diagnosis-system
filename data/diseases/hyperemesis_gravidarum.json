@@ -1,0 +1,17 @@
+{
+    "name": "hyperemesis gravidarum",
+    "category": "unknown",
+    "symptoms": {
+        "vomiting_blood": 0.673,
+        "burning_abdominal_pain": 0.533,
+        "nausea": 0.524,
+        "pain_during_pregnancy": 0.523,
+        "diarrhea": 0.511,
+        "weakness": 0.507,
+        "headache": 0.502,
+        "sharp_abdominal_pain": 0.5,
+        "problems_during_pregnancy": 0.499,
+        "vomiting": 0.489,
+        "dizziness": 0.486
+    }
+}

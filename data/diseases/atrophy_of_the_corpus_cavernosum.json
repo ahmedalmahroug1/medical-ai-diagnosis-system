@@ -1,0 +1,11 @@
+{
+    "name": "atrophy of the corpus cavernosum",
+    "category": "unknown",
+    "symptoms": {
+        "frequent_urination": 0.936,
+        "bumps_on_penis": 0.83,
+        "impotence": 0.766,
+        "abnormal_appearing_skin": 0.596,
+        "skin_growth": 0.574
+    }
+}

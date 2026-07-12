@@ -1,0 +1,13 @@
+{
+    "name": "ischemia of the bowel",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.7,
+        "blood_in_stool": 0.693,
+        "retention_of_urine": 0.671,
+        "burning_abdominal_pain": 0.671,
+        "vomiting": 0.64,
+        "sharp_abdominal_pain": 0.519,
+        "constipation": 0.491
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "hypovolemia",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 0.759,
+        "dizziness": 0.686,
+        "diarrhea": 0.561,
+        "vomiting": 0.542,
+        "feeling_ill": 0.526,
+        "sharp_abdominal_pain": 0.521,
+        "fever": 0.521,
+        "nausea": 0.505,
+        "decreased_appetite": 0.481
+    }
+}

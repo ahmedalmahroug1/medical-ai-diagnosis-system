@@ -1,0 +1,9 @@
+{
+    "name": "spherocytosis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 1.0,
+        "elbow_weakness": 1.0,
+        "skin_rash": 0.8
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "birth trauma",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "emotional_symptoms": 0.909,
+        "arm_stiffness_or_tightness": 0.909
+    }
+}

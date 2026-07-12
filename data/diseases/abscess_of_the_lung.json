@@ -1,0 +1,10 @@
+{
+    "name": "abscess of the lung",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "shortness_of_breath": 0.895,
+        "itchy_eyelid": 0.789,
+        "cough": 0.421
+    }
+}

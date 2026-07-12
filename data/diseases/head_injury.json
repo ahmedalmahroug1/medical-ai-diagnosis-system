@@ -1,0 +1,14 @@
+{
+    "name": "head injury",
+    "category": "unknown",
+    "symptoms": {
+        "double_vision": 0.64,
+        "lip_swelling": 0.634,
+        "facial_pain": 0.549,
+        "back_pain": 0.543,
+        "neck_pain": 0.518,
+        "fainting": 0.5,
+        "headache": 0.5,
+        "dizziness": 0.494
+    }
+}

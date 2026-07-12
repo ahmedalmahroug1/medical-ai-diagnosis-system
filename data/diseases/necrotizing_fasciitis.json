@@ -1,0 +1,9 @@
+{
+    "name": "necrotizing fasciitis",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 1.0,
+        "hip_pain": 1.0,
+        "elbow_weakness": 0.667
+    }
+}

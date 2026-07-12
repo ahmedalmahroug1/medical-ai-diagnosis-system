@@ -1,0 +1,15 @@
+{
+    "name": "postpartum depression",
+    "category": "unknown",
+    "symptoms": {
+        "drug_abuse": 0.68,
+        "problems_during_pregnancy": 0.678,
+        "delusions_or_hallucinations": 0.666,
+        "depression": 0.543,
+        "pain_during_pregnancy": 0.532,
+        "anxiety_and_nervousness": 0.512,
+        "depressive_or_psychotic_symptoms": 0.508,
+        "intermenstrual_bleeding": 0.508,
+        "excessive_anger": 0.49
+    }
+}

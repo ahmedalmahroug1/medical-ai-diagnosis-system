@@ -1,0 +1,17 @@
+{
+    "name": "hypertensive heart disease",
+    "category": "unknown",
+    "symptoms": {
+        "leg_swelling": 0.684,
+        "palpitations": 0.547,
+        "difficulty_breathing": 0.52,
+        "fatigue": 0.518,
+        "sharp_chest_pain": 0.512,
+        "chest_tightness": 0.511,
+        "recent_pregnancy": 0.499,
+        "heartburn": 0.493,
+        "insomnia": 0.491,
+        "weakness": 0.482,
+        "shortness_of_breath": 0.482
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "nose disorder",
+    "category": "unknown",
+    "symptoms": {
+        "ear_pain": 0.519,
+        "nosebleed": 0.516,
+        "facial_pain": 0.512,
+        "difficulty_breathing": 0.508,
+        "painful_sinuses": 0.507,
+        "cough": 0.506,
+        "nasal_congestion": 0.499,
+        "headache": 0.498,
+        "sinus_congestion": 0.495,
+        "fever": 0.495,
+        "coryza": 0.487,
+        "sore_throat": 0.484
+    }
+}

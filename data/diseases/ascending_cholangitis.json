@@ -1,0 +1,11 @@
+{
+    "name": "ascending cholangitis",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.889,
+        "retention_of_urine": 0.833,
+        "jaundice": 0.75,
+        "sharp_abdominal_pain": 0.597,
+        "fever": 0.528
+    }
+}

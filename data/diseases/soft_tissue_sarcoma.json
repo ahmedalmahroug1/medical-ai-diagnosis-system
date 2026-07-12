@@ -1,0 +1,13 @@
+{
+    "name": "soft tissue sarcoma",
+    "category": "unknown",
+    "symptoms": {
+        "groin_mass": 0.813,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.661,
+        "skin_moles": 0.532,
+        "itching_of_skin": 0.526,
+        "skin_lesion": 0.503,
+        "abnormal_appearing_skin": 0.491,
+        "skin_growth": 0.485
+    }
+}

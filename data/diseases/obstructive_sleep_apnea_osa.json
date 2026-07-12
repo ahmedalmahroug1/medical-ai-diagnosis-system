@@ -1,0 +1,18 @@
+{
+    "name": "obstructive sleep apnea (osa)",
+    "category": "unknown",
+    "symptoms": {
+        "mouth_dryness": 0.527,
+        "fatigue": 0.52,
+        "sweating": 0.518,
+        "difficulty_breathing": 0.511,
+        "abnormal_breathing_sounds": 0.509,
+        "abnormal_involuntary_movements": 0.508,
+        "apnea": 0.507,
+        "weight_gain": 0.506,
+        "difficulty_in_swallowing": 0.502,
+        "insomnia": 0.501,
+        "sleepiness": 0.497,
+        "shortness_of_breath": 0.481
+    }
+}

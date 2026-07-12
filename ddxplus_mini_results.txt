@@ -1,0 +1,44 @@
+DDXPlus eval — gpt-4o-mini — 2026-06-18T01:40:36.243133
+per_pathology=1, seed=0
+
+configuration                N  conv    acc    ECE  Brier  lat(s)
+-----------------------------------------------------------------
+gpt-4o-mini / no-RAG        36    36  0.167  0.526  0.420  83.712
+gpt-4o-mini / PubMed-RAG    36    35  0.171  0.591  0.495  91.244
+
+=== gpt-4o-mini / no-RAG ===
+Evaluation report
+  vignettes:       36
+  converged:       36
+  escalated:       0
+  top-1 accuracy:  0.167   (over converged)
+  Brier score:     0.420   (lower is better, 0 = perfect)
+  ECE:             0.526   (lower is better, 0 = perfect)
+  mean latency:    83.712 s
+  median latency:  79.398 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=0   (empty)
+  [0.2-0.4)    n=2   conf=0.30  acc=0.00
+  [0.4-0.6)    n=8   conf=0.46  acc=0.12
+  [0.6-0.8)    n=12  conf=0.69  acc=0.08
+  [0.8-1.0]    n=14  conf=0.88  acc=0.29
+
+=== gpt-4o-mini / PubMed-RAG ===
+Evaluation report
+  vignettes:       36
+  converged:       35
+  escalated:       0
+  top-1 accuracy:  0.171   (over converged)
+  Brier score:     0.495   (lower is better, 0 = perfect)
+  ECE:             0.591   (lower is better, 0 = perfect)
+  mean latency:    91.244 s
+  median latency:  90.111 s
+
+Reliability (confidence bin -> accuracy):
+  [0.0-0.2)    n=0   (empty)
+  [0.2-0.4)    n=0   (empty)
+  [0.4-0.6)    n=2   conf=0.53  acc=0.00
+  [0.6-0.8)    n=16  conf=0.69  acc=0.19
+  [0.8-1.0]    n=17  conf=0.86  acc=0.18
+

@@ -1,0 +1,11 @@
+{
+    "name": "injury to the abdomen",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 0.953,
+        "back_pain": 0.891,
+        "blood_in_urine": 0.734,
+        "sharp_abdominal_pain": 0.594,
+        "sharp_chest_pain": 0.562
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "female infertility of unknown cause",
+    "category": "unknown",
+    "symptoms": {
+        "pain_during_intercourse": 0.893,
+        "long_menstrual_periods": 0.643,
+        "infertility": 0.643,
+        "unpredictable_menstruation": 0.536,
+        "scanty_menstrual_flow": 0.429
+    }
+}

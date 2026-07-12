@@ -1,0 +1,11 @@
+{
+    "name": "bone cancer",
+    "category": "unknown",
+    "symptoms": {
+        "problems_with_movement": 0.867,
+        "leg_pain": 0.723,
+        "peripheral_edema": 0.639,
+        "low_back_pain": 0.518,
+        "fatigue": 0.434
+    }
+}

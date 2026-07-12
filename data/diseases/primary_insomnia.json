@@ -1,0 +1,13 @@
+{
+    "name": "primary insomnia",
+    "category": "unknown",
+    "symptoms": {
+        "anxiety_and_nervousness": 0.874,
+        "sleepiness": 0.7,
+        "abnormal_involuntary_movements": 0.689,
+        "insomnia": 0.563,
+        "abnormal_breathing_sounds": 0.553,
+        "fatigue": 0.505,
+        "delusions_or_hallucinations": 0.505
+    }
+}

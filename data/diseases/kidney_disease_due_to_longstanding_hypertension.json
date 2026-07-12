@@ -1,0 +1,10 @@
+{
+    "name": "kidney disease due to longstanding hypertension",
+    "category": "unknown",
+    "symptoms": {
+        "feeling_cold": 0.941,
+        "symptoms_of_the_kidneys": 0.647,
+        "shortness_of_breath": 0.647,
+        "difficulty_speaking": 0.412
+    }
+}

@@ -1,0 +1,59 @@
+demo DB (isolated): C:\Users\ahmed\AppData\Local\Temp\rami_tl90_0szgn6d8\eval.db
+36 cases | doctor=gpt-4o patient=gpt-4o-mini oracle=gpt-4o-mini | test-loop until >90% conf
+
+  ✗  90%  URTI                     -> Influenza A                (1tr/9t)
+  ✗  90%  Pancreatic neoplasm      -> Acute Pancreatitis         (1tr/7t)
+  ✗  85%  Acute dystonic reactions -> Asthma                     (1tr/10t)
+  ✗  95%  Viral pharyngitis        -> Viral Tonsillitis          (1tr/8t)
+  ✗  70%  PSVT                     -> Tension headache           (1tr/10t)
+  ✓  95%  Pulmonary neoplasm       -> Lung cancer                (1tr/7t)
+  ✗  90%  Bronchiolitis            -> Viral Bronchitis due to RS (1tr/8t)
+  ✓  90%  Cluster headache         -> Cluster headache           (1tr/5t)
+  ✓  95%  Pulmonary embolism       -> Pulmonary embolism         (1tr/7t)
+  ✓  90%  Spontaneous rib fracture -> Rib Fractures due to Sever (1tr/10t)
+  ✓  95%  Whooping cough           -> Pertussis                  (1tr/10t)
+  ✓  95%  Tuberculosis             -> Tuberculosis               (1tr/9t)
+  ✓  95%  Inguinal hernia          -> Inguinal Hernia            (1tr/8t)
+  ✓  95%  Myasthenia gravis        -> Myasthenia Gravis          (1tr/6t)
+  ✓  95%  Pneumonia                -> Pneumonia                  (1tr/13t)
+  ER  Chagas                     RateLimitError("Error code: 429 - {'erro
+  ER  Scombroid food poisoning   RateLimitError("Error code: 429 - {'erro
+  ER  Bronchiectasis             RateLimitError("Error code: 429 - {'erro
+  ER  Influenza                  RateLimitError("Error code: 429 - {'erro
+  ER  Localized edema            RateLimitError("Error code: 429 - {'erro
+  ER  Bronchitis                 RateLimitError("Error code: 429 - {'erro
+  ER  Acute rhinosinusitis       RateLimitError("Error code: 429 - {'erro
+  ER  Anemia                     RateLimitError("Error code: 429 - {'erro
+  ER  Atrial fibrillation        RateLimitError("Error code: 429 - {'erro
+  ER  SLE                        RateLimitError("Error code: 429 - {'erro
+  ER  Acute laryngitis           RateLimitError("Error code: 429 - {'erro
+  ER  Stable angina              RateLimitError("Error code: 429 - {'erro
+  ER  Acute otitis media         RateLimitError("Error code: 429 - {'erro
+  ER  HIV (initial infection)    RateLimitError("Error code: 429 - {'erro
+  ER  GERD                       RateLimitError("Error code: 429 - {'erro
+  ER  Bronchospasm / acute asthm RateLimitError("Error code: 429 - {'erro
+  ER  Sarcoidosis                RateLimitError("Error code: 429 - {'erro
+  ER  Allergic sinusitis         RateLimitError("Error code: 429 - {'erro
+  ER  Panic attack               RateLimitError("Error code: 429 - {'erro
+  ER  Croup                      RateLimitError("Error code: 429 - {'erro
+  ER  Chronic rhinosinusitis     RateLimitError("Error code: 429 - {'erro
+
+phase 2: sequential retry of 21 case(s) ...
+   done Chagas                     ✗
+   done Scombroid food poisoning   ✗
+   done Bronchiectasis             ✗
+   done Influenza                  ✗
+   done Localized edema            ✗
+   done Bronchitis                 ✗
+   done Acute rhinosinusitis       ✗
+   done Anemia                     ✗
+   done Atrial fibrillation        ✗
+   done SLE                        ✗
+   done Acute laryngitis           ✗
+   done Stable angina              ✗
+   done Acute otitis media         ✗
+   done HIV (initial infection)    ✗
+   done GERD                       ✗
+   done Bronchospasm / acute asthm ✗
+   done Sarcoidosis                ✗
+   done Allergic sinusitis         ✗

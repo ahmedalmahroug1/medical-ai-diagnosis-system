@@ -1,0 +1,12 @@
+{
+    "name": "dislocation of the shoulder",
+    "category": "unknown",
+    "symptoms": {
+        "neck_mass": 0.766,
+        "arm_stiffness_or_tightness": 0.688,
+        "arm_swelling": 0.609,
+        "arm_pain": 0.578,
+        "wrist_pain": 0.547,
+        "shoulder_pain": 0.516
+    }
+}

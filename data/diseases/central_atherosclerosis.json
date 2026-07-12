@@ -1,0 +1,10 @@
+{
+    "name": "central atherosclerosis",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.944,
+        "shortness_of_breath": 0.722,
+        "blood_in_urine": 0.722,
+        "fatigue": 0.667
+    }
+}

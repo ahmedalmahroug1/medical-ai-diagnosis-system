@@ -1,0 +1,16 @@
+{
+    "name": "tendinitis",
+    "category": "unknown",
+    "symptoms": {
+        "hand_or_finger_swelling": 0.683,
+        "ankle_pain": 0.662,
+        "arm_pain": 0.532,
+        "shoulder_pain": 0.521,
+        "knee_pain": 0.519,
+        "foot_or_toe_pain": 0.518,
+        "hip_pain": 0.509,
+        "hand_or_finger_pain": 0.499,
+        "wrist_pain": 0.496,
+        "leg_pain": 0.471
+    }
+}

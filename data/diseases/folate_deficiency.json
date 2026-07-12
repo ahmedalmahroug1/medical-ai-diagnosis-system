@@ -1,0 +1,11 @@
+{
+    "name": "folate deficiency",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.909,
+        "vomiting_blood": 0.864,
+        "difficulty_breathing": 0.841,
+        "shortness_of_breath": 0.568,
+        "sharp_chest_pain": 0.477
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "diverticulosis",
+    "category": "unknown",
+    "symptoms": {
+        "nausea": 0.681,
+        "rectal_bleeding": 0.675,
+        "upper_abdominal_pain": 0.513,
+        "sharp_abdominal_pain": 0.511,
+        "diarrhea": 0.504,
+        "lower_abdominal_pain": 0.502,
+        "heartburn": 0.499,
+        "melena": 0.495,
+        "vomiting": 0.486,
+        "blood_in_stool": 0.484
+    }
+}

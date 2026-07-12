@@ -1,0 +1,12 @@
+{
+    "name": "mastoiditis",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_hearing": 0.792,
+        "nasal_congestion": 0.778,
+        "cough": 0.75,
+        "dizziness": 0.556,
+        "ear_pain": 0.521,
+        "facial_pain": 0.472
+    }
+}

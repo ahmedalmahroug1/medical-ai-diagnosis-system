@@ -1,0 +1,15 @@
+{
+    "name": "chronic knee pain",
+    "category": "unknown",
+    "symptoms": {
+        "knee_pain": 0.567,
+        "leg_pain": 0.56,
+        "back_pain": 0.56,
+        "knee_swelling": 0.533,
+        "knee_weakness": 0.52,
+        "leg_swelling": 0.507,
+        "knee_stiffness_or_tightness": 0.48,
+        "hip_pain": 0.467,
+        "joint_pain": 0.433
+    }
+}

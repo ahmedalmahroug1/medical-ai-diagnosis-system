@@ -1,0 +1,12 @@
+{
+    "name": "hepatic encephalopathy",
+    "category": "unknown",
+    "symptoms": {
+        "abusing_alcohol": 0.956,
+        "fainting": 0.911,
+        "depressive_or_psychotic_symptoms": 0.756,
+        "sharp_abdominal_pain": 0.556,
+        "fluid_retention": 0.556,
+        "shortness_of_breath": 0.556
+    }
+}

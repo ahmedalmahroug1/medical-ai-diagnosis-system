@@ -1,0 +1,17 @@
+{
+    "name": "otitis externa (swimmer's ear)",
+    "category": "unknown",
+    "symptoms": {
+        "itchy_ear(s)": 0.659,
+        "fever": 0.538,
+        "ear_pain": 0.529,
+        "plugged_feeling_in_ear": 0.525,
+        "redness_in_ear": 0.523,
+        "cough": 0.518,
+        "fluid_in_ear": 0.513,
+        "facial_pain": 0.507,
+        "ringing_in_ear": 0.506,
+        "diminished_hearing": 0.499,
+        "sore_throat": 0.483
+    }
+}

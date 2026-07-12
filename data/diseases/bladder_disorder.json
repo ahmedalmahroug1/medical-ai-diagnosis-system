@@ -1,0 +1,15 @@
+{
+    "name": "bladder disorder",
+    "category": "unknown",
+    "symptoms": {
+        "painful_urination": 0.733,
+        "lower_abdominal_pain": 0.659,
+        "frequent_urination": 0.533,
+        "sharp_abdominal_pain": 0.513,
+        "suprapubic_pain": 0.511,
+        "symptoms_of_bladder": 0.502,
+        "blood_in_urine": 0.493,
+        "retention_of_urine": 0.493,
+        "involuntary_urination": 0.487
+    }
+}

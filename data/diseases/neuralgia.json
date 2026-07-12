@@ -1,0 +1,16 @@
+{
+    "name": "neuralgia",
+    "category": "unknown",
+    "symptoms": {
+        "headache": 0.68,
+        "hip_pain": 0.661,
+        "back_pain": 0.522,
+        "loss_of_sensation": 0.518,
+        "neck_pain": 0.515,
+        "shoulder_pain": 0.512,
+        "low_back_pain": 0.504,
+        "arm_pain": 0.497,
+        "ache_all_over": 0.497,
+        "leg_pain": 0.468
+    }
+}

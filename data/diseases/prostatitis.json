@@ -1,0 +1,16 @@
+{
+    "name": "prostatitis",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 0.673,
+        "retention_of_urine": 0.664,
+        "impotence": 0.551,
+        "blood_in_urine": 0.543,
+        "frequent_urination": 0.523,
+        "lower_abdominal_pain": 0.514,
+        "chills": 0.512,
+        "fever": 0.51,
+        "painful_urination": 0.502,
+        "back_pain": 0.485
+    }
+}

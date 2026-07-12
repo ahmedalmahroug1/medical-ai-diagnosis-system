@@ -1,0 +1,13 @@
+{
+    "name": "pancreatic cancer",
+    "category": "unknown",
+    "symptoms": {
+        "arm_swelling": 0.794,
+        "ache_all_over": 0.721,
+        "stomach_bloating": 0.676,
+        "nausea": 0.588,
+        "jaundice": 0.534,
+        "diarrhea": 0.52,
+        "sharp_abdominal_pain": 0.505
+    }
+}

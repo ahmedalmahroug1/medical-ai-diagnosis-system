@@ -1,0 +1,12 @@
+{
+    "name": "poisoning due to sedatives",
+    "category": "unknown",
+    "symptoms": {
+        "hostile_behavior": 0.81,
+        "insomnia": 0.698,
+        "drug_abuse": 0.683,
+        "depression": 0.595,
+        "depressive_or_psychotic_symptoms": 0.54,
+        "sleepiness": 0.468
+    }
+}

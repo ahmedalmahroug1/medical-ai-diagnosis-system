@@ -1,0 +1,8 @@
+{
+    "name": "dengue fever",
+    "category": "unknown",
+    "symptoms": {
+        "sore_throat": 1.0,
+        "wrist_pain": 1.0
+    }
+}

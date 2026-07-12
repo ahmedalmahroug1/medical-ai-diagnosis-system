@@ -1,0 +1,15 @@
+{
+    "name": "itching of unknown cause",
+    "category": "unknown",
+    "symptoms": {
+        "problems_during_pregnancy": 0.683,
+        "fluid_retention": 0.669,
+        "vaginal_itching": 0.661,
+        "allergic_reaction": 0.542,
+        "itchy_scalp": 0.522,
+        "abnormal_appearing_skin": 0.504,
+        "itching_of_skin": 0.504,
+        "skin_rash": 0.484,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.478
+    }
+}

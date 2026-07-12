@@ -1,0 +1,11 @@
+{
+    "name": "cyst of the eyelid",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_vision": 1.0,
+        "abnormal_movement_of_eyelid": 0.944,
+        "skin_growth": 0.722,
+        "muscle_swelling": 0.722,
+        "mass_on_eyelid": 0.722
+    }
+}

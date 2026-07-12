@@ -1,0 +1,15 @@
+{
+    "name": "intestinal disease",
+    "category": "unknown",
+    "symptoms": {
+        "fainting": 0.705,
+        "burning_abdominal_pain": 0.684,
+        "regurgitation": 0.674,
+        "regurgitation.1": 0.674,
+        "nausea": 0.663,
+        "vomiting": 0.517,
+        "sharp_chest_pain": 0.496,
+        "diarrhea": 0.488,
+        "sharp_abdominal_pain": 0.486
+    }
+}

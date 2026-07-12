@@ -1,0 +1,10 @@
+{
+    "name": "injury to the spinal cord",
+    "category": "unknown",
+    "symptoms": {
+        "retention_of_urine": 0.966,
+        "headache": 0.793,
+        "back_pain": 0.69,
+        "neck_pain": 0.586
+    }
+}

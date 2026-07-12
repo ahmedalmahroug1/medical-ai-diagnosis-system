@@ -1,0 +1,18 @@
+{
+    "name": "peripheral nerve disorder",
+    "category": "unknown",
+    "symptoms": {
+        "leg_weakness": 0.521,
+        "loss_of_sensation": 0.513,
+        "arm_pain": 0.51,
+        "back_pain": 0.509,
+        "foot_or_toe_pain": 0.509,
+        "leg_pain": 0.504,
+        "abnormal_involuntary_movements": 0.501,
+        "paresthesia": 0.501,
+        "arm_weakness": 0.498,
+        "problems_with_movement": 0.493,
+        "disturbance_of_memory": 0.483,
+        "dizziness": 0.476
+    }
+}

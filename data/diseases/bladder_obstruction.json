@@ -1,0 +1,14 @@
+{
+    "name": "bladder obstruction",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.784,
+        "frequent_urination": 0.692,
+        "suprapubic_pain": 0.678,
+        "impotence": 0.53,
+        "hesitancy": 0.527,
+        "retention_of_urine": 0.512,
+        "symptoms_of_bladder": 0.506,
+        "bedwetting": 0.497
+    }
+}

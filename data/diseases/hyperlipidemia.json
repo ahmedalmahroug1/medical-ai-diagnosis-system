@@ -1,0 +1,9 @@
+{
+    "name": "hyperlipidemia",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_chest_pain": 1.0,
+        "smoking_problems": 1.0,
+        "weight_gain": 0.333
+    }
+}

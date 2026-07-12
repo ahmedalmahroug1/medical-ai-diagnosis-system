@@ -1,0 +1,13 @@
+{
+    "name": "de quervain disease",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.783,
+        "wrist_swelling": 0.587,
+        "arm_pain": 0.565,
+        "wrist_pain": 0.522,
+        "hand_or_finger_pain": 0.522,
+        "hand_or_finger_swelling": 0.489,
+        "shoulder_pain": 0.489
+    }
+}

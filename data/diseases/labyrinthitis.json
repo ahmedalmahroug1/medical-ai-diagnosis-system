@@ -1,0 +1,16 @@
+{
+    "name": "labyrinthitis",
+    "category": "unknown",
+    "symptoms": {
+        "ear_pain": 0.699,
+        "diminished_hearing": 0.668,
+        "vomiting": 0.535,
+        "loss_of_sensation": 0.528,
+        "headache": 0.517,
+        "sweating": 0.517,
+        "nausea": 0.505,
+        "dizziness": 0.498,
+        "spots_or_clouds_in_vision": 0.497,
+        "plugged_feeling_in_ear": 0.491
+    }
+}

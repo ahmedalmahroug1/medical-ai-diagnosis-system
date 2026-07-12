@@ -1,0 +1,15 @@
+{
+    "name": "sialoadenitis",
+    "category": "unknown",
+    "symptoms": {
+        "swollen_lymph_nodes": 0.694,
+        "cough": 0.652,
+        "sore_throat": 0.65,
+        "facial_pain": 0.527,
+        "peripheral_edema": 0.521,
+        "nasal_congestion": 0.515,
+        "neck_swelling": 0.503,
+        "jaw_swelling": 0.495,
+        "neck_mass": 0.489
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "anal fissure",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_dryness": 0.841,
+        "sharp_abdominal_pain": 0.544,
+        "changes_in_stool_appearance": 0.527,
+        "pain_of_the_anus": 0.509,
+        "lower_body_pain": 0.5,
+        "rectal_bleeding": 0.496,
+        "blood_in_stool": 0.491,
+        "constipation": 0.478
+    }
+}

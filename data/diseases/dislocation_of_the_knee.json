@@ -1,0 +1,9 @@
+{
+    "name": "dislocation of the knee",
+    "category": "unknown",
+    "symptoms": {
+        "knee_pain": 1.0,
+        "knee_stiffness_or_tightness": 0.667,
+        "knee_swelling": 0.667
+    }
+}

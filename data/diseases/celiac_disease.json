@@ -1,0 +1,12 @@
+{
+    "name": "celiac disease",
+    "category": "unknown",
+    "symptoms": {
+        "peripheral_edema": 0.808,
+        "sharp_chest_pain": 0.748,
+        "sharp_abdominal_pain": 0.715,
+        "vomiting": 0.695,
+        "regurgitation.1": 0.517,
+        "nausea": 0.503
+    }
+}

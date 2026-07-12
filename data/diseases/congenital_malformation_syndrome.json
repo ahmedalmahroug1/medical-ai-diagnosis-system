@@ -1,0 +1,10 @@
+{
+    "name": "congenital malformation syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "diminished_hearing": 1.0,
+        "seizures": 0.769,
+        "lack_of_growth": 0.615,
+        "gum_pain": 0.385
+    }
+}

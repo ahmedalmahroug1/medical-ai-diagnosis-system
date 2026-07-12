@@ -1,0 +1,16 @@
+{
+    "name": "gastroesophageal reflux disease (gerd)",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.754,
+        "difficulty_in_swallowing": 0.645,
+        "sharp_abdominal_pain": 0.547,
+        "regurgitation": 0.518,
+        "regurgitation.1": 0.518,
+        "chest_tightness": 0.516,
+        "sharp_chest_pain": 0.509,
+        "hoarse_voice": 0.5,
+        "burning_abdominal_pain": 0.489,
+        "nausea": 0.467
+    }
+}

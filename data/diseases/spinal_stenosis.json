@@ -1,0 +1,18 @@
+{
+    "name": "spinal stenosis",
+    "category": "unknown",
+    "symptoms": {
+        "back_pain": 0.515,
+        "neck_pain": 0.514,
+        "problems_with_movement": 0.514,
+        "arm_pain": 0.512,
+        "lower_body_pain": 0.51,
+        "hip_pain": 0.51,
+        "low_back_pain": 0.506,
+        "paresthesia": 0.498,
+        "headache": 0.496,
+        "loss_of_sensation": 0.493,
+        "leg_pain": 0.49,
+        "shoulder_pain": 0.486
+    }
+}

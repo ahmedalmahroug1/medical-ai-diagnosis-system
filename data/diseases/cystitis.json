@@ -1,0 +1,18 @@
+{
+    "name": "cystitis",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.524,
+        "side_pain": 0.517,
+        "symptoms_of_bladder": 0.515,
+        "frequent_urination": 0.512,
+        "suprapubic_pain": 0.504,
+        "lower_abdominal_pain": 0.503,
+        "blood_in_urine": 0.503,
+        "sharp_abdominal_pain": 0.5,
+        "painful_urination": 0.494,
+        "back_pain": 0.482,
+        "retention_of_urine": 0.481,
+        "pelvic_pain": 0.472
+    }
+}

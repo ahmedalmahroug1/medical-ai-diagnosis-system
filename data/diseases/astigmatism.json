@@ -1,0 +1,14 @@
+{
+    "name": "astigmatism",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_eye": 0.782,
+        "eye_deviation": 0.673,
+        "double_vision": 0.664,
+        "diminished_vision": 0.523,
+        "spots_or_clouds_in_vision": 0.523,
+        "symptoms_of_eye": 0.523,
+        "lacrimation": 0.508,
+        "foreign_body_sensation_in_eye": 0.495
+    }
+}

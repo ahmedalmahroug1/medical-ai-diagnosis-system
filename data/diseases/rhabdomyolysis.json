@@ -1,0 +1,11 @@
+{
+    "name": "rhabdomyolysis",
+    "category": "unknown",
+    "symptoms": {
+        "leg_pain": 1.0,
+        "arm_pain": 0.625,
+        "depressive_or_psychotic_symptoms": 0.562,
+        "sharp_chest_pain": 0.5,
+        "hoarse_voice": 0.375
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "pituitary disorder",
+    "category": "unknown",
+    "symptoms": {
+        "hot_flashes": 0.9,
+        "pain_in_eye": 0.833,
+        "lack_of_growth": 0.667,
+        "headache": 0.567
+    }
+}

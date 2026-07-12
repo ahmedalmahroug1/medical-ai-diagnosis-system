@@ -1,0 +1,14 @@
+{
+    "name": "jaw disorder",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_in_swallowing": 0.756,
+        "neck_mass": 0.679,
+        "jaw_swelling": 0.664,
+        "headache": 0.536,
+        "toothache": 0.512,
+        "peripheral_edema": 0.512,
+        "mouth_pain": 0.5,
+        "facial_pain": 0.491
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "allergy",
+    "category": "unknown",
+    "symptoms": {
+        "fluid_retention": 0.673,
+        "allergic_reaction": 0.525,
+        "peripheral_edema": 0.522,
+        "skin_swelling": 0.516,
+        "itching_of_skin": 0.513,
+        "abnormal_appearing_skin": 0.506,
+        "itchiness_of_eye": 0.505,
+        "skin_rash": 0.498,
+        "lip_swelling": 0.487,
+        "cough": 0.483,
+        "swollen_eye": 0.481
+    }
+}

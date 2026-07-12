@@ -1,0 +1,18 @@
+{
+    "name": "eczema",
+    "category": "unknown",
+    "symptoms": {
+        "itching_of_skin": 0.524,
+        "skin_lesion": 0.513,
+        "acne_or_pimples": 0.511,
+        "skin_swelling": 0.51,
+        "skin_rash": 0.509,
+        "warts": 0.507,
+        "irregular_appearing_scalp": 0.505,
+        "skin_irritation": 0.5,
+        "allergic_reaction": 0.498,
+        "abnormal_appearing_skin": 0.497,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.495,
+        "cough": 0.49
+    }
+}

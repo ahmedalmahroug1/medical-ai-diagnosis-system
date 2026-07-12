@@ -1,0 +1,9 @@
+{
+    "name": "poisoning due to antihypertensives",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 1.0,
+        "depressive_or_psychotic_symptoms": 0.824,
+        "weakness": 0.824
+    }
+}

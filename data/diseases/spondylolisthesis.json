@@ -1,0 +1,16 @@
+{
+    "name": "spondylolisthesis",
+    "category": "unknown",
+    "symptoms": {
+        "leg_cramps_or_spasms": 0.669,
+        "hip_pain": 0.661,
+        "low_back_pain": 0.523,
+        "back_pain": 0.519,
+        "neck_pain": 0.507,
+        "paresthesia": 0.507,
+        "loss_of_sensation": 0.504,
+        "leg_weakness": 0.493,
+        "leg_pain": 0.49,
+        "problems_with_movement": 0.481
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "down syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "difficulty_speaking": 0.913,
+        "nasal_congestion": 0.717,
+        "lack_of_growth": 0.598,
+        "decreased_appetite": 0.528,
+        "cough": 0.52,
+        "seizures": 0.512
+    }
+}

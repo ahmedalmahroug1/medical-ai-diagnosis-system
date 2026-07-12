@@ -1,0 +1,13 @@
+{
+    "name": "deep vein thrombosis (dvt)",
+    "category": "unknown",
+    "symptoms": {
+        "leg_cramps_or_spasms": 0.767,
+        "abnormal_appearing_skin": 0.692,
+        "leg_stiffness_or_tightness": 0.683,
+        "arm_swelling": 0.675,
+        "leg_pain": 0.533,
+        "leg_swelling": 0.529,
+        "foot_or_toe_swelling": 0.508
+    }
+}

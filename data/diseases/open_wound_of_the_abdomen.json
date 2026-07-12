@@ -1,0 +1,9 @@
+{
+    "name": "open wound of the abdomen",
+    "category": "unknown",
+    "symptoms": {
+        "sharp_abdominal_pain": 1.0,
+        "blindness": 0.667,
+        "irregular_belly_button": 0.333
+    }
+}

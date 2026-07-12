@@ -1,0 +1,10 @@
+{
+    "name": "cystic fibrosis",
+    "category": "unknown",
+    "symptoms": {
+        "intermenstrual_bleeding": 0.867,
+        "cough": 0.733,
+        "decreased_appetite": 0.667,
+        "feeling_ill": 0.533
+    }
+}

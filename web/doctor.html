@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doctor Console</title>
+<style>
+  :root { --blue:#2E6DA4; --green:#548235; --red:#b02a37; --amber:#bf9000; --line:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",Tahoma,Arial,sans-serif; color:#1a1a1a;
+         background:#f4f7fb; }
+  header { background:var(--blue); color:#fff; padding:12px 18px; display:flex; gap:14px;
+           align-items:center; }
+  header h1 { margin:0; font-size:17px; flex:1; }
+  header input { padding:7px 10px; border:0; border-radius:7px; font-size:13px; }
+  .layout { display:flex; height:calc(100vh - 50px); }
+  #queue { width:340px; border-right:1px solid var(--line); overflow-y:auto; background:#fff; }
+  #detail { flex:1; overflow-y:auto; padding:20px; }
+  .v { padding:12px 16px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .v:hover { background:#f0f5fb; } .v.sel { background:#e6f0fa; }
+  .v .cc { font-weight:600; } .v .sub { font-size:12px; color:#666; margin-top:3px; }
+  .badge { display:inline-block; font-size:11px; padding:2px 8px; border-radius:10px;
+           color:#fff; vertical-align:middle; }
+  .pending_approval{background:var(--amber);} .approved{background:var(--green);}
+  .rejected{background:var(--red);} .draft,.none{background:#888;}
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px;
+          margin-bottom:16px; }
+  .card h3 { margin:0 0 10px; font-size:15px; }
+  .muted { color:#666; font-size:13px; }
+  .pill { display:inline-block; background:#eef3f9; border-radius:8px; padding:2px 9px; margin:2px;
+          font-size:12px; }
+  .tx { max-height:240px; overflow-y:auto; border:1px solid var(--line); border-radius:8px;
+        padding:10px; background:#fafbfd; }
+  .t { margin:5px 0; line-height:1.5; } .t.patient b{color:#2E6DA4;} .t.doctor_ai b{color:#548235;}
+  .rx, .dx { border:1px solid var(--line); border-radius:8px; padding:11px; margin-bottom:9px; }
+  button { border:0; border-radius:7px; padding:7px 12px; font-size:13px; cursor:pointer;
+           color:#fff; margin-right:6px; }
+  .ok{background:var(--green);} .edit{background:var(--blue);} .no{background:var(--red);}
+  .empty { color:#888; padding:40px; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Doctor Console</h1>
+  <span class="muted" style="color:#dbe7f3">Token:</span>
+  <input id="token" placeholder="X-Doctor-Token (if set)">
+  <span id="status" class="muted" style="color:#dbe7f3"></span>
+</header>
+<div class="layout">
+  <div id="queue"><div class="empty">Loading…</div></div>
+  <div id="detail"><div class="empty">Select a consultation from the queue.</div></div>
+</div>
+<script>
+const queue = document.getElementById('queue');
+const detail = document.getElementById('detail');
+const tokenIn = document.getElementById('token');
+const statusEl = document.getElementById('status');
+let selected = null;
+
+function hdrs(){ const h={'Content-Type':'application/json'};
+  if (tokenIn.value) h['X-Doctor-Token']=tokenIn.value; return h; }
+function esc(s){ const d=document.createElement('div'); d.textContent=s==null?'':s;
+  return d.innerHTML; }
+function badge(s){ return `<span class="badge ${s}">${(s||'none').replace('_',' ')}</span>`; }
+
+async function loadQueue(){
+  try {
+    const r = await fetch('/doctor/visits', { headers: hdrs() });
+    if (!r.ok){ statusEl.textContent = 'auth?'; return; }
+    statusEl.textContent = '';
+    const visits = await r.json();
+    if (!visits.length){ queue.innerHTML = '<div class="empty">No consultations yet.</div>'; return; }
+    queue.innerHTML = visits.map(v => `
+      <div class="v ${v.visit_id===selected?'sel':''}" onclick="openVisit('${v.visit_id}')">
+        <div class="cc">${esc(v.chief_complaint||'(no complaint)')}  ${badge(v.report_status)}</div>
+        <div class="sub">${esc(v.condition||'—')} · ${v.pending_prescriptions} rx pending
+          · ${new Date(v.started_at).toLocaleString()}</div>
+      </div>`).join('');
+  } catch(e){ statusEl.textContent = 'offline'; }
+}
+
+async function openVisit(id){
+  selected = id; loadQueue();
+  const r = await fetch('/doctor/visits/'+id, { headers: hdrs() });
+  const d = await r.json();
+  const p = d.patient || {};
+  const wd = d.working_diagnosis;
+  detail.innerHTML = `
+    <div class="card"><h3>Patient</h3>
+      <div class="muted">id: ${esc(d.patient_id)} · age: ${esc(p.age??'—')} · sex: ${esc(p.sex||'—')}</div>
+      <div style="margin-top:8px">${(p.chronic_conditions||[]).map(c=>`<span class="pill">${esc(c)}</span>`).join('')||'<span class="muted">no chronic conditions</span>'}</div>
+      <div>${(p.allergies||[]).map(a=>`<span class="pill">⚠ ${esc(a.substance)}</span>`).join('')}</div>
+      <div>${(p.medications||[]).map(m=>`<span class="pill">💊 ${esc(m.name)}</span>`).join('')}</div>
+    </div>
+
+    <div class="card"><h3>Conversation</h3>
+      <div class="tx">${(d.transcript||[]).map(t=>`<div class="t ${t.role}"><b>${t.role==='patient'?'Patient':'Assistant'}:</b> ${esc(t.content)}</div>`).join('')||'<span class="muted">no transcript</span>'}</div>
+    </div>
+
+    <div class="card"><h3>Diagnosis &nbsp; ${badge(d.report?d.report.status:'none')}</h3>
+      ${wd ? `<div class="dx">
+        <div><b>${esc(wd.condition)}</b> <span class="muted">(${Math.round((wd.confidence||0)*100)}% · risk: ${esc(wd.risk_tier)})</span></div>
+        <div class="muted" style="margin:6px 0">${esc(wd.reasoning)}</div>
+        ${wd.confirmation_pathway?`<div class="muted">Confirm via: ${esc(wd.confirmation_pathway)}</div>`:''}
+        <div style="margin-top:10px">
+          <button class="ok" onclick="actDx('${d.visit_id}','approve')">Approve</button>
+          <button class="edit" onclick="editDx('${d.visit_id}','${esc(wd.condition)}')">Edit</button>
+          <button class="no" onclick="actDx('${d.visit_id}','reject')">Reject</button>
+        </div></div>` : '<div class="muted">No diagnosis produced.</div>'}
+    </div>
+
+    <div class="card"><h3>Prescriptions (pending your approval)</h3>
+      ${(d.prescriptions||[]).map(rx=>`<div class="rx">
+        <div><b>${esc(rx.medication)}</b> ${esc(rx.dose||'')} ${esc(rx.frequency||'')} ${badge(rx.status)}</div>
+        <div class="muted">${esc(rx.rationale||'')}</div>
+        <div style="margin-top:8px">
+          <button class="ok" onclick="actRx('${d.visit_id}','${rx.prescription_id}','approve')">Approve</button>
+          <button class="edit" onclick="editRx('${d.visit_id}','${rx.prescription_id}','${esc(rx.medication)}')">Edit</button>
+          <button class="no" onclick="actRx('${d.visit_id}','${rx.prescription_id}','reject')">Reject</button>
+        </div></div>`).join('') || '<div class="muted">No prescriptions.</div>'}
+    </div>
+
+    <div class="card"><h3>Evidence cited by the system</h3>
+      ${(d.evidence||[]).map(e=>`<div class="muted" style="margin:4px 0">• ${esc(e.title)} <i>(${esc(e.source)} ${esc(e.identifier)})</i></div>`).join('') || '<div class="muted">No external evidence.</div>'}
+    </div>
+
+    <div class="card"><h3>Recommended tests</h3>
+      ${(d.recommended_tests||[]).map(t=>`<span class="pill">${esc(t.name)}</span>`).join('') || '<div class="muted">None.</div>'}
+    </div>`;
+}
+
+async function post(url, body){
+  const r = await fetch(url, { method:'POST', headers: hdrs(), body: JSON.stringify(body) });
+  if (!r.ok){ alert('Action failed ('+r.status+')'); return; }
+  openVisit(selected);
+}
+function actDx(id, action){ post(`/doctor/visits/${id}/diagnosis`, {action, reviewed_by: who()}); }
+function editDx(id, cur){
+  const condition = prompt("Corrected diagnosis:", cur); if (condition===null) return;
+  const reasoning = prompt("Reasoning / note (optional):","") || null;
+  post(`/doctor/visits/${id}/diagnosis`, {action:'edit', condition, reasoning, reviewed_by:who()});
+}
+function actRx(id, rid, action){
+  post(`/doctor/visits/${id}/prescriptions/${rid}`, {action, reviewed_by: who()}); }
+function editRx(id, rid, cur){
+  const medication = prompt("Corrected medication:", cur); if (medication===null) return;
+  const dose = prompt("Dose (optional):","") || null;
+  const frequency = prompt("Frequency (optional):","") || null;
+  post(`/doctor/visits/${id}/prescriptions/${rid}`,
+       {action:'edit', medication, dose, frequency, reviewed_by:who()});
+}
+function who(){ return localStorage.getItem('doctor_name') ||
+  (localStorage.setItem('doctor_name', prompt("Your name (doctor):","Dr.")||"Dr."),
+   localStorage.getItem('doctor_name')); }
+
+loadQueue();
+setInterval(loadQueue, 5000);   // poll the review queue
+</script>
+</body>
+</html>

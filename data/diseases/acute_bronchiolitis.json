@@ -1,0 +1,18 @@
+{
+    "name": "acute bronchiolitis",
+    "category": "unknown",
+    "symptoms": {
+        "nasal_congestion": 0.523,
+        "fever": 0.523,
+        "wheezing": 0.519,
+        "vomiting": 0.516,
+        "hurts_to_breath": 0.514,
+        "cough": 0.513,
+        "decreased_appetite": 0.508,
+        "difficulty_breathing": 0.497,
+        "irritable_infant": 0.493,
+        "pulling_at_ears": 0.493,
+        "coryza": 0.479,
+        "shortness_of_breath": 0.479
+    }
+}

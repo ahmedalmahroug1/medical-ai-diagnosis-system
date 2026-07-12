@@ -1,0 +1,17 @@
+{
+    "name": "multiple sclerosis",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.67,
+        "leg_weakness": 0.542,
+        "loss_of_sensation": 0.535,
+        "fatigue": 0.518,
+        "weakness": 0.512,
+        "disturbance_of_memory": 0.512,
+        "problems_with_movement": 0.511,
+        "paresthesia": 0.498,
+        "headache": 0.49,
+        "dizziness": 0.489,
+        "focal_weakness": 0.485
+    }
+}

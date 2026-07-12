@@ -1,0 +1,12 @@
+{
+    "name": "chickenpox",
+    "category": "unknown",
+    "symptoms": {
+        "pain_in_testicles": 0.856,
+        "cough": 0.837,
+        "itching_of_skin": 0.587,
+        "fever": 0.577,
+        "skin_rash": 0.558,
+        "abnormal_appearing_skin": 0.5
+    }
+}

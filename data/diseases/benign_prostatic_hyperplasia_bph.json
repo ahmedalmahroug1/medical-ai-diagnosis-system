@@ -1,0 +1,18 @@
+{
+    "name": "benign prostatic hyperplasia (bph)",
+    "category": "unknown",
+    "symptoms": {
+        "symptoms_of_prostate": 0.522,
+        "frequent_urination": 0.518,
+        "blood_in_urine": 0.512,
+        "impotence": 0.504,
+        "symptoms_of_bladder": 0.503,
+        "swelling_of_scrotum": 0.502,
+        "low_urine_output": 0.502,
+        "pain_in_testicles": 0.5,
+        "hesitancy": 0.496,
+        "involuntary_urination": 0.496,
+        "retention_of_urine": 0.495,
+        "excessive_urination_at_night": 0.494
+    }
+}

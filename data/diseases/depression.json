@@ -1,0 +1,17 @@
+{
+    "name": "depression",
+    "category": "unknown",
+    "symptoms": {
+        "disturbance_of_memory": 0.652,
+        "abusing_alcohol": 0.521,
+        "hostile_behavior": 0.521,
+        "temper_problems": 0.52,
+        "drug_abuse": 0.512,
+        "delusions_or_hallucinations": 0.509,
+        "depression": 0.503,
+        "insomnia": 0.502,
+        "excessive_anger": 0.5,
+        "depressive_or_psychotic_symptoms": 0.489,
+        "anxiety_and_nervousness": 0.487
+    }
+}

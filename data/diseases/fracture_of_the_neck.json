@@ -1,0 +1,11 @@
+{
+    "name": "fracture of the neck",
+    "category": "unknown",
+    "symptoms": {
+        "lower_body_pain": 0.756,
+        "elbow_pain": 0.707,
+        "leg_pain": 0.537,
+        "hip_pain": 0.537,
+        "low_back_pain": 0.439
+    }
+}

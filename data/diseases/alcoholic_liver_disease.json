@@ -1,0 +1,13 @@
+{
+    "name": "alcoholic liver disease",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_involuntary_movements": 0.785,
+        "weight_gain": 0.679,
+        "stomach_bloating": 0.667,
+        "diarrhea": 0.65,
+        "sharp_abdominal_pain": 0.537,
+        "peripheral_edema": 0.524,
+        "abusing_alcohol": 0.512
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "narcolepsy",
+    "category": "unknown",
+    "symptoms": {
+        "insomnia": 0.796,
+        "disturbance_of_memory": 0.763,
+        "shortness_of_breath": 0.704,
+        "sleepiness": 0.618,
+        "apnea": 0.559,
+        "headache": 0.548,
+        "fatigue": 0.532
+    }
+}

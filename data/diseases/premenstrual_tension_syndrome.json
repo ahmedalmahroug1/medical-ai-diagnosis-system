@@ -1,0 +1,12 @@
+{
+    "name": "premenstrual tension syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "lower_abdominal_pain": 0.839,
+        "depressive_or_psychotic_symptoms": 0.788,
+        "back_pain": 0.723,
+        "headache": 0.54,
+        "unpredictable_menstruation": 0.526,
+        "premenstrual_tension_or_irritability": 0.445
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "endometrial hyperplasia",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.959,
+        "back_weakness": 0.837,
+        "vaginal_bleeding_after_menopause": 0.673,
+        "heavy_menstrual_flow": 0.592,
+        "unpredictable_menstruation": 0.388
+    }
+}

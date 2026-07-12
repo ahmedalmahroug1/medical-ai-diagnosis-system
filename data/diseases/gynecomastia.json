@@ -1,0 +1,13 @@
+{
+    "name": "gynecomastia",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.627,
+        "skin_swelling": 0.602,
+        "lump_or_mass_of_breast": 0.59,
+        "back_pain": 0.578,
+        "problems_with_shape_or_size_of_breast": 0.566,
+        "neck_pain": 0.53,
+        "pain_or_soreness_of_breast": 0.434
+    }
+}

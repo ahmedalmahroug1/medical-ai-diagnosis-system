@@ -1,0 +1,12 @@
+{
+    "name": "mittelschmerz",
+    "category": "unknown",
+    "symptoms": {
+        "diarrhea": 0.962,
+        "vomiting": 0.585,
+        "painful_menstruation": 0.585,
+        "lower_abdominal_pain": 0.566,
+        "pelvic_pain": 0.566,
+        "sharp_abdominal_pain": 0.547
+    }
+}

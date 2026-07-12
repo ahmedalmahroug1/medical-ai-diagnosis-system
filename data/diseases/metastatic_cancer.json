@@ -1,0 +1,11 @@
+{
+    "name": "metastatic cancer",
+    "category": "unknown",
+    "symptoms": {
+        "vaginal_dryness": 0.852,
+        "fatigue": 0.556,
+        "neck_mass": 0.556,
+        "focal_weakness": 0.556,
+        "decreased_appetite": 0.519
+    }
+}

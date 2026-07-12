@@ -1,0 +1,14 @@
+{
+    "name": "tension headache",
+    "category": "unknown",
+    "symptoms": {
+        "neck_stiffness_or_tightness": 0.785,
+        "back_cramps_or_spasms": 0.677,
+        "nausea": 0.552,
+        "neck_pain": 0.523,
+        "anxiety_and_nervousness": 0.513,
+        "headache": 0.513,
+        "dizziness": 0.505,
+        "chills": 0.484
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "endocarditis",
+    "category": "unknown",
+    "symptoms": {
+        "irregular_heartbeat": 0.855,
+        "palpitations": 0.843,
+        "shortness_of_breath": 0.59,
+        "sharp_chest_pain": 0.578,
+        "dizziness": 0.518,
+        "increased_heart_rate": 0.482
+    }
+}

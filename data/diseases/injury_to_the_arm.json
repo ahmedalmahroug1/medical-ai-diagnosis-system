@@ -1,0 +1,18 @@
+{
+    "name": "injury to the arm",
+    "category": "unknown",
+    "symptoms": {
+        "wrist_swelling": 0.524,
+        "loss_of_sensation": 0.508,
+        "elbow_swelling": 0.505,
+        "arm_stiffness_or_tightness": 0.505,
+        "elbow_pain": 0.502,
+        "joint_pain": 0.502,
+        "arm_pain": 0.501,
+        "bones_are_painful": 0.499,
+        "wrist_pain": 0.498,
+        "arm_swelling": 0.497,
+        "hand_or_finger_swelling": 0.495,
+        "hand_or_finger_pain": 0.486
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "lyme disease",
+    "category": "unknown",
+    "symptoms": {
+        "hip_pain": 0.834,
+        "depressive_or_psychotic_symptoms": 0.687,
+        "headache": 0.678,
+        "fever": 0.55,
+        "abnormal_appearing_skin": 0.521,
+        "fatigue": 0.507,
+        "symptoms_of_the_face": 0.502
+    }
+}

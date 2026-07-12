@@ -1,0 +1,14 @@
+{
+    "name": "prostate cancer",
+    "category": "unknown",
+    "symptoms": {
+        "involuntary_urination": 0.733,
+        "flushing": 0.681,
+        "retention_of_urine": 0.674,
+        "impotence": 0.607,
+        "blood_in_urine": 0.556,
+        "pain_during_intercourse": 0.519,
+        "symptoms_of_prostate": 0.519,
+        "excessive_urination_at_night": 0.511
+    }
+}

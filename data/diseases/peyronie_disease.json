@@ -1,0 +1,11 @@
+{
+    "name": "peyronie disease",
+    "category": "unknown",
+    "symptoms": {
+        "mass_in_scrotum": 1.0,
+        "impotence": 0.762,
+        "penis_pain": 0.619,
+        "symptoms_of_prostate": 0.429,
+        "emotional_symptoms": 0.381
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "atonic bladder",
+    "category": "unknown",
+    "symptoms": {
+        "suprapubic_pain": 0.901,
+        "emotional_symptoms": 0.803,
+        "retention_of_urine": 0.775,
+        "impotence": 0.634,
+        "symptoms_of_bladder": 0.535
+    }
+}

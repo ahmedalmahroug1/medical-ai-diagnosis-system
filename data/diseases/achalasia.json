@@ -1,0 +1,11 @@
+{
+    "name": "achalasia",
+    "category": "unknown",
+    "symptoms": {
+        "chest_tightness": 0.845,
+        "cough": 0.774,
+        "throat_feels_tight": 0.679,
+        "difficulty_in_swallowing": 0.524,
+        "sharp_chest_pain": 0.5
+    }
+}

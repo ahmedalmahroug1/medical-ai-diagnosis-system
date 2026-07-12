@@ -1,0 +1,9 @@
+{
+    "name": "fetal alcohol syndrome",
+    "category": "unknown",
+    "symptoms": {
+        "depressive_or_psychotic_symptoms": 1.0,
+        "emotional_symptoms": 0.857,
+        "excessive_anger": 0.714
+    }
+}

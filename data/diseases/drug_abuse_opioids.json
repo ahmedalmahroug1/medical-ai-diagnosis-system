@@ -1,0 +1,16 @@
+{
+    "name": "drug abuse (opioids)",
+    "category": "unknown",
+    "symptoms": {
+        "restlessness": 0.732,
+        "temper_problems": 0.54,
+        "drug_abuse": 0.531,
+        "insomnia": 0.518,
+        "abusing_alcohol": 0.502,
+        "delusions_or_hallucinations": 0.49,
+        "depression": 0.488,
+        "anxiety_and_nervousness": 0.485,
+        "excessive_anger": 0.485,
+        "depressive_or_psychotic_symptoms": 0.474
+    }
+}

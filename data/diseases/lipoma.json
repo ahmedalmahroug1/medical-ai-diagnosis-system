@@ -1,0 +1,16 @@
+{
+    "name": "lipoma",
+    "category": "unknown",
+    "symptoms": {
+        "bones_are_painful": 0.683,
+        "groin_mass": 0.656,
+        "arm_lump_or_mass": 0.522,
+        "abnormal_appearing_skin": 0.516,
+        "shoulder_lump_or_mass": 0.512,
+        "neck_mass": 0.51,
+        "skin_lesion": 0.504,
+        "skin_growth": 0.503,
+        "back_mass_or_lump": 0.494,
+        "skin_swelling": 0.468
+    }
+}

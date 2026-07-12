@@ -1,0 +1,13 @@
+{
+    "name": "fracture of the ankle",
+    "category": "unknown",
+    "symptoms": {
+        "foot_or_toe_pain": 0.611,
+        "knee_weakness": 0.528,
+        "ankle_swelling": 0.528,
+        "ankle_pain": 0.5,
+        "ankle_weakness": 0.5,
+        "leg_pain": 0.472,
+        "foot_or_toe_swelling": 0.361
+    }
+}

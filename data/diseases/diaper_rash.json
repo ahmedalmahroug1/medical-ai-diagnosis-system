@@ -1,0 +1,17 @@
+{
+    "name": "diaper rash",
+    "category": "unknown",
+    "symptoms": {
+        "temper_problems": 0.672,
+        "skin_rash": 0.538,
+        "diarrhea": 0.526,
+        "fever": 0.524,
+        "diaper_rash": 0.521,
+        "nasal_congestion": 0.515,
+        "vomiting": 0.509,
+        "pulling_at_ears": 0.506,
+        "blood_in_stool": 0.503,
+        "irritable_infant": 0.489,
+        "cough": 0.486
+    }
+}

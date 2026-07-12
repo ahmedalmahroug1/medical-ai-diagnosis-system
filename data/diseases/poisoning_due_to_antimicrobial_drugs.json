@@ -1,0 +1,12 @@
+{
+    "name": "poisoning due to antimicrobial drugs",
+    "category": "unknown",
+    "symptoms": {
+        "shortness_of_breath": 0.876,
+        "abnormal_involuntary_movements": 0.876,
+        "skin_rash": 0.588,
+        "problems_with_movement": 0.546,
+        "peripheral_edema": 0.526,
+        "allergic_reaction": 0.474
+    }
+}

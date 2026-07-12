@@ -1,0 +1,14 @@
+{
+    "name": "scleroderma",
+    "category": "unknown",
+    "symptoms": {
+        "feeling_ill": 0.772,
+        "skin_lesion": 0.663,
+        "skin_irritation": 0.624,
+        "lip_swelling": 0.524,
+        "skin_growth": 0.509,
+        "abnormal_appearing_skin": 0.506,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.491,
+        "itching_of_skin": 0.459
+    }
+}

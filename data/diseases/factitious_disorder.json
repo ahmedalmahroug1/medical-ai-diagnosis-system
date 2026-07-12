@@ -1,0 +1,10 @@
+{
+    "name": "factitious disorder",
+    "category": "unknown",
+    "symptoms": {
+        "depression": 1.0,
+        "elbow_weakness": 0.846,
+        "depressive_or_psychotic_symptoms": 0.769,
+        "disturbance_of_memory": 0.769
+    }
+}

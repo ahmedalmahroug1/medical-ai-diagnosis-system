@@ -1,0 +1,11 @@
+{
+    "name": "flat feet",
+    "category": "unknown",
+    "symptoms": {
+        "skin_swelling": 0.97,
+        "problems_with_movement": 0.818,
+        "foot_or_toe_pain": 0.727,
+        "ankle_pain": 0.667,
+        "knee_pain": 0.606
+    }
+}

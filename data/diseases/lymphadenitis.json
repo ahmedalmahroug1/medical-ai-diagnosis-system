@@ -1,0 +1,15 @@
+{
+    "name": "lymphadenitis",
+    "category": "unknown",
+    "symptoms": {
+        "cough": 0.766,
+        "sharp_abdominal_pain": 0.651,
+        "neck_swelling": 0.541,
+        "fever": 0.532,
+        "neck_pain": 0.508,
+        "sore_throat": 0.503,
+        "ear_pain": 0.497,
+        "neck_mass": 0.497,
+        "skin_swelling": 0.488
+    }
+}

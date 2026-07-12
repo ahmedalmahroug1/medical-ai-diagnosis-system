@@ -1,0 +1,16 @@
+{
+    "name": "skin disorder",
+    "category": "unknown",
+    "symptoms": {
+        "abnormal_appearing_skin": 0.692,
+        "skin_irritation": 0.666,
+        "skin_moles": 0.528,
+        "skin_lesion": 0.527,
+        "skin_dryness,_peeling,_scaliness,_or_roughness": 0.519,
+        "itching_of_skin": 0.513,
+        "skin_growth": 0.512,
+        "acne_or_pimples": 0.507,
+        "irregular_appearing_scalp": 0.478,
+        "skin_swelling": 0.475
+    }
+}
